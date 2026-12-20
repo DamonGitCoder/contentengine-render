@@ -1,0 +1,1463 @@
+{
+  "version": 1,
+  "editions": {
+    "2026-11-19": {
+      "status": "posted",
+      "reason": "generation failed before an edition was created",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6aff1c7a3ba4b53c30e5c178",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6aff1c6f5f7d5b08771a5724",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6aff1c6a3ba4b53c30e5b664",
+          "url": "https://www.youtube.com/watch?v=lNfyV0ufU8I",
+          "status": "sent"
+        }
+      },
+      "video_id": 42,
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "819c212d0cd504046e2b5c45c8360134baa034c9aff00901b4a1307cbd21430b",
+      "story_urls": [
+        "https://mybroadband.co.za/news/security/678844-nedbank-owned-platform-hit-by-data-breach-which-includes-peoples-credit-card-numbers.html",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQTNPWWlEMHgwbHI1Q3VRbFhQOHhHLTlHUFNjNXFsa0NtaDREa005V21hZmlCa1BUY1FRcVZuOWxCX1JXTFJFOEc5NDlDcU92X1pEbjUxczJmVG5EVnludlJweUowQUcyOEtyYUgybDhUZlBnYzJiUUhKa2pjRzNDanZoYUZGUkYzRXlpcXZ5ZzB1QzZ1RWl1d0dVLVl5WWhjWXlvcW12N05jUkRqb3JnS2RHcm5BZ001NVZ2bVVIYjZzb1g1NHhMQXA1VmZHck01dFpfaVdB?oc=5",
+        "https://www.citizen.co.za/news/south-africa/crime/toddler-among-six-killed-free-state-mass-shooting/",
+        "https://www.enca.com/sport/rassie-erasmus-invites-fans-watch-springboks-game-him-online"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Rassie Erasmus banned for six matches, invites fans to watch Springboks online",
+          "subject": "Rassie Erasmus Springboks ban and online watchalong"
+        },
+        {
+          "headline": "Nedbank data breach exposed clients' credit card numbers",
+          "subject": "Nedbank data breach credit cards"
+        },
+        {
+          "headline": "Toddler among six killed in Free State mass shooting",
+          "subject": "Free State family mass shooting"
+        }
+      ],
+      "captions": {
+        "youtube": "Springbok coach banned for six matches \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Nedbank breach exposed credit card numbers\n\u2022 Toddler among six killed in Free State\nAccording to eNCA: Springbok coach banned for six matches\nAccording to MyBroadband: Nedbank breach exposed credit card numbers\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-11-19) News summary. Check linked sources for updates.\n\nSources:\nMyBroadband \u2014 https://mybroadband.co.za/news/security/678844-nedbank-owned-platform-hit-by-data-breach-which-includes-peoples-credit-card-numbers.html\nNews24 \u2014 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQTNPWWlEMHgwbHI1Q3VRbFhQOHhHLTlHUFNjNXFsa0NtaDREa005V21hZmlCa1BUY1FRcVZuOWxCX1JXTFJFOEc5NDlDcU92X1pEbjUxczJmVG5EVnludlJweUowQUcyOEtyYUgybDhUZlBnYzJiUUhKa2pjRzNDanZoYUZGUkYzRXlpcXZ5ZzB1QzZ1RWl1d0dVLVl5WWhjWXlvcW12N05jUkRqb3JnS2RHcm5BZ001NVZ2bVVIYjZzb1g1NHhMQXA1VmZHck01dFpfaVdB?oc=5\nThe Citizen \u2014 https://www.citizen.co.za/news/south-africa/crime/toddler-among-six-killed-free-state-mass-shooting/\neNCA \u2014 https://www.enca.com/sport/rassie-erasmus-invites-fans-watch-springboks-game-him-online\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Springbok coach banned for six matches \ud83c\uddff\ud83c\udde6\n\nAlso today: Nedbank breach exposed credit card numbers \u00b7 Toddler among six killed in Free State\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, MyBroadband, News24, The Citizen (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Springbok coach banned for six matches \ud83c\uddff\ud83c\udde6\n\nAlso today: Nedbank breach exposed credit card numbers \u00b7 Toddler among six killed in Free State\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, MyBroadband, News24, The Citizen (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "0e4aa6c1-000f-4aa5-8ba4-569c9ccad423"
+    },
+    "2026-11-20": {
+      "video_id": 43,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "325ea8542754a451a048917731d6da9e1fc76c0612c2aaeff1bff85ee027828e",
+      "story_urls": [
+        "https://iol.co.za/news/crime-and-courts/2026-11-20-siu-freezes-r102m-pension-four-properties-in-r41bn-giyani-water-project-corruption-probe/",
+        "https://iol.co.za/news/south-africa/2026-11-20-body-of-11-year-old-anqobile-njiyela-found-after-four-day-search-following-soweto-floods/",
+        "https://www.dailymaverick.co.za/article/2026-11-20-cachalia-drops-apartheid-truth-bombs-as-latest-stats-show-60-killed-daily-in-sa/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "SA crime stats: 5,590 murdered in three months and 4,362 children raped",
+          "subject": "SA crime statistics"
+        },
+        {
+          "headline": "Body of 11-year-old Anqobile Jiyela found after Soweto floods",
+          "subject": "Anqobile Jiyela body found"
+        },
+        {
+          "headline": "SIU freezes R10.2m pension and four properties in Giyani water corruption probe",
+          "subject": "Giyani water corruption SIU"
+        }
+      ],
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b00682e77e195b72213333f",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b00682316b7fc947dfeaaea",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b00681777e195b7221328d7",
+          "url": "https://www.youtube.com/watch?v=5-HOEqSH-eQ",
+          "status": "sent"
+        }
+      },
+      "reason": "generation failed before an edition was created",
+      "captions": {
+        "youtube": "5,590 murdered in three months \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Girl's body found after Soweto floods\n\u2022 SIU freezes pension in Giyani probe\nAccording to Daily Maverick: 5,590 murdered in three months\nAccording to IOL: Girl's body found after Soweto floods\nAccording to IOL: SIU freezes pension in Giyani probe\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-11-20) News summary. Check linked sources for updates.\n\nSources:\nDaily Maverick \u2014 https://www.dailymaverick.co.za/article/2026-11-20-cachalia-drops-apartheid-truth-bombs-as-latest-stats-show-60-killed-daily-in-sa/\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-11-20-siu-freezes-r102m-pension-four-properties-in-r41bn-giyani-water-project-corruption-probe/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-11-20-body-of-11-year-old-anqobile-njiyela-found-after-four-day-search-following-soweto-floods/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "5,590 murdered in three months \ud83c\uddff\ud83c\udde6\n\nAlso today: Girl's body found after Soweto floods \u00b7 SIU freezes pension in Giyani probe\n\nFollow for tomorrow's 30 seconds.\n\nSources: Daily Maverick, IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "5,590 murdered in three months \ud83c\uddff\ud83c\udde6\n\nAlso today: Girl's body found after Soweto floods \u00b7 SIU freezes pension in Giyani probe\n\nFollow for tomorrow's 30 seconds.\n\nSources: Daily Maverick, IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "69b464fb-977a-4e3f-aa0c-8de35c384c15"
+    },
+    "2026-11-21": {
+      "video_id": 3,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "f89ff57141e03cf902deee7a38cd2b2f4e0c8316f76daa0cdae2a113c5c45fbf",
+      "story_urls": [
+        "https://iol.co.za/news/politics/2026-11-21-kzn-farm-murder-two-parolees-get-life-sentence-for-killing-farmer-russell-cromhout/",
+        "https://www.citizen.co.za/lifestyle/technology/grand-theft-auto-vi-biggest-entertainment-launch-history/",
+        "https://www.enca.com/news-top-stories-videos/phumzile-mlambo-ngcuka-granted-state-funeral"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Former deputy president Phumzile Mlambo-Ngcuka dies at 71",
+          "subject": "Phumzile Mlambo-Ngcuka death"
+        },
+        {
+          "headline": "Two parolees get life for KZN farmer Russell Cromhout's murder",
+          "subject": "KZN farm murder Russell Cromhout sentencing"
+        },
+        {
+          "headline": "GTA VI is biggest entertainment launch ever with $3.79bn debut",
+          "subject": "Grand Theft Auto VI launch record"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b01d7c2d5eabfb8cc4be8a1",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b01d7b7d864a0110562d542",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b01d7b4d864a0110562d403",
+          "url": "https://www.youtube.com/watch?v=Z1_IxvaiLmI",
+          "status": "sent"
+        }
+      },
+      "reason": "",
+      "captions": {
+        "youtube": "Former deputy president dies at 71 \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Two parolees get life for farmer murder\n\u2022 GTA VI has biggest launch ever\nAccording to eNCA: Former deputy president dies at 71\nAccording to IOL: Two parolees get life for farmer murder\nAccording to The Citizen: GTA VI has biggest launch ever\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-11-21) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/politics/2026-11-21-kzn-farm-murder-two-parolees-get-life-sentence-for-killing-farmer-russell-cromhout/\nThe Citizen \u2014 https://www.citizen.co.za/lifestyle/technology/grand-theft-auto-vi-biggest-entertainment-launch-history/\neNCA \u2014 https://www.enca.com/news-top-stories-videos/phumzile-mlambo-ngcuka-granted-state-funeral\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\nPhoto: Paul Mashatile by State Duma of the Russian Federation, Wikimedia Commons (CC BY 4.0)\nhttps://commons.wikimedia.org/wiki/File:Paul_Mashatile,_Deputy_President_of_the_Republic_of_South_Africa_-_2025_(cropped).jpg \u00b7 https://creativecommons.org/licenses/by/4.0\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Former deputy president dies at 71 \ud83c\uddff\ud83c\udde6\n\nAlso today: Two parolees get life for farmer murder \u00b7 GTA VI has biggest launch ever\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, IOL, The Citizen (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\nPhoto: Paul Mashatile by State Duma of the Russian Federation, Wikimedia Commons (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Former deputy president dies at 71 \ud83c\uddff\ud83c\udde6\n\nAlso today: Two parolees get life for farmer murder \u00b7 GTA VI has biggest launch ever\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, IOL, The Citizen (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\nPhoto: Paul Mashatile by State Duma of the Russian Federation, Wikimedia Commons (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "06e6b155-b04f-48b0-bb1a-fc56e86dbcda"
+    },
+    "2026-11-22": {
+      "video_id": 4,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "cc64ab1f2f52d178ab77ed546641d44fdab1c8937eeab0bae7bcc025dd13a1e2",
+      "story_urls": [
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLTM4Q25qaWQ4bHoxLVF0aFU3bXRUMklITHNlY3JNWHlYSzlDRWVhcS1ZZnM3TzNrQjJkb2phWjQyMXpXNnFveUZZZzVOUGVZMXlhTUM1RllxTWZSQVdDVHRQMXYxLUJQNHl3Y295R3lYeEJ4eWVFMmdwVDdvV1hBUFFBOGtZdzEwVXU2ZW85SHZVSFRJNFNhTHdtTzNIa2lKWUF6dTJ1NFp3U3I2WjRFZGpSQ0lHSFFjZVRIWEhOMEE5dXhrOHprRW1Wems0VVp5cGlrUHl0a21hNUtkX3lab3haY1Zxd2xVbVFN?oc=5",
+        "https://www.enca.com/news-top-stories/four-killed-khayelitsha-tavern-shooting",
+        "https://www.timeslive.co.za/news/world/2026-11-22-cop31-climate-talks-collapse-as-final-draft-deal-rejected/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Four killed, five wounded in Khayelitsha tavern shooting",
+          "subject": "Khayelitsha tavern shooting"
+        },
+        {
+          "headline": "COP31 climate talks collapse as 1.5\u00b0C warning hits home for SA coast",
+          "subject": "COP31 climate collapse SA coast"
+        },
+        {
+          "headline": "Sports Minister orders probe after Olympic gold medallist switches to Netherlands",
+          "subject": "Olympic gold medallist Netherlands switch"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b031578c72676f5e9415529",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b03156d846b0ee9079ce8f6",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b03156ac72676f5e9414b51",
+          "url": "https://www.youtube.com/watch?v=CnLMxwrzlk8",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Four dead in Khayelitsha tavern shooting \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 COP31 climate talks collapse\n\u2022 Minister probes Olympic star switch\nAccording to eNCA: Four dead in Khayelitsha tavern shooting\nAccording to TimesLIVE: COP31 climate talks collapse\nAccording to BusinessTech: Minister probes Olympic star switch\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-11-22) News summary. Check linked sources for updates.\n\nSources:\nBusinessTech \u2014 https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLTM4Q25qaWQ4bHoxLVF0aFU3bXRUMklITHNlY3JNWHlYSzlDRWVhcS1ZZnM3TzNrQjJkb2phWjQyMXpXNnFveUZZZzVOUGVZMXlhTUM1RllxTWZSQVdDVHRQMXYxLUJQNHl3Y295R3lYeEJ4eWVFMmdwVDdvV1hBUFFBOGtZdzEwVXU2ZW85SHZVSFRJNFNhTHdtTzNIa2lKWUF6dTJ1NFp3U3I2WjRFZGpSQ0lHSFFjZVRIWEhOMEE5dXhrOHprRW1Wems0VVp5cGlrUHl0a21hNUtkX3lab3haY1Zxd2xVbVFN?oc=5\nTimesLIVE \u2014 https://www.timeslive.co.za/news/world/2026-11-22-cop31-climate-talks-collapse-as-final-draft-deal-rejected/\neNCA \u2014 https://www.enca.com/news-top-stories/four-killed-khayelitsha-tavern-shooting\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Four dead in Khayelitsha tavern shooting \ud83c\uddff\ud83c\udde6\n\nAlso today: COP31 climate talks collapse \u00b7 Minister probes Olympic star switch\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, TimesLIVE, BusinessTech (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Four dead in Khayelitsha tavern shooting \ud83c\uddff\ud83c\udde6\n\nAlso today: COP31 climate talks collapse \u00b7 Minister probes Olympic star switch\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, TimesLIVE, BusinessTech (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "b4a4a07b-d702-4982-ae5d-621fb200c1c4"
+    },
+    "2026-11-23": {
+      "video_id": 5,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "f9aad34b09aa43f6725cd7bf73b74bad314b7d011e35a60b5a038ca557518fb3",
+      "story_urls": [
+        "https://iol.co.za/news/crime-and-courts/2026-11-23-crime-intelligence-boss-dumisani-khumalo-senior-police-officials-sue-state-for-r112m-over-alleged-malicious-prosecution/",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IdVNnYXlrd21JN1lfcHdUVDV2a0N1OEhOQWVoYWZxbEVuR3VCVnlLT1RvUzFOZ2JTdUNOcGJjcEpIUkxrZUp3MngwQlFKNW83bjAwWC1iMWtDZ1dSRkEzVVNxYWRXS00?oc=5",
+        "https://www.citizen.co.za/sport/rugby/springboks-team-france-nations-champs-final-libbok-flyhalf/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Springboks name Libbok at flyhalf for Nations Championship final against France",
+          "subject": "Springboks team selection vs France"
+        },
+        {
+          "headline": "Crime Intelligence boss Dumisani Khumalo and top cops sue state for R112m",
+          "subject": "Dumisani Khumalo malicious prosecution lawsuit"
+        },
+        {
+          "headline": "AB de Villiers claims Australia ball-tampered from first Test of 2018 series",
+          "subject": "AB de Villiers ball-tampering claim"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b044f7dfb49201520e4c58c",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b044f735fa57e36d0dbfdf4",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b044f70d39fa53288485a3e",
+          "url": null,
+          "status": "error"
+        }
+      },
+      "captions": {
+        "youtube": "Libbok starts at flyhalf for Boks \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Top cops sue state for R112m\n\u2022 AB de Villiers claims Australia ball-tampered\nAccording to The Citizen: Libbok starts at flyhalf for Boks\nAccording to IOL: Top cops sue state for R112m\nAccording to BBC: AB de Villiers claims Australia ball-tampered\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-11-23) News summary. Check linked sources for updates.\n\nSources:\nBBC \u2014 https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IdVNnYXlrd21JN1lfcHdUVDV2a0N1OEhOQWVoYWZxbEVuR3VCVnlLT1RvUzFOZ2JTdUNOcGJjcEpIUkxrZUp3MngwQlFKNW83bjAwWC1iMWtDZ1dSRkEzVVNxYWRXS00?oc=5\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-11-23-crime-intelligence-boss-dumisani-khumalo-senior-police-officials-sue-state-for-r112m-over-alleged-malicious-prosecution/\nThe Citizen \u2014 https://www.citizen.co.za/sport/rugby/springboks-team-france-nations-champs-final-libbok-flyhalf/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Libbok starts at flyhalf for Boks \ud83c\uddff\ud83c\udde6\n\nAlso today: Top cops sue state for R112m \u00b7 AB de Villiers claims Australia ball-tampered\n\nFollow for tomorrow's 30 seconds.\n\nSources: The Citizen, IOL, BBC (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Libbok starts at flyhalf for Boks \ud83c\uddff\ud83c\udde6\n\nAlso today: Top cops sue state for R112m \u00b7 AB de Villiers claims Australia ball-tampered\n\nFollow for tomorrow's 30 seconds.\n\nSources: The Citizen, IOL, BBC (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "de68cc53-6940-41a2-ac73-117f82cf40bb"
+    },
+    "2026-11-24": {
+      "video_id": 52,
+      "status": "posted",
+      "approval_actor": null,
+      "content_hash": "62fc468d49b37dd089ed57d09eda512811c4526141113f0ae0cd577b938b36c3",
+      "story_urls": [
+        "https://www.citizen.co.za/news/south-africa/gauteng-water-police-six-bodies-severe-storms-flooding/",
+        "https://www.dailymaverick.co.za/article/2026-11-24-killer-cops-and-the-hidden-drug-empire-the-secrets-witness-t-planned-to-expose/",
+        "https://www.timeslive.co.za/sport/2026-11-24-pirates-produce-stunning-late-show-to-beat-arrows-and-return-to-top-of-log/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Affidavit: alleged R1-million-a-day heroin syndicate used police officers to kill rivals",
+          "subject": "Madlanga Commission drug syndicate allegations"
+        },
+        {
+          "headline": "Gauteng water police recover six bodies after storms, including two 10-year-old girls",
+          "subject": "Gauteng storm deaths"
+        },
+        {
+          "headline": "Orlando Pirates score two late goals to beat Arrows and return to top of the league",
+          "subject": "Orlando Pirates PSL win"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b0605439dd8377af123926e",
+          "url": "https://www.instagram.com/reel/DgJn3J8T0c0/",
+          "status": "sent"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b0605419dd8377af12391e8",
+          "url": "https://www.tiktok.com/@sain30news/video/7711954140405959943?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+          "status": "sent"
+        },
+        "youtube": {
+          "buffer_post_id": "6b060540e57cd4af41f87108",
+          "url": "https://www.youtube.com/shorts/llq1idlxQZQ",
+          "status": "sent"
+        }
+      }
+    },
+    "2026-11-25": {
+      "video_id": 53,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "aaccb5e5244fffa6bab4169c242cf1ee302bce5275e769d9af8a916bdef76623",
+      "story_urls": [
+        "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdDZLamlib25MLWxKMHJtX1pZRzZGeHJJekNrQllZWWJwMGJ5WS00Q3FQbUg0cFFhdnNTZkZDZEEwa0VlTk84OFRyMUtjR0t5LVdTNjkzaUxUbzU2ckF6TUh2MnliRmc0MkpqZVczZ1NsN0RSeU5Beno3emlpR25SWnNYMHplR3lQNWVINENDTHVxREVZbEtoY0VTb1dwVXhJMVN1UkhrbXIxOUN0RWg1cHRfNm9sSjU2QzU2NnVwdVlFUkJnSkZia1UxYlZJQmhVa2ZPWnpuV0U5QU5GSUFqYlBjdnM3eWxadDhRbDhZMEJzelZ2cmRhQUpaQzQtb3BNMTk1MFZ4VHRlVjFvWW9jTTF6OXVuWnpSeVNFQi1VcUh0YUpicE1aU2h0cw?oc=5",
+        "https://www.enca.com/news-top-stories/no-grounds-mercy-gauteng-serial-coffee-thief-gets-three-years-behind-bars",
+        "https://www.enca.com/sport/springboks-want-win-nations-championship-erasmus-kolisi"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Springboks want Nations Championship title for banned coach Rassie Erasmus",
+          "subject": "Springboks Nations Championship final"
+        },
+        {
+          "headline": "74-year-old with 19 previous theft convictions gets 3 years for stealing coffee worth R1 919",
+          "subject": "74-year-old coffee thief sentence"
+        },
+        {
+          "headline": "SA father and son 3D-print world's fastest quadcopter at 408 mph",
+          "subject": "Peregreen 4 quadcopter Guinness record"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b07e36863939e1d0081838d",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b07e35c63939e1d008181ab",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b07e3577cb39d7aa35cfec9",
+          "url": "https://www.youtube.com/watch?v=JpAngtUjK8A",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Springboks chase title for banned coach \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 74-year-old gets 3 years for coffee theft\n\u2022 Father and son set drone speed record\nAccording to eNCA: Springboks chase title for banned coach\nAccording to eNCA: 74-year-old gets 3 years for coffee theft\nAccording to Futura, le m\u00e9dia qui explore le monde: Father and son set drone speed record\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-11-26) News summary. Check linked sources for updates.\n\nSources:\nFutura, le m\u00e9dia qui explore le monde \u2014 https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdDZLamlib25MLWxKMHJtX1pZRzZGeHJJekNrQllZWWJwMGJ5WS00Q3FQbUg0cFFhdnNTZkZDZEEwa0VlTk84OFRyMUtjR0t5LVdTNjkzaUxUbzU2ckF6TUh2MnliRmc0MkpqZVczZ1NsN0RSeU5Beno3emlpR25SWnNYMHplR3lQNWVINENDTHVxREVZbEtoY0VTb1dwVXhJMVN1UkhrbXIxOUN0RWg1cHRfNm9sSjU2QzU2NnVwdVlFUkJnSkZia1UxYlZJQmhVa2ZPWnpuV0U5QU5GSUFqYlBjdnM3eWxadDhRbDhZMEJzelZ2cmRhQUpaQzQtb3BNMTk1MFZ4VHRlVjFvWW9jTTF6OXVuWnpSeVNFQi1VcUh0YUpicE1aU2h0cw?oc=5\neNCA \u2014 https://www.enca.com/news-top-stories/no-grounds-mercy-gauteng-serial-coffee-thief-gets-three-years-behind-bars\neNCA \u2014 https://www.enca.com/sport/springboks-want-win-nations-championship-erasmus-kolisi\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\nPhoto: Rassie Erasmus by Forever Sports, Wikimedia Commons (CC BY 4.0)\nhttps://commons.wikimedia.org/wiki/File:Rassie_Erasmus_July_2026.jpg \u00b7 https://creativecommons.org/licenses/by/4.0\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Springboks chase title for banned coach \ud83c\uddff\ud83c\udde6\n\nAlso today: 74-year-old gets 3 years for coffee theft \u00b7 Father and son set drone speed record\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, Futura, le m\u00e9dia qui explore le monde (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\nPhoto: Rassie Erasmus by Forever Sports, Wikimedia Commons (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Springboks chase title for banned coach \ud83c\uddff\ud83c\udde6\n\nAlso today: 74-year-old gets 3 years for coffee theft \u00b7 Father and son set drone speed record\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, Futura, le m\u00e9dia qui explore le monde (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\nPhoto: Rassie Erasmus by Forever Sports, Wikimedia Commons (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "7463326b-75a2-4781-87d6-024c646c575d",
+      "note": "made 26 Nov as make-up for missed 25 Nov (Actions billing block)"
+    },
+    "2026-11-26": {
+      "video_id": 54,
+      "status": "posted",
+      "approval_actor": null,
+      "content_hash": "1c4db36011758e0b33b4b428748d540b0fdb1e4dbf4e118119aede4535d5cfc2",
+      "story_urls": [
+        "https://iol.co.za/news/crime-and-courts/2026-11-26-family-friend-sentenced-to-life-for-rape-of-14-year-old-girl-after-getting-her-drunk/",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWdkWTQxRGxvWnhpcVlCYkN0T2NaNFFiNUpLR2JQTmY0Sk5EV3psZ3dFOU9feEZHekFjN1JRc3M5SFFrSFBwVWVvZjIzalhHaVZ3YjgzLXg5QW5EMjFlTDFSdEN1blAzR2IwcWx4TTNTNXIxQkhpeER4ekxNN21rckZBT2xYWTFVNmw1OTVB?oc=5",
+        "https://www.timeslive.co.za/news/south-africa/2026-11-26-sa-company-prepares-to-make-the-monthly-anti-hiv-pill-but-will-the-government-buy-it/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Family friend sentenced to life for rape of 14-year-old girl",
+          "subject": "Mpho Bodigelo rape sentence"
+        },
+        {
+          "headline": "Sassa warns grant beneficiaries: Ignore messages and risk losing your grant",
+          "subject": "Sassa grant warning"
+        },
+        {
+          "headline": "SA company Aspen prepares to make monthly anti-HIV pill, but state may buy cheaper",
+          "subject": "Aspen monthly anti-HIV pill"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b07eba17cb39d7aa3608098",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b07eba063939e1d0084f031",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b07eb9fd96a331f4a721195",
+          "url": null,
+          "status": "scheduled"
+        }
+      }
+    },
+    "2026-11-28": {
+      "video_id": 55,
+      "status": "posted",
+      "approval_actor": null,
+      "content_hash": "983c15b72281e7f3703cc83f30a22f605b82d9af98635662a71376715946105f",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2026-11-28-r326-billion-how-south-africans-plan-to-spend-their-money-this-december/",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUw3R2FqQTFNTm1pRUNSakw1UE1tQjlOVUV0YmtlRGgzb1BXcnc4bVkxd0NsSjYtWWVwOVAtZ09SMTdqSy15RHRSckVib0VPdnFsNGJ2d0VXbmxpREdHVUtrNDVTOWJkZWtSUmR0RFEyVjI4bHpNWDRCUzNYQ3VRN2JLeE5UZHRTa2YtckYtVGF6TGxjR0cwRzFNYkVkLThXQ19UTGhXa0lzRWVRWTBFM0RqaWtHM0NkQzFfQkp3QVF5bWN5OTNGZ2s0d3lWNG9raXhQLVY5V0NCUi1wa0FJcA?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxORlptRk11X3p5YXRicjdqZi1UbnF1MDB6TjFwcXBXd1NKQWxCZWhzTFhFTmtpQkpIRi1YRmstUzhuam5HLTBwSElTT0YwM0ltaDliaUI1N3N0RFR3Z0Jab0VWUkhocms4Y0RmMWtVaWU1ZWxVMVk2YktYZXBYYjltdWFGOXk3Y2xHQnVILTJGZGpySk5RWUxmaElHYkRCdHRsYmtCdGJvMmdCMW9wNkNkUkxYTWxJZEpXQ3VOUjVHaw?oc=5",
+        "https://www.citizen.co.za/news/558-650-trns-identified-siu-flags-foreign-nationals-possible-abuse-of-nsfas-and-raf/",
+        "https://www.citizen.co.za/sport/rugby/south-africa-v-france-five-classic-clashes/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Springboks face France in Nations Championship final, Kolisi calls it most important Test of year",
+          "subject": "Springboks Nations Championship final"
+        },
+        {
+          "headline": "SIU flags 558,650 tax reference numbers over possible Nsfas and RAF abuse",
+          "subject": "SIU TRN investigation"
+        },
+        {
+          "headline": "South Africans expected to spend record R326 billion this December",
+          "subject": "Festive season spending"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b0b60de64285fb3374595f1",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b0b60dd5d4376bde3e7872a",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b0b60dc5e276ead9fe07812",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
+      "note": "made 29 Nov 01:00 SAST on the Mac (Actions billing block); booked 29 Nov 06:00; filed under 28 Nov so a second 29 Nov edition can run"
+    },
+    "2026-11-29": {
+      "video_id": 56,
+      "status": "posted",
+      "approval_actor": null,
+      "content_hash": "3c6156887ef3603566c777d61bcd3a1150e06ef73b5e4c00dccc3dd5d7375806",
+      "story_urls": [
+        "https://mybroadband.co.za/news/science/680643-small-south-african-town-in-the-middle-of-nowhere-where-radio-signals-on-an-exoplanet-63-light-years-away-were-first-detected.html",
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU3JhM2I3MTdETUhhYnh3bXh0WTZnbVRDUEY3YzZHbDNUcHpORTI4ejdCc19FOWFQR2pXNnpJS1M2Y0VoVUVNZzNmRXFSZE9KWUZ6NGdxNDkzemxKRlU5cE5kS1h5ek55ODdzYWxpSVU2RmZISmoyRG5ZUVcwc19NV08zZ0lHWk9leGVxblk5WEstZnM3aVhzdlZSc2MzZUlQVXFQRFdGSU9PMXBsQURva3RJbHUwbWt2ZjZXeVFVVk1Lam9wR1NsZjB6S0dqSlVxYmFCeEQtQlZGMXZwOEFfank2X1NaSnlMRTI0eHNNZWYwblBXX1NidG14SQ?oc=5",
+        "https://www.citizen.co.za/sport/soccer/local-soccer/rayners-hat-trick-lifts-sundowns-above-orlando-pirates/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Iqraam Rayners hat-trick lifts Mamelodi Sundowns above Orlando Pirates",
+          "subject": "Iqraam Rayners hat-trick for Sundowns"
+        },
+        {
+          "headline": "Radio signals from an exoplanet 63 light-years away were first detected in Carnarvon",
+          "subject": "Carnarvon exoplanet radio detection"
+        },
+        {
+          "headline": "Former Woolworths cleaner makes same as PRASA, Transnet and RAF CEOs selling street food",
+          "subject": "Woolworths cleaner street food income comparison"
+        }
+      ],
+      "mood_mix": "light",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b0b647264285fb33746c814",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b0b64715e276ead9fe1b890",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b0b646f64285fb33746c75e",
+          "url": null,
+          "status": "scheduled"
+        }
+      }
+    },
+    "2026-11-30": {
+      "video_id": 2,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "3ddaf7b5eee30ece1c22c24f0d6bbd63bfb261cc4f63b98d01a8bb7f41175e34",
+      "story_urls": [
+        "https://businesstech.co.za/news/government/886731/municipalities-to-punish-homeowners-with-fines-up-to-r120000-or-jail-time-for-washing-their-cars/",
+        "https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/tyla-beats-global-music-heavyweights-to-win-big-at-2026-soul-train-awards/",
+        "https://www.dailymaverick.co.za/article/2026-11-30-calls-for-caution-as-russian-doctor-dies-in-hippo-attack-at-lake-st-lucia/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "South African singer Tyla wins big at the 2026 Soul Train Awards",
+          "subject": "Tyla Soul Train Awards win"
+        },
+        {
+          "headline": "Russian tourist killed by hippo while walking at night near Lake St Lucia",
+          "subject": "Hippo attack at Lake St Lucia"
+        },
+        {
+          "headline": "Several municipalities can fine or jail homeowners up to R120,000 for washing cars under water rules",
+          "subject": "Municipal water restriction car-wash penalties"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b0d774bb4a6658092d20c64",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b0d77405b27ba8359bdc4f3",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b0d773c5b27ba8359bdc332",
+          "url": "https://www.youtube.com/watch?v=n2rf6t3tgIY",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Tyla wins big at Soul Train Awards \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Russian tourist killed by hippo\n\u2022 Washing your car could cost R120,000\nAccording to The Citizen: Tyla wins big at Soul Train Awards\nAccording to Daily Maverick: Russian tourist killed by hippo\nAccording to BusinessTech: Washing your car could cost R120,000\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-11-30) News summary. Check linked sources for updates.\n\nSources:\nBusinessTech \u2014 https://businesstech.co.za/news/government/886731/municipalities-to-punish-homeowners-with-fines-up-to-r120000-or-jail-time-for-washing-their-cars/\nDaily Maverick \u2014 https://www.dailymaverick.co.za/article/2026-11-30-calls-for-caution-as-russian-doctor-dies-in-hippo-attack-at-lake-st-lucia/\nThe Citizen \u2014 https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/tyla-beats-global-music-heavyweights-to-win-big-at-2026-soul-train-awards/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Tyla wins big at Soul Train Awards \ud83c\uddff\ud83c\udde6\n\nAlso today: Russian tourist killed by hippo \u00b7 Washing your car could cost R120,000\n\nFollow for tomorrow's 30 seconds.\n\nSources: The Citizen, Daily Maverick, BusinessTech (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Tyla wins big at Soul Train Awards \ud83c\uddff\ud83c\udde6\n\nAlso today: Russian tourist killed by hippo \u00b7 Washing your car could cost R120,000\n\nFollow for tomorrow's 30 seconds.\n\nSources: The Citizen, Daily Maverick, BusinessTech (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "7980eac0-168e-4bcc-a59c-bf9ad12bab60"
+    },
+    "2026-12-01": {
+      "video_id": 1,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "c51faac7722df74a658f573c2b57392e4523f0bba160e2d6307bf16cdbd1a423",
+      "story_urls": [
+        "https://iol.co.za/business/2026-12-01-easyequities-sets-8pm-restoration-target-after-brutal-day-for-purple-group-on-jse/",
+        "https://iol.co.za/news/south-africa/2026-12-01-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches/",
+        "https://iol.co.za/news/world/2026-12-01-oscar-winner-michael-caine-dead-at-93-us-media/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Oscar-winning actor Michael Caine dies at 93",
+          "subject": "Michael Caine death"
+        },
+        {
+          "headline": "Home Affairs expands Smart ID and passport services to 868 bank branches",
+          "subject": "Home Affairs bank branch ID services"
+        },
+        {
+          "headline": "EasyEquities clients locked out for sixth day, 8pm restoration target",
+          "subject": "EasyEquities platform outage"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b0f2b47afe7d4ff7a8995b7",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b0f2b3c306cdf2338eaabe9",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b0f2b37afe7d4ff7a897544",
+          "url": "https://www.youtube.com/watch?v=mkHwFYNBF0g",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Oscar-winning actor Michael Caine dies at 93 \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Smart IDs and passports at bank branches\n\u2022 EasyEquities clients locked out day six\nAccording to IOL: Oscar-winning actor Michael Caine dies at 93\nAccording to IOL: Smart IDs and passports at bank branches\nAccording to IOL: EasyEquities clients locked out day six\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-01) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/business/2026-12-01-easyequities-sets-8pm-restoration-target-after-brutal-day-for-purple-group-on-jse/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-01-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches/\nIOL \u2014 https://iol.co.za/news/world/2026-12-01-oscar-winner-michael-caine-dead-at-93-us-media/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Oscar-winning actor Michael Caine dies at 93 \ud83c\uddff\ud83c\udde6\n\nAlso today: Smart IDs and passports at bank branches \u00b7 EasyEquities clients locked out day six\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Oscar-winning actor Michael Caine dies at 93 \ud83c\uddff\ud83c\udde6\n\nAlso today: Smart IDs and passports at bank branches \u00b7 EasyEquities clients locked out day six\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "bb30fa75-cb46-4006-a61c-ab6660765616"
+    },
+    "2026-12-02": {
+      "video_id": 2,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "598c264f8c9b745a7bd52c3496bfb62692648bcd9c501e5cac012eeb93931dc1",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2026-12-02-search-continues-for-missing-14-year-old-boy-at-hermanus-beach/",
+        "https://mybroadband.co.za/news/software/681291-south-african-high-school-dropout-who-built-a-software-company-backed-by-johann-rupert-and-sold-its-products-to-nasa.html",
+        "https://www.moneyweb.co.za/news/international/from-dalio-to-gates-titans-of-business-mourn-warren-buffett/",
+        "https://www.timeslive.co.za/news/south-africa/2026-12-02-search-continues-for-missing-14-year-old-at-onrus/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Search continues for missing 14-year-old boy at Onrus Beach near Hermanus",
+          "subject": "Missing boy at Onrus Beach"
+        },
+        {
+          "headline": "Warren Buffett, investing legend, dies at 96",
+          "subject": "Warren Buffett death"
+        },
+        {
+          "headline": "SA high school dropout built software company backed by Johann Rupert and sold products to NASA",
+          "subject": "Dave Blakey software company"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b100a7ea025ae277b9341bc",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b100a7260f4a9e9a5456438",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b100a6fc8fd4a300f3950e6",
+          "url": "https://www.youtube.com/watch?v=OdOcMCv6QhY",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Search continues for missing Onrus boy \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Investing legend Buffett dies at 96\n\u2022 South African dropout sells software to NASA\nAccording to IOL, TimesLIVE: Search continues for missing Onrus boy\nAccording to Moneyweb: Investing legend Buffett dies at 96\nAccording to MyBroadband: South African dropout sells software to NASA\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-02) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-02-search-continues-for-missing-14-year-old-boy-at-hermanus-beach/\nMoneyweb \u2014 https://www.moneyweb.co.za/news/international/from-dalio-to-gates-titans-of-business-mourn-warren-buffett/\nMyBroadband \u2014 https://mybroadband.co.za/news/software/681291-south-african-high-school-dropout-who-built-a-software-company-backed-by-johann-rupert-and-sold-its-products-to-nasa.html\nTimesLIVE \u2014 https://www.timeslive.co.za/news/south-africa/2026-12-02-search-continues-for-missing-14-year-old-at-onrus/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Search continues for missing Onrus boy \ud83c\uddff\ud83c\udde6\n\nAlso today: Investing legend Buffett dies at 96 \u00b7 South African dropout sells software to NASA\n\nFollow for tomorrow's 30 seconds.\n\nSources: TimesLIVE, IOL, Moneyweb, MyBroadband (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Search continues for missing Onrus boy \ud83c\uddff\ud83c\udde6\n\nAlso today: Investing legend Buffett dies at 96 \u00b7 South African dropout sells software to NASA\n\nFollow for tomorrow's 30 seconds.\n\nSources: TimesLIVE, IOL, Moneyweb, MyBroadband (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "e71c4e6a-1505-4336-a658-540976fa3aa0"
+    },
+    "2026-12-03": {
+      "video_id": 3,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "936540e65083120932623c5eb83608046e10ce638cc2d0ef89cd03f7ebe3c7fa",
+      "story_urls": [
+        "https://iol.co.za/sport/rugby/springboks/2026-12-03-springbok-faf-de-klerk-and-family-embroiled-in-r415m-court-battle-over-ponzi-scheme2/",
+        "https://www.citizen.co.za/news/south-africa/education/nsfas-funding-crisis-deepens-as-r20bn-shortfall-threatens-2027-applications/",
+        "https://www.sabcnews.com/sabcnews/family-questions-sisters-cremation-after-122-bodies-uncovered-in-wc/",
+        "https://www.sabcnews.com/sabcnews/funeral-parlour-owner-arrested-following-discovery-of-122-bodies/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Springbok Faf de Klerk and family in R41.5m court battle over alleged Ponzi scheme",
+          "subject": "Faf de Klerk Eskrid Trust court battle"
+        },
+        {
+          "headline": "Funeral parlour owner arrested after 122 bodies found in Western Cape",
+          "subject": "Western Cape funeral parlour bodies"
+        },
+        {
+          "headline": "NSFAS faces R20bn shortfall, threatening 2027 student applications",
+          "subject": "NSFAS student funding"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b116a490486f6e453f156f5",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b116a3eb513ce20871b9d21",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b116a3aa4f6933b6cbaad3e",
+          "url": "https://www.youtube.com/watch?v=NEk3vW7Nwgc",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Faf de Klerk in R41.5m court fight \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Police probe funeral parlour bodies\n\u2022 NSFAS short R20bn for 2027\nAccording to IOL: Faf de Klerk in R41.5m court fight\nAccording to SABC News: Police probe funeral parlour bodies\nAccording to The Citizen: NSFAS short R20bn for 2027\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-03) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/sport/rugby/springboks/2026-12-03-springbok-faf-de-klerk-and-family-embroiled-in-r415m-court-battle-over-ponzi-scheme2/\nSABC News \u2014 https://www.sabcnews.com/sabcnews/family-questions-sisters-cremation-after-122-bodies-uncovered-in-wc/\nSABC News \u2014 https://www.sabcnews.com/sabcnews/funeral-parlour-owner-arrested-following-discovery-of-122-bodies/\nThe Citizen \u2014 https://www.citizen.co.za/news/south-africa/education/nsfas-funding-crisis-deepens-as-r20bn-shortfall-threatens-2027-applications/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts\n\nNews summary. Check linked sources for updates.",
+        "tiktok": "Faf de Klerk in R41.5m court fight \ud83c\uddff\ud83c\udde6\n\nAlso today: Police probe funeral parlour bodies \u00b7 NSFAS short R20bn for 2027\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, SABC News, The Citizen (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Faf de Klerk in R41.5m court fight \ud83c\uddff\ud83c\udde6\n\nAlso today: Police probe funeral parlour bodies \u00b7 NSFAS short R20bn for 2027\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, SABC News, The Citizen (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "dcd924a3-4945-4844-aff7-86967a23457a"
+    },
+    "2026-12-04": {
+      "video_id": 4,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "9d33f95ad8d396b63c3ea8d81da296bd5eaf78f1b23079be07e86d5aad7dd64d",
+      "story_urls": [
+        "https://businesstech.co.za/news/energy/887699/huge-turn-for-petrol-prices-in-south-africa/",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tOU1UYzdyNkRwUER1VjA5NVlBYklZaENkQmVHazdvQWx2dVo5bGhIbHNvUTI0R3N1WTdzck9xd280dXRSS3dpX2FMYzYwVWlCdDhoRXd5dkpZb3N4cEdKQ3ZidlNuOWlzUlow?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tTmlURXNjZzdLQnBmdktHR1JOWVlMOUNUTGs0THY0SEEzcFhzM3Q3cGltblQ2bkxVSVMwY1NsY045WTk0UVBwdzFrX0tmZWNPNWE1TUVVRXVzTU1TeklYa1FoMGVueE9wS1Iw?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQklTT2E5Q2ZhTk1NT1Z6U2k1c1RoUXRjWFpjMXF2YnVXblFNYnRWdnliUzhURFY2bG5QQXB3dzVUeEJMMDJMd1o3a1JoWjNFV3VidU9meUV3RnZzb1dudkNTVTBWVHRuYnVqTG9RakJTc1BIWjk4M2U0Sm04bHltREpRSkhRZGJYOURJMHY4R3lRU05w?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNak5YNXhPSFh4UlJqSjVwMlFwWTFESlZPVDktZDhSUHltT0RvUXNmNlg1X1NHMDVjUmg0OVlSZVViQmRzNFp1bUZ4ZlluUXp2V05ySjQ2ZjBNZ1JiOEl3X3pBRGx1MXRPNkdyM2FPaXpLcTZweDBZZXBpTkNKNkRkNlFvSmthWE1zTDZaaHlpUk90NlBNVDBqaWlZWWsyNHNhSWtwT3NfRHN6Y2hBcjAxZHNvNkZTdmhiUFExamRES3dETm1wclBHSQ?oc=5",
+        "https://www.citizen.co.za/sport/another-world-record-sa-swimmer-pieter-coetze/",
+        "https://www.sabcnews.com/sabcnews/second-gold-medal-for-coetze-at-world-aquatics-championships/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "SA swimmer Pieter Coetz\u00e9 breaks 50m backstroke world record at World Aquatics Championships",
+          "subject": "Pieter Coetz\u00e9 world record"
+        },
+        {
+          "headline": "January petrol price cut on the cards after huge data turn",
+          "subject": "Petrol price cut expected"
+        },
+        {
+          "headline": "Nigel Owens gives verdict on controversial France v Springboks finish",
+          "subject": "France v Springboks controversy"
+        }
+      ],
+      "mood_mix": "light",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b12bbe389e9db00187ead8e",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b12bbd852f78f3bb220c515",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b12bbd460279ccfc29eb45d",
+          "url": "https://www.youtube.com/watch?v=gJIH3XEuIJ8",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Pieter Coetz\u00e9 breaks 50m backstroke world record \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Petrol price cut likely in January\n\u2022 Former ref verdict on Boks finish\nAccording to SABC News, The Citizen: Pieter Coetz\u00e9 breaks 50m backstroke world record\nAccording to BusinessTech: Petrol price cut likely in January\nAccording to Planet Rugby, SA Rugby magazine: Former ref verdict on Boks finish\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-04) News summary. Check linked sources for updates.\n\nSources:\nBusinessTech \u2014 https://news.google.com/rss/articles/CBMilAFBVV95cUxNQklTT2E5Q2ZhTk1NT1Z6U2k1c1RoUXRjWFpjMXF2YnVXblFNYnRWdnliUzhURFY2bG5QQXB3dzVUeEJMMDJMd1o3a1JoWjNFV3VidU9meUV3RnZzb1dudkNTVTBWVHRuYnVqTG9RakJTc1BIWjk4M2U0Sm04bHltREpRSkhRZGJYOURJMHY4R3lRU05w?oc=5\nBusinessTech \u2014 https://businesstech.co.za/news/energy/887699/huge-turn-for-petrol-prices-in-south-africa/\nPlanet Rugby \u2014 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNak5YNXhPSFh4UlJqSjVwMlFwWTFESlZPVDktZDhSUHltT0RvUXNmNlg1X1NHMDVjUmg0OVlSZVViQmRzNFp1bUZ4ZlluUXp2V05ySjQ2ZjBNZ1JiOEl3X3pBRGx1MXRPNkdyM2FPaXpLcTZweDBZZXBpTkNKNkRkNlFvSmthWE1zTDZaaHlpUk90NlBNVDBqaWlZWWsyNHNhSWtwT3NfRHN6Y2hBcjAxZHNvNkZTdmhiUFExamRES3dETm1wclBHSQ?oc=5\nSA Rugby magazine \u2014 https://news.google.com/rss/articles/CBMia0FVX3lxTE0tOU1UYzdyNkRwUER1VjA5NVlBYklZaENkQmVHazdvQWx2dVo5bGhIbHNvUTI0R3N1WTdzck9xd280dXRSS3dpX2FMYzYwVWlCdDhoRXd5dkpZb3N4cEdKQ3ZidlNuOWlzUlow?oc=5\nSA Rugby magazine \u2014 https://news.google.com/rss/articles/CBMia0FVX3lxTE4tTmlURXNjZzdLQnBmdktHR1JOWVlMOUNUTGs0THY0SEEzcFhzM3Q3cGltblQ2bkxVSVMwY1NsY045WTk0UVBwdzFrX0tmZWNPNWE1TUVVRXVzTU1TeklYa1FoMGVueE9wS1Iw?oc=5\nSABC News \u2014 https://www.sabcnews.com/sabcnews/second-gold-medal-for-coetze-at-world-aquatics-championships/\nThe Citizen \u2014 https://www.citizen.co.za/sport/another-world-record-sa-swimmer-pieter-coetze/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Pieter Coetz\u00e9 breaks 50m backstroke world record \ud83c\uddff\ud83c\udde6\n\nAlso today: Petrol price cut likely in January \u00b7 Former ref verdict on Boks finish\n\nFollow for tomorrow's 30 seconds.\n\nSources: SABC News, The Citizen, BusinessTech, Planet Rugby, SA Rugby magazine (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Pieter Coetz\u00e9 breaks 50m backstroke world record \ud83c\uddff\ud83c\udde6\n\nAlso today: Petrol price cut likely in January \u00b7 Former ref verdict on Boks finish\n\nFollow for tomorrow's 30 seconds.\n\nSources: SABC News, The Citizen, BusinessTech, Planet Rugby, SA Rugby magazine (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "319bbace-007e-4a86-8dd2-b5c21edb0811"
+    },
+    "2026-12-05": {
+      "video_id": 1,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "8cd77061bf5849bd4d49729ebe894a815f0962edfe52ec073f2db7e5b1531fa1",
+      "story_urls": [
+        "https://businesstech.co.za/news/business/887812/government-to-pay-r11-billion-to-nationalise-a-private-company-worth-only-r1-8-billion-in-south-africa/",
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN2k5eDVrWlpQbFpsUlpaQUFYNVRRVGhvMmZoWUFwWDZFTmlNWFFIMGVzSTF0MW53aFpiNEFlS052RkZFNUVoM05QbE9DVndGOFpQdWMxdkVhc1BfdTdoOVEwUjJyMkJtQXdMaGJ1WFRxeE5hcFYtRE5RS1ZlNlBpWE5DeS1ObU1GdkQybUI1Y2FGazZZZ2w5cV9kUU85VWNVVXVFTXdFOHcwZ05NZU8yNnlwdTNiQ3hXREJLVGYzZHpRT0FWeVE0QUFnZFRKQ1pFNFBZVWV2REx4X05acWlkSTZyVkRZQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUZBQ3VONjF3bkVMVWdISVZneWY5Tk5ZREV3WUdyRXhtaGRXOENGREdVWnNBYkV1SUd2Y0xXTUVFNTNTYWZkNVZ2ZnYwdVQ3UDVReGp2RDVCUVlYQ0M1WmxuaXhMNGtUSVdGTFVreGs3UnB0VjFYdC1CRnZua1Q3WHA2MzM5T1hRNXc?oc=5",
+        "https://www.citizen.co.za/news/six-killed-in-kzn-crash/",
+        "https://www.citizen.co.za/sport/rugby/blitzboks-outlast-aussies-opener-cape-town-sevens/",
+        "https://www.enca.com/news-top-stories/six-killed-crash-umfolozi"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Blitzboks beat Australia 19-12 in Cape Town Sevens opener",
+          "subject": "Blitzboks Cape Town Sevens"
+        },
+        {
+          "headline": "Six killed in head-on car-truck crash in KwaZulu-Natal",
+          "subject": "KwaZulu-Natal crash"
+        },
+        {
+          "headline": "Government to pay R11 billion for steelmaker worth only R1.8 billion",
+          "subject": "Steelmaker nationalisation"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b140bc8ad82c0e450197027",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b140bbda0f36ef161db204d",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b140bb9b72dcf877c319433",
+          "url": "https://www.youtube.com/watch?v=kVXUVbqPYC0",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Blitzboks beat Australia in Cape Town opener \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Six killed in KwaZulu-Natal crash\n\u2022 Government to pay R11bn for R1.8bn firm\nAccording to News24, The Citizen: Blitzboks beat Australia in Cape Town opener\nAccording to The Citizen, eNCA: Six killed in KwaZulu-Natal crash\nAccording to BusinessTech: Government to pay R11bn for R1.8bn firm\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-05) News summary. Check linked sources for updates.\n\nSources:\nBusinessTech \u2014 https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN2k5eDVrWlpQbFpsUlpaQUFYNVRRVGhvMmZoWUFwWDZFTmlNWFFIMGVzSTF0MW53aFpiNEFlS052RkZFNUVoM05QbE9DVndGOFpQdWMxdkVhc1BfdTdoOVEwUjJyMkJtQXdMaGJ1WFRxeE5hcFYtRE5RS1ZlNlBpWE5DeS1ObU1GdkQybUI1Y2FGazZZZ2w5cV9kUU85VWNVVXVFTXdFOHcwZ05NZU8yNnlwdTNiQ3hXREJLVGYzZHpRT0FWeVE0QUFnZFRKQ1pFNFBZVWV2REx4X05acWlkSTZyVkRZQQ?oc=5\nBusinessTech \u2014 https://businesstech.co.za/news/business/887812/government-to-pay-r11-billion-to-nationalise-a-private-company-worth-only-r1-8-billion-in-south-africa/\nNews24 \u2014 https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUZBQ3VONjF3bkVMVWdISVZneWY5Tk5ZREV3WUdyRXhtaGRXOENGREdVWnNBYkV1SUd2Y0xXTUVFNTNTYWZkNVZ2ZnYwdVQ3UDVReGp2RDVCUVlYQ0M1WmxuaXhMNGtUSVdGTFVreGs3UnB0VjFYdC1CRnZua1Q3WHA2MzM5T1hRNXc?oc=5\nThe Citizen \u2014 https://www.citizen.co.za/news/six-killed-in-kzn-crash/\nThe Citizen \u2014 https://www.citizen.co.za/sport/rugby/blitzboks-outlast-aussies-opener-cape-town-sevens/\neNCA \u2014 https://www.enca.com/news-top-stories/six-killed-crash-umfolozi\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Blitzboks beat Australia in Cape Town opener \ud83c\uddff\ud83c\udde6\n\nAlso today: Six killed in KwaZulu-Natal crash \u00b7 Government to pay R11bn for R1.8bn firm\n\nFollow for tomorrow's 30 seconds.\n\nSources: News24, The Citizen, eNCA, BusinessTech (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Blitzboks beat Australia in Cape Town opener \ud83c\uddff\ud83c\udde6\n\nAlso today: Six killed in KwaZulu-Natal crash \u00b7 Government to pay R11bn for R1.8bn firm\n\nFollow for tomorrow's 30 seconds.\n\nSources: News24, The Citizen, eNCA, BusinessTech (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "36fea6b7-14c1-4737-8a27-9809e3c2c5bb"
+    },
+    "2026-12-06": {
+      "video_id": 2,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "7b963d386269a3fa6e81a16367165192fbe31f355d865fc9d768cc8ed5b0fb80",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2026-12-06-update-two-south-africans-among-eight-civilians-killed-in-pakistan-mining-project-attack/",
+        "https://www.citizen.co.za/news/dirco-calls-for-justice-after-2-south-africans-killed-in-pakistan/",
+        "https://www.enca.com/news-top-stories/more-arrests-expected-cape-town-funeral-fraud-probe",
+        "https://www.sabcnews.com/sabcnews/banyana-banyana-advance-to-last-stage-of-world-cup-qualifiers/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "More arrests expected after 122 bodies found in Cape Town funeral fraud probe",
+          "subject": "Cape Town funeral fraud bodies"
+        },
+        {
+          "headline": "Two South Africans among eight civilians killed in Pakistan mine attack",
+          "subject": "South Africans killed in Pakistan mine attack"
+        },
+        {
+          "headline": "Banyana Banyana beat Uzbekistan 3-0 to advance to last stage of World Cup qualifiers",
+          "subject": "Banyana Banyana World Cup qualifier win"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b1561198f3fff7d72f6bdfb",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b15610e1c202fc1dc8d7963",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b15610a1835e1e9e951b0a8",
+          "url": "https://www.youtube.com/watch?v=ebh_bjVCEvY",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Police find more than 100 bodies \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 SA pair killed in Pakistan mine attack\n\u2022 Banyana advance in World Cup qualifiers\nAccording to eNCA: Police find more than 100 bodies\nAccording to IOL, The Citizen: SA pair killed in Pakistan mine attack\nAccording to SABC News: Banyana advance in World Cup qualifiers\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-06) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-06-update-two-south-africans-among-eight-civilians-killed-in-pakistan-mining-project-attack/\nSABC News \u2014 https://www.sabcnews.com/sabcnews/banyana-banyana-advance-to-last-stage-of-world-cup-qualifiers/\nThe Citizen \u2014 https://www.citizen.co.za/news/dirco-calls-for-justice-after-2-south-africans-killed-in-pakistan/\neNCA \u2014 https://www.enca.com/news-top-stories/more-arrests-expected-cape-town-funeral-fraud-probe\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts\n\nNews summary. Check linked sources for updates.",
+        "tiktok": "Police find more than 100 bodies \ud83c\uddff\ud83c\udde6\n\nAlso today: SA pair killed in Pakistan mine attack \u00b7 Banyana advance in World Cup qualifiers\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, IOL, The Citizen, SABC News (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Police find more than 100 bodies \ud83c\uddff\ud83c\udde6\n\nAlso today: SA pair killed in Pakistan mine attack \u00b7 Banyana advance in World Cup qualifiers\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, IOL, The Citizen, SABC News (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "5924af3c-eee8-40ea-b451-3e9782adb679"
+    },
+    "2026-12-07": {
+      "video_id": 3,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "a929ba84da80c2afa1451c192e0eb6689454e153fba20142cab6d3f9e3d856fc",
+      "story_urls": [
+        "https://iol.co.za/news/crime-and-courts/2026-12-07-siu-recovers-r569-million-in-water-sector-corruption-crackdown-362-matters-referred-to-npa/",
+        "https://iol.co.za/news/politics/2026-12-07-mashabas-100-day-rescue-plan-johannesburg-has-just-eight-days-cash/",
+        "https://iol.co.za/news/south-africa/2026-12-07-culture-must-never-come-at-the-expense-of-human-life-parliament-reacts-to-12-initiation-deaths/",
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMlV3em1zOEhRWDBlQnZUT1ZNLXVFNUE2UV8wTmRwTXo2bUFfTzEyVUNqU3RKTXpKM3FNMWxBMGhHSXRzNDZCalJabGV0VURBUHBBV0NQSElOejlzaWwtX1lpMVdfelBwRkpQU1M2bmRPV2l2QWpjUDFWRTBLbmt6V3VuaHVHcTE0eFJleVVvZ01QTWRSaFcwV1BPWnVyOVo3U0NsaTBUR2hDNUU5bTN5c1owS2l5ZnZDQi1pZ1l3Skg3RTBPbFZDNkZjTnlQT0JvajNnaDdZdS1jUQ?oc=5",
+        "https://www.enca.com/news-top-stories-videos/25-years-address-joburg-infrastructure-backlog-mashaba"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Parliament calls for urgent intervention after 12 initiation deaths in Eastern Cape",
+          "subject": "Eastern Cape initiation deaths"
+        },
+        {
+          "headline": "SIU recovers R569m in water corruption crackdown; 362 matters referred to NPA",
+          "subject": "SIU water sector corruption recovery"
+        },
+        {
+          "headline": "Mashaba: Joburg has eight days' cash and a 25-year infrastructure backlog",
+          "subject": "Johannesburg cash crisis and infrastructure backlog"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b16b8d9a69bda72a9d268a2",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b16b8ce8eac4f3b92f0ee19",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b16b8caa69bda72a9d25dd7",
+          "url": "https://www.youtube.com/watch?v=BjMAbie45ig",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Twelve initiates reported dead in Eastern Cape \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 SIU recovers R569m in water corruption\n\u2022 Joburg has eight days' cash\nAccording to IOL: Twelve initiates reported dead in Eastern Cape\nAccording to IOL: SIU recovers R569m in water corruption\nAccording to IOL, eNCA: Joburg has eight days' cash\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-07) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMlV3em1zOEhRWDBlQnZUT1ZNLXVFNUE2UV8wTmRwTXo2bUFfTzEyVUNqU3RKTXpKM3FNMWxBMGhHSXRzNDZCalJabGV0VURBUHBBV0NQSElOejlzaWwtX1lpMVdfelBwRkpQU1M2bmRPV2l2QWpjUDFWRTBLbmt6V3VuaHVHcTE0eFJleVVvZ01QTWRSaFcwV1BPWnVyOVo3U0NsaTBUR2hDNUU5bTN5c1owS2l5ZnZDQi1pZ1l3Skg3RTBPbFZDNkZjTnlQT0JvajNnaDdZdS1jUQ?oc=5\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-12-07-siu-recovers-r569-million-in-water-sector-corruption-crackdown-362-matters-referred-to-npa/\nIOL \u2014 https://iol.co.za/news/politics/2026-12-07-mashabas-100-day-rescue-plan-johannesburg-has-just-eight-days-cash/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-07-culture-must-never-come-at-the-expense-of-human-life-parliament-reacts-to-12-initiation-deaths/\neNCA \u2014 https://www.enca.com/news-top-stories-videos/25-years-address-joburg-infrastructure-backlog-mashaba\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Twelve initiates reported dead in Eastern Cape \ud83c\uddff\ud83c\udde6\n\nAlso today: SIU recovers R569m in water corruption \u00b7 Joburg has eight days' cash\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Twelve initiates reported dead in Eastern Cape \ud83c\uddff\ud83c\udde6\n\nAlso today: SIU recovers R569m in water corruption \u00b7 Joburg has eight days' cash\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "dea82df3-c1d4-444c-826b-4e951226c896"
+    },
+    "2026-12-08": {
+      "video_id": 1,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "558f79d02b0167c614fb5b050ad39fe84a1d807272338db2bb1be32568849761",
+      "story_urls": [
+        "https://businesstech.co.za/news/government/888168/r1-5-billion-and-up-to-15-years-of-pension-savings-disappear-in-south-africa/",
+        "https://iol.co.za/news/south-africa/2026-12-08-im-always-going-to-be-a-pro-childhood-friend-remembers-thando-mngomenis-words-growing-up/",
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcHdGYmVZTmZETnpQdktXOGtjS3pIalpwQXAwMjZiWUtITWM3S2lpc3FaQm1XN3pZSG1NNk9kUUI0MU5zU0h1Q3Zhb21rVWFZX0ZGTEU4MUxEWEd2NzF1NHA4VHZPcVo2OXZfd3U1T3kwX2RoZWh1ZE9iV24wdmZ4Qy1DNTVUM1o3Uk5NcFc1WW1HV0ZkUGc3TVhLLWt6RFRVaU5vVjhiRXNrOWV5V0JJcGJBc2VLNXdLdjE1M3ltV2ZadkROaG5xeXdTU1BYTjR1MlY1bV9QRGxadEtJNnR1dk8tdUtrMTE1?oc=5",
+        "https://www.enca.com/news/enca-news-bite-thando-mngomeni-tributes-navi-pillay-oslo-and-man-uniteds-fixture-complaint-8"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Tributes pour in after former Bafana midfielder Thando Mngomeni found with fatal stab wounds",
+          "subject": "Thando Mngomeni fatal stabbing"
+        },
+        {
+          "headline": "Faf de Klerk may not get his R11 million back after trust is provisionally sequestrated",
+          "subject": "Faf de Klerk trust sequestration"
+        },
+        {
+          "headline": "South African municipalities owe R1.5 billion in unpaid pension fund contributions",
+          "subject": "Municipal pension fund arrears"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b18721ce3d31b1ced9dc5af",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b18721add3a6b538fc54477",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b187215a90b513fe6328aca",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
+      "reason": "generation failed before an edition was created",
+      "captions": {
+        "youtube": "Former Bafana midfielder found fatally stabbed \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Faf de Klerk may lose R11 million\n\u2022 Municipalities owe R1.5 billion in pension debt\nAccording to IOL, eNCA: Former Bafana midfielder found fatally stabbed\nAccording to News24: Faf de Klerk may lose R11 million\nAccording to BusinessTech: Municipalities owe R1.5 billion in pension debt\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-08) News summary. Check linked sources for updates.\n\nSources:\nBusinessTech \u2014 https://businesstech.co.za/news/government/888168/r1-5-billion-and-up-to-15-years-of-pension-savings-disappear-in-south-africa/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-08-im-always-going-to-be-a-pro-childhood-friend-remembers-thando-mngomenis-words-growing-up/\nNews24 \u2014 https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcHdGYmVZTmZETnpQdktXOGtjS3pIalpwQXAwMjZiWUtITWM3S2lpc3FaQm1XN3pZSG1NNk9kUUI0MU5zU0h1Q3Zhb21rVWFZX0ZGTEU4MUxEWEd2NzF1NHA4VHZPcVo2OXZfd3U1T3kwX2RoZWh1ZE9iV24wdmZ4Qy1DNTVUM1o3Uk5NcFc1WW1HV0ZkUGc3TVhLLWt6RFRVaU5vVjhiRXNrOWV5V0JJcGJBc2VLNXdLdjE1M3ltV2ZadkROaG5xeXdTU1BYTjR1MlY1bV9QRGxadEtJNnR1dk8tdUtrMTE1?oc=5\neNCA \u2014 https://www.enca.com/news/enca-news-bite-thando-mngomeni-tributes-navi-pillay-oslo-and-man-uniteds-fixture-complaint-8\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts\n\nNews summary. Check linked sources for updates.",
+        "tiktok": "Former Bafana midfielder found fatally stabbed \ud83c\uddff\ud83c\udde6\n\nAlso today: Faf de Klerk may lose R11 million \u00b7 Municipalities owe R1.5 billion in pension debt\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, IOL, News24, BusinessTech (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Former Bafana midfielder found fatally stabbed \ud83c\uddff\ud83c\udde6\n\nAlso today: Faf de Klerk may lose R11 million \u00b7 Municipalities owe R1.5 billion in pension debt\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, IOL, News24, BusinessTech (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "4d0da8bd-5b9f-450e-ab79-bc82e659553c"
+    },
+    "2026-12-09": {
+      "video_id": 2,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "81755aa4448945284e72d15552c00f828f110cfa77e22ae3b4fc5ca268660f39",
+      "story_urls": [
+        "https://iol.co.za/news/politics/2026-12-09-mashaba-moves-to-scrap-free-water-for-johannesburg-residents-who-can-afford-to-pay/",
+        "https://www.enca.com/lifestyle-top-stories/tyla-strikes-chord-obama-she-makes-his-favourite-songs-list",
+        "https://www.enca.com/sport-top-stories/springboks-assistant-coach-mzwandile-stick-handed-two-match-suspension"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Springboks assistant coach Mzwandile Stick handed two-match suspension",
+          "subject": "Mzwandile Stick suspension"
+        },
+        {
+          "headline": "Johannesburg could scrap free 6-kilolitre water for residents who can afford to pay",
+          "subject": "Johannesburg free water policy"
+        },
+        {
+          "headline": "Tyla's 'She Did It Again' makes Barack Obama's favourite songs list",
+          "subject": "Tyla Obama favourite songs list"
+        }
+      ],
+      "mood_mix": "light",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b195a401786b06abd689833",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b195a341786b06abd688344",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b195a2f12e91330f09bd11a",
+          "url": "https://www.youtube.com/watch?v=qtjUmkwhRGE",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Springbok coach Stick banned two matches \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Joburg may scrap free water for rich\n\u2022 Tyla makes Obama's song list\nAccording to eNCA: Springbok coach Stick banned two matches\nAccording to IOL: Joburg may scrap free water for rich\nAccording to eNCA: Tyla makes Obama's song list\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-09) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/politics/2026-12-09-mashaba-moves-to-scrap-free-water-for-johannesburg-residents-who-can-afford-to-pay/\neNCA \u2014 https://www.enca.com/lifestyle-top-stories/tyla-strikes-chord-obama-she-makes-his-favourite-songs-list\neNCA \u2014 https://www.enca.com/sport-top-stories/springboks-assistant-coach-mzwandile-stick-handed-two-match-suspension\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\nPhoto: Rassie Erasmus by Forever Sports, Wikimedia Commons (CC BY 4.0)\nhttps://commons.wikimedia.org/wiki/File:Rassie_Erasmus_July_2026.jpg \u00b7 https://creativecommons.org/licenses/by/4.0\nPhoto: Herman Mashaba by US Embassy South Africa, Wikimedia Commons (Public domain)\nhttps://commons.wikimedia.org/wiki/File:Consul_General_Christopher_Rowan_with_Mayor_Mashaba_and_former_D.C._Mayor_Athony_Williams_(2).jpg\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Springbok coach Stick banned two matches \ud83c\uddff\ud83c\udde6\n\nAlso today: Joburg may scrap free water for rich \u00b7 Tyla makes Obama's song list\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\nPhoto: Rassie Erasmus by Forever Sports, Wikimedia Commons (CC BY 4.0)\nPhoto: Herman Mashaba by US Embassy South Africa, Wikimedia Commons (Public domain)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Springbok coach Stick banned two matches \ud83c\uddff\ud83c\udde6\n\nAlso today: Joburg may scrap free water for rich \u00b7 Tyla makes Obama's song list\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\nPhoto: Rassie Erasmus by Forever Sports, Wikimedia Commons (CC BY 4.0)\nPhoto: Herman Mashaba by US Embassy South Africa, Wikimedia Commons (Public domain)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "5c67c9ee-a47f-478b-9df1-72fb6d807bf9"
+    },
+    "2026-12-10": {
+      "video_id": 3,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "31d5cb71d932fea6e79f7192a69571dde74b5535b125f1612b098438692ce50d",
+      "story_urls": [
+        "https://iol.co.za/business/economy/2026-12-10-januworry-fuel-prices-big-diesel-cut-on-the-cards-but-petrol-faces-uncertain-outlook/",
+        "https://iol.co.za/news/crime-and-courts/2026-12-10-kzn-police-arrest-68530-suspects-and-recover-1398-firearms-in-five-months/",
+        "https://www.enca.com/news-top-stories/livestream-navi-pillay-receives-nobel-peace-prize",
+        "https://www.timeslive.co.za/news/south-africa/2026-12-09-watch-live-nobel-peace-prize-ceremony/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "South African judge Navi Pillay receives the 2026 Nobel Peace Prize in Oslo",
+          "subject": "Navi Pillay Nobel Peace Prize"
+        },
+        {
+          "headline": "KwaZulu-Natal police arrest 68,530 suspects and recover 1,398 firearms in five months",
+          "subject": "KwaZulu-Natal crime statistics"
+        },
+        {
+          "headline": "Diesel prices could fall by more than R1 per litre in January",
+          "subject": "January fuel price outlook"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b1bb0fd60700427dece9c62",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b1bb0f2c1057e0cdfe8100d",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b1bb0ee8bef3245b3660f66",
+          "url": "https://www.youtube.com/watch?v=PPWsjY4PnBA",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Judge Navi Pillay wins Nobel Peace Prize \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 KZN police arrest 68,530 suspects\n\u2022 Diesel could drop over R1 a litre\nAccording to TimesLIVE, eNCA: Judge Navi Pillay wins Nobel Peace Prize\nAccording to IOL: KZN police arrest 68,530 suspects\nAccording to IOL: Diesel could drop over R1 a litre\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-10) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/business/economy/2026-12-10-januworry-fuel-prices-big-diesel-cut-on-the-cards-but-petrol-faces-uncertain-outlook/\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-12-10-kzn-police-arrest-68530-suspects-and-recover-1398-firearms-in-five-months/\nTimesLIVE \u2014 https://www.timeslive.co.za/news/south-africa/2026-12-09-watch-live-nobel-peace-prize-ceremony/\neNCA \u2014 https://www.enca.com/news-top-stories/livestream-navi-pillay-receives-nobel-peace-prize\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Judge Navi Pillay wins Nobel Peace Prize \ud83c\uddff\ud83c\udde6\n\nAlso today: KZN police arrest 68,530 suspects \u00b7 Diesel could drop over R1 a litre\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, TimesLIVE, IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Judge Navi Pillay wins Nobel Peace Prize \ud83c\uddff\ud83c\udde6\n\nAlso today: KZN police arrest 68,530 suspects \u00b7 Diesel could drop over R1 a litre\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, TimesLIVE, IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "7c610ee7-bf0e-4769-824f-aef2ad918ea5"
+    },
+    "2026-12-11": {
+      "status": "posted",
+      "reason": "4.8 GB free under /Users/damoncarle/actions-runners/sa30/_work/ContentEngine/ContentEngine/data",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b1bf683c493c6a0e7243e46",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b1bf6827b8c73c0b974fc3d",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b1bf680c8ba57817f864e4b",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
+      "video_id": 5,
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "7978a0331ec9f0aeef16f97245822dbb2eb478d96f6a9ca4cb8a8ea61231bfad",
+      "story_urls": [
+        "https://iol.co.za/news/2026-12-11-durban-metro-police-issue-road-closures-and-traffic-warning-ahead-of-saturday-double-header-at-moses-mabhida-and-kings-park/",
+        "https://iol.co.za/news/politics/2026-12-11-health-minister-welcomes-raid-on-pretoria-salon-over-illegal-weight-loss-drugs/",
+        "https://iol.co.za/news/south-africa/2026-12-11-carling-knockout-cup-final-where-to-watch-where-to-park-and-what-to-know/",
+        "https://iol.co.za/news/south-africa/gauteng/2026-12-11-gauteng-kidnappings-and-cash-in-transit-robberies-surge-despite-decline-in-serious-crime/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Gauteng kidnappings and cash-in-transit robberies surge despite drop in serious crime",
+          "subject": "Gauteng second-quarter crime statistics"
+        },
+        {
+          "headline": "Hawks raid Pretoria salon over illegal weight-loss drugs",
+          "subject": "Hawks raid on Pretoria salon"
+        },
+        {
+          "headline": "Chiefs and Pirates meet in Carling Knockout Cup final in Durban",
+          "subject": "Carling Knockout Cup final: Kaizer Chiefs vs Orlando Pirates"
+        }
+      ],
+      "mood_mix": "mixed",
+      "captions": {
+        "youtube": "Gauteng kidnappings and cash-in-transit robberies up \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Hawks raid Garsfontein salon over illegal medicines\n\u2022 Chiefs and Pirates in Knockout Cup final\nAccording to IOL: Gauteng kidnappings and cash-in-transit robberies up\nAccording to IOL: Hawks raid Garsfontein salon over illegal medicines\nAccording to IOL: Chiefs and Pirates in Knockout Cup final\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-11) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/2026-12-11-durban-metro-police-issue-road-closures-and-traffic-warning-ahead-of-saturday-double-header-at-moses-mabhida-and-kings-park/\nIOL \u2014 https://iol.co.za/news/politics/2026-12-11-health-minister-welcomes-raid-on-pretoria-salon-over-illegal-weight-loss-drugs/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-11-carling-knockout-cup-final-where-to-watch-where-to-park-and-what-to-know/\nIOL \u2014 https://iol.co.za/news/south-africa/gauteng/2026-12-11-gauteng-kidnappings-and-cash-in-transit-robberies-surge-despite-decline-in-serious-crime/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts\n\nNews summary. Check linked sources for updates.",
+        "tiktok": "Gauteng kidnappings and cash-in-transit robberies up \ud83c\uddff\ud83c\udde6\n\nAlso today: Hawks raid Garsfontein salon over illegal medicines \u00b7 Chiefs and Pirates in Knockout Cup final\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Gauteng kidnappings and cash-in-transit robberies up \ud83c\uddff\ud83c\udde6\n\nAlso today: Hawks raid Garsfontein salon over illegal medicines \u00b7 Chiefs and Pirates in Knockout Cup final\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "0b55e19e-9c90-4cf5-a8c1-2d8bf7f31f27"
+    },
+    "2026-12-12": {
+      "video_id": 6,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "579c6f0ef98262b1570b65102dbbc1264b4794d6d6b13c5744857caf1280de40",
+      "story_urls": [
+        "https://iol.co.za/news/world/2026-12-12-massive-explosions-at-serbian-explosives-plant-leave-700-injured-and-town-devastated/",
+        "https://www.timeslive.co.za/news/world/2026-12-12-blasts-at-serbian-defence-facility-cause-deaths-700-injured/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Serbian defence plant explosions leave town devastated and 700 injured",
+          "subject": "Serbian Prva Iskra explosives plant blasts"
+        }
+      ],
+      "mood_mix": "all_heavy",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b1d6251e4127730e16a1fe5",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b1d6246eb81417f371666e0",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b1d62426424bceeb222d927",
+          "url": "https://www.youtube.com/watch?v=LTCjjO4sg8Q",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Seven hundred hurt in Serbian plant blasts \ud83c\uddff\ud83c\udde6\n\nAccording to IOL, TimesLIVE: Seven hundred hurt in Serbian plant blasts\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-12) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/world/2026-12-12-massive-explosions-at-serbian-explosives-plant-leave-700-injured-and-town-devastated/\nTimesLIVE \u2014 https://www.timeslive.co.za/news/world/2026-12-12-blasts-at-serbian-defence-facility-cause-deaths-700-injured/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Seven hundred hurt in Serbian plant blasts \ud83c\uddff\ud83c\udde6\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, TimesLIVE (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Seven hundred hurt in Serbian plant blasts \ud83c\uddff\ud83c\udde6\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, TimesLIVE (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "5be6430c-9dc2-4921-966e-c19783fbda8e"
+    },
+    "2026-12-13": {
+      "video_id": 7,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "f9a58092f6ea8f2356b25f457781585ffb458b4f9001e4d34da269936712a29b",
+      "story_urls": [
+        "https://iol.co.za/news/crime-and-courts/2026-12-13-five-killed-in-head-on-crash-on-mpumalangas-n11/",
+        "https://iol.co.za/news/south-africa/2026-12-13-bma-stops-more-than-1000-travellers-attempting-illegal-entry-during-festive-season-rush/",
+        "https://mybroadband.co.za/news/security/683441-pick-n-pay-asap-offline-after-hackers-access-customers-private-details.html",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3dDT0hwTlRsbjV1ZFNxVXFwc3F5QkJicDhCR1lGb0pPSGNveWZVcmhsWFdkaDFITEZ1YmJmTUFMMzBNVm5ZRWxSVXExb3JpV1RfZW9UQk9yS0dZRGV5T2Z5aVVzVGlQak05c0FfNFhPRmNqdzZNMDR2R0hteVNESGkweTdrWnBBZVd4aVR4OFpiOGZsN2VOM3FKNHp5bDBB?oc=5"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Five people, including four children, killed in Mpumalanga N11 head-on crash",
+          "subject": "N11 head-on crash fatalities"
+        },
+        {
+          "headline": "Pick n Pay ASAP! taken offline after hackers access customers' private details",
+          "subject": "Pick n Pay ASAP! cyberattack"
+        },
+        {
+          "headline": "Border Management Authority stops more than 1,000 travellers attempting illegal entry",
+          "subject": "BMA festive-season border enforcement"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b1ed2f2bee0e9daaef3445c",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b1ed2e6bee0e9daaef34421",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b1ed2e374fb133409655708",
+          "url": "https://www.youtube.com/watch?v=It2hWwi8MbM",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Five killed in Mpumalanga head-on crash \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Pick n Pay ASAP! offline after hack\n\u2022 1,000 stopped from entering SA illegally\nAccording to IOL: Five killed in Mpumalanga head-on crash\nAccording to MyBroadband: Pick n Pay ASAP! offline after hack\nAccording to IOL: 1,000 stopped from entering SA illegally\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-13) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3dDT0hwTlRsbjV1ZFNxVXFwc3F5QkJicDhCR1lGb0pPSGNveWZVcmhsWFdkaDFITEZ1YmJmTUFMMzBNVm5ZRWxSVXExb3JpV1RfZW9UQk9yS0dZRGV5T2Z5aVVzVGlQak05c0FfNFhPRmNqdzZNMDR2R0hteVNESGkweTdrWnBBZVd4aVR4OFpiOGZsN2VOM3FKNHp5bDBB?oc=5\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-12-13-five-killed-in-head-on-crash-on-mpumalangas-n11/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-13-bma-stops-more-than-1000-travellers-attempting-illegal-entry-during-festive-season-rush/\nMyBroadband \u2014 https://mybroadband.co.za/news/security/683441-pick-n-pay-asap-offline-after-hackers-access-customers-private-details.html\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Five killed in Mpumalanga head-on crash \ud83c\uddff\ud83c\udde6\n\nAlso today: Pick n Pay ASAP! offline after hack \u00b7 1,000 stopped from entering SA illegally\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, MyBroadband (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Five killed in Mpumalanga head-on crash \ud83c\uddff\ud83c\udde6\n\nAlso today: Pick n Pay ASAP! offline after hack \u00b7 1,000 stopped from entering SA illegally\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, MyBroadband (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "b2e22137-853f-457c-bc2d-c4d25e64979f"
+    },
+    "2026-12-14": {
+      "video_id": 8,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "3d8729ef9f7800ba35a24a04fdca606d5868ae47e3f45494e8c30c7359b383f3",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2026-12-14-watch-teach-them-maths-not-gender-identity-mom-sparks-school-debate/",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb2E5QlZ3VlNVaWU2d3BWMm4talBfMURDa0ctWm1qdS1RZ2tOR3ZxS0Njai1yOFRqNm80QVBhRVdQYzlMbHlNWVhwTXExdUFHLXE0T2xncWJZbjduZDV6Y2FwU245REZwaWZSVVI0R1p4NWIzX2hpN1doaEpwOTgtM1ZKUVYtQzN2TU1TSVh0YVpYbEtDZHBEbnJXMnVSQzQzQ183b212OXJ3eF9pQlp5ZkhBUm05X3ZWTDIxNXVmUWxSaFUxeG04bw?oc=5",
+        "https://www.sabcnews.com/sabcnews/concourt-to-rule-on-sexual-offences-consent-law-tomorrow/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Trump: no regrets over excluding SA from G20",
+          "subject": "Donald Trump on South Africa G20 exclusion"
+        },
+        {
+          "headline": "Mom sparks debate: 'Teach them maths, not gender identity!'",
+          "subject": "School gender identity curriculum debate"
+        },
+        {
+          "headline": "ConCourt to rule on sexual offences consent law",
+          "subject": "Sexual offences consent law ConCourt ruling"
+        }
+      ],
+      "mood_mix": "light",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b201ec3cc1963c6cca225cb",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b201eb7cc1963c6cca22431",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b201eb1cc1963c6cca2236d",
+          "url": "https://www.youtube.com/watch?v=4aDqH5n9_Rw",
+          "status": "sent"
+        }
+      },
+      "captions": {
+        "youtube": "Trump says no SA G20 regrets \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Parent: Teach maths, not gender identity\n\u2022 ConCourt to rule on consent law\nAccording to News24: Trump says no SA G20 regrets\nAccording to IOL: Parent: Teach maths, not gender identity\nAccording to SABC News: ConCourt to rule on consent law\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-14) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-14-watch-teach-them-maths-not-gender-identity-mom-sparks-school-debate/\nNews24 \u2014 https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb2E5QlZ3VlNVaWU2d3BWMm4talBfMURDa0ctWm1qdS1RZ2tOR3ZxS0Njai1yOFRqNm80QVBhRVdQYzlMbHlNWVhwTXExdUFHLXE0T2xncWJZbjduZDV6Y2FwU245REZwaWZSVVI0R1p4NWIzX2hpN1doaEpwOTgtM1ZKUVYtQzN2TU1TSVh0YVpYbEtDZHBEbnJXMnVSQzQzQ183b212OXJ3eF9pQlp5ZkhBUm05X3ZWTDIxNXVmUWxSaFUxeG04bw?oc=5\nSABC News \u2014 https://www.sabcnews.com/sabcnews/concourt-to-rule-on-sexual-offences-consent-law-tomorrow/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts\n\nNews summary. Check linked sources for updates.",
+        "tiktok": "Trump says no SA G20 regrets \ud83c\uddff\ud83c\udde6\n\nAlso today: Parent: Teach maths, not gender identity \u00b7 ConCourt to rule on consent law\n\nFollow for tomorrow's 30 seconds.\n\nSources: News24, IOL, SABC News (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Trump says no SA G20 regrets \ud83c\uddff\ud83c\udde6\n\nAlso today: Parent: Teach maths, not gender identity \u00b7 ConCourt to rule on consent law\n\nFollow for tomorrow's 30 seconds.\n\nSources: News24, IOL, SABC News (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "2de9c531-db77-41f5-b860-71b5a548b2c9"
+    },
+    "2026-12-15": {
+      "video_id": 9,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "9a6e306e4c9511541bbf79e0ba1b1243685dd0a2c4f2710decc7d77a7319f263",
+      "story_urls": [
+        "https://iol.co.za/news/crime-and-courts/2026-12-15-attorney-advocate-arrested-over-alleged-r600000-bribery-plot-to-free-capo-chichi/",
+        "https://iol.co.za/news/crime-and-courts/2026-12-15-breaking-thando-mngomenis-family-secures-return-of-remains-approaches-court-over-burial-rights/",
+        "https://www.citizen.co.za/news/south-africa/crime/lawyer-advocate-arrested-alleged-plot-kill-prosecutor-free-capo-chichi/",
+        "https://www.enca.com/news-top-stories/thando-mngomenis-family-takes-burial-dispute-court",
+        "https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Lawyer and advocate arrested over alleged plot to kill prosecutor and free Capo Chichi",
+          "subject": "Capo Chichi alleged bribery plot"
+        },
+        {
+          "headline": "Thando Mngomeni's family fights for burial rights in court",
+          "subject": "Thando Mngomeni burial dispute"
+        },
+        {
+          "headline": "Manchester City's appeal over 114 financial rule breaches gets under way",
+          "subject": "Manchester City financial rule breaches appeal"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b211e95e5b7d3c7aa629829",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b211e8ae5b7d3c7aa628489",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b211e87e5b7d3c7aa62837f",
+          "url": null,
+          "status": "error"
+        }
+      },
+      "captions": {
+        "youtube": "Lawyer and advocate arrested over alleged plot \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Former Bafana midfielder's family fights burial\n\u2022 Manchester City financial rule appeal begins\nAccording to IOL, The Citizen: Lawyer and advocate arrested over alleged plot\nAccording to IOL, eNCA: Former Bafana midfielder's family fights burial\nAccording to TimesLIVE: Manchester City financial rule appeal begins\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-15) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-12-15-attorney-advocate-arrested-over-alleged-r600000-bribery-plot-to-free-capo-chichi/\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-12-15-breaking-thando-mngomenis-family-secures-return-of-remains-approaches-court-over-burial-rights/\nThe Citizen \u2014 https://www.citizen.co.za/news/south-africa/crime/lawyer-advocate-arrested-alleged-plot-kill-prosecutor-free-capo-chichi/\nTimesLIVE \u2014 https://www.timeslive.co.za/sport/soccer/2026-12-15-man-citys-appeal-against-114-financial-rule-breaches-gets-under-way/\neNCA \u2014 https://www.enca.com/news-top-stories/thando-mngomenis-family-takes-burial-dispute-court\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts\n\nNews summary. Check linked sources for updates.",
+        "tiktok": "Lawyer and advocate arrested over alleged plot \ud83c\uddff\ud83c\udde6\n\nAlso today: Former Bafana midfielder's family fights burial \u00b7 Manchester City financial rule appeal begins\n\nFollow for tomorrow's 30 seconds.\n\nSources: The Citizen, IOL, eNCA, TimesLIVE (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Lawyer and advocate arrested over alleged plot \ud83c\uddff\ud83c\udde6\n\nAlso today: Former Bafana midfielder's family fights burial \u00b7 Manchester City financial rule appeal begins\n\nFollow for tomorrow's 30 seconds.\n\nSources: The Citizen, IOL, eNCA, TimesLIVE (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "fd2fbeeb-dca0-46a8-a546-af07386dc19e"
+    },
+    "2026-12-16": {
+      "video_id": 10,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "afe2f2a4f11eaff274fb5040bdd77d6540f6c3f405352e92ad926c67afbabef4",
+      "story_urls": [
+        "https://iol.co.za/news/politics/2026-12-16-i-was-a-spy-at-14-thabo-bester-demands-classified-files-from-cyril-ramaphosa/",
+        "https://www.enca.com/lifestyle/festive-fever-warning-bring-and-braai-dont-drink-and-drive",
+        "https://www.enca.com/news-top-stories/bester-claims-being-state-agent-14-implicates-ramaphosa-groenewald-motshekga",
+        "https://www.sabcnews.com/sabcnews/ramaphosa-mourns-poet-and-freedom-fighter-wally-serote-aged-82/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Poet and freedom fighter Wally Serote dies at 82",
+          "subject": "Wally Serote death"
+        },
+        {
+          "headline": "Thabo Bester claims he was secret state agent from age 14, demands classified files",
+          "subject": "Thabo Bester High Court spy claim"
+        },
+        {
+          "headline": "Drunk-driving arrests jump 54% in early December",
+          "subject": "Festive drunk-driving arrests"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b22998ef64b2df6771eac63",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b2299809696fa7f52bcc5e2",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": null,
+          "url": null,
+          "status": "error"
+        }
+      },
+      "captions": {
+        "youtube": "Poet Wally Serote dies at 82 \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Convicted murderer claims secret agent since 14\n\u2022 Drunk-driving arrests jump 54% in early December\nAccording to SABC News: Poet Wally Serote dies at 82\nAccording to IOL, eNCA: Convicted murderer claims secret agent since 14\nAccording to eNCA: Drunk-driving arrests jump 54% in early December\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-16) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/politics/2026-12-16-i-was-a-spy-at-14-thabo-bester-demands-classified-files-from-cyril-ramaphosa/\nSABC News \u2014 https://www.sabcnews.com/sabcnews/ramaphosa-mourns-poet-and-freedom-fighter-wally-serote-aged-82/\neNCA \u2014 https://www.enca.com/lifestyle/festive-fever-warning-bring-and-braai-dont-drink-and-drive\neNCA \u2014 https://www.enca.com/news-top-stories/bester-claims-being-state-agent-14-implicates-ramaphosa-groenewald-motshekga\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\nPhoto: Cyril Ramaphosa by Cesar Itiber\u00ea/PR, Wikimedia Commons (CC BY 2.0)\nhttps://commons.wikimedia.org/wiki/File:Cyril_Ramaphosa_e_Michel_Temer_2_(cropped).jpg \u00b7 https://creativecommons.org/licenses/by/2.0\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Poet Wally Serote dies at 82 \ud83c\uddff\ud83c\udde6\n\nAlso today: Convicted murderer claims secret agent since 14 \u00b7 Drunk-driving arrests jump 54% in early December\n\nFollow for tomorrow's 30 seconds.\n\nSources: SABC News, IOL, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\nPhoto: Cyril Ramaphosa by Cesar Itiber\u00ea/PR, Wikimedia Commons (CC BY 2.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Poet Wally Serote dies at 82 \ud83c\uddff\ud83c\udde6\n\nAlso today: Convicted murderer claims secret agent since 14 \u00b7 Drunk-driving arrests jump 54% in early December\n\nFollow for tomorrow's 30 seconds.\n\nSources: SABC News, IOL, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\nPhoto: Cyril Ramaphosa by Cesar Itiber\u00ea/PR, Wikimedia Commons (CC BY 2.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "4438cac2-089c-4beb-9dbe-35d0f57c3092"
+    },
+    "2026-12-17": {
+      "video_id": 11,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "3f6086c408405460c28304f6a34842e47965f1fddabedb4d1d3173f476cb2bcb",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2026-12-17-former-bafana-bafana-coach-carlos-alberto-parreira-placed-on-ventilator-in-intensive-care/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Former Bafana Bafana coach Carlos Alberto Parreira placed on ventilator in intensive care",
+          "subject": "Carlos Alberto Parreira health"
+        }
+      ],
+      "mood_mix": "light",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b23e92a204cd612b5e988e9",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b23e9299e0b1ec716d5a4dc",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": null,
+          "url": null,
+          "status": "error"
+        }
+      },
+      "captions": {
+        "youtube": "Former Bafana coach on ventilator \ud83c\uddff\ud83c\udde6\n\nAccording to IOL: Former Bafana coach on ventilator\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-17) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-17-former-bafana-bafana-coach-carlos-alberto-parreira-placed-on-ventilator-in-intensive-care/\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Former Bafana coach on ventilator \ud83c\uddff\ud83c\udde6\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Former Bafana coach on ventilator \ud83c\uddff\ud83c\udde6\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "f47755bc-0dec-4e78-abe0-48e26df81770"
+    },
+    "2026-12-18": {
+      "video_id": 12,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "6b36d5b0b673eb75ca2f387ed89983fbf1c7d53ce1d7dcc212b6af9e8fdf7006",
+      "story_urls": [
+        "https://businesstech.co.za/news/energy/889055/eskom-hits-south-africans-with-another-massive-electricity-price-hike-for-2027/",
+        "https://iol.co.za/news/crime-and-courts/2026-12-18-fannie-nkosi-to-spend-christmas-behind-bars-after-court-denies-him-bail/",
+        "https://iol.co.za/news/south-africa/2026-12-18-cosatu-warns-of-electricity-price-as-883-eskom-tariff-hike-hits-consumers/",
+        "https://www.enca.com/news-top-stories/update-fannie-nkosi-spend-christmas-behind-bars",
+        "https://www.enca.com/sport-top-stories/cecilia-molokwane-handed-seven-year-ban-world-netball"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "NERSA approves 8.83% electricity tariff increase for 2027/28",
+          "subject": "Eskom electricity tariff hike 2027/28"
+        },
+        {
+          "headline": "Former SAPS sergeant Fannie Nkosi denied bail before Christmas",
+          "subject": "Fannie Nkosi bail denial"
+        },
+        {
+          "headline": "Former netball boss Cecilia Molokwane banned for seven years",
+          "subject": "Cecilia Molokwane World Netball ban"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b252ea0897aab219c5c5182",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b252e9f18f908a548d49fa1",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b25563d818e37f1e72b5f9e",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
+      "captions": {
+        "youtube": "Power prices to rise 8.8 percent \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Former police sergeant Fannie Nkosi denied bail\n\u2022 Netball boss banned for seven years\nAccording to BusinessTech, IOL: Power prices to rise 8.8 percent\nAccording to IOL, eNCA: Former police sergeant Fannie Nkosi denied bail\nAccording to eNCA: Netball boss banned for seven years\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-18) News summary. Check linked sources for updates.\n\nSources:\nBusinessTech \u2014 https://businesstech.co.za/news/energy/889055/eskom-hits-south-africans-with-another-massive-electricity-price-hike-for-2027/\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-12-18-fannie-nkosi-to-spend-christmas-behind-bars-after-court-denies-him-bail/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-18-cosatu-warns-of-electricity-price-as-883-eskom-tariff-hike-hits-consumers/\neNCA \u2014 https://www.enca.com/news-top-stories/update-fannie-nkosi-spend-christmas-behind-bars\neNCA \u2014 https://www.enca.com/sport-top-stories/cecilia-molokwane-handed-seven-year-ban-world-netball\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts\n\nNews summary. Check linked sources for updates.",
+        "tiktok": "Power prices to rise 8.8 percent \ud83c\uddff\ud83c\udde6\n\nAlso today: Former police sergeant Fannie Nkosi denied bail \u00b7 Netball boss banned for seven years\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, BusinessTech, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Power prices to rise 8.8 percent \ud83c\uddff\ud83c\udde6\n\nAlso today: Former police sergeant Fannie Nkosi denied bail \u00b7 Netball boss banned for seven years\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, BusinessTech, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "4dc413c7-9d82-4b82-b6a5-8df63b7e86dd"
+    },
+    "2026-12-19": {
+      "video_id": 1,
+      "status": "posted",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "936aca2bccbe923c90e614ac8c554c46efc293a085debc2a95a1b7e8abc649bf",
+      "story_urls": [
+        "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown/",
+        "https://mybroadband.co.za/news/security/683832-pick-n-pay-back-online-after-6-day-outage-wip.html",
+        "https://www.enca.com/lifestyle/remember-bhibo-and-bowungakanani-msawawas-hits-take-sa-down-memory-lane",
+        "https://www.enca.com/news-top-stories/r138-billion-municipal-debt-could-threaten-power-supply-ramokgopa-warns",
+        "https://www.sabcnews.com/sabcnews/tributes-continue-to-pour-in-for-msawawa/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Kwaito star Msawawa dies at 37, sparking national tributes",
+          "subject": "Sboniso 'Msawawa' Dlamini death and tributes"
+        },
+        {
+          "headline": "Municipal debt to Eskom hits R138 billion, minister warns power supply at risk",
+          "subject": "Municipal debt to Eskom and power supply risk"
+        },
+        {
+          "headline": "Pick n Pay asap back online after cyberattack exposed 34 customers' data",
+          "subject": "Pick n Pay asap cyberattack and restoration"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b2680fe7424fca923dcb2f0",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b2680fcbd21f8f7dd1bb925",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b2680fb31210491e3458bb4",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
+      "captions": {
+        "youtube": "Kwaito star Msawawa dies at 37 \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Municipal debt to Eskom hits R138 billion\n\u2022 Pick n Pay asap back after breach\nAccording to SABC News, eNCA: Kwaito star Msawawa dies at 37\nAccording to eNCA: Municipal debt to Eskom hits R138 billion\nAccording to IOL, MyBroadband: Pick n Pay asap back after breach\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-19) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown/\nMyBroadband \u2014 https://mybroadband.co.za/news/security/683832-pick-n-pay-back-online-after-6-day-outage-wip.html\nSABC News \u2014 https://www.sabcnews.com/sabcnews/tributes-continue-to-pour-in-for-msawawa/\neNCA \u2014 https://www.enca.com/lifestyle/remember-bhibo-and-bowungakanani-msawawas-hits-take-sa-down-memory-lane\neNCA \u2014 https://www.enca.com/news-top-stories/r138-billion-municipal-debt-could-threaten-power-supply-ramokgopa-warns\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Kwaito star Msawawa dies at 37 \ud83c\uddff\ud83c\udde6\n\nAlso today: Municipal debt to Eskom hits R138 billion \u00b7 Pick n Pay asap back after breach\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, SABC News, MyBroadband, IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Kwaito star Msawawa dies at 37 \ud83c\uddff\ud83c\udde6\n\nAlso today: Municipal debt to Eskom hits R138 billion \u00b7 Pick n Pay asap back after breach\n\nFollow for tomorrow's 30 seconds.\n\nSources: eNCA, SABC News, MyBroadband, IOL (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "a9d21de3-a897-402f-885b-4fa0bdb172e0"
+    }
+  }
+}
