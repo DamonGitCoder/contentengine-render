@@ -1,0 +1,198 @@
+name: SA IN 30 daily bulletin (public render runner)
+
+on:
+  schedule:
+    - cron: '30 12 * * *' # 14:30 SAST: render ~45 min plus GitHub's schedule delays (20 Nov it never fired at 15:30); post booked for 18:00 SAST by publish_when (editorial schedule.publish_utc)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Editorial mode (mock uses no secrets or model services)'
+        type: choice
+        options: [live, mock]
+        default: live
+      publish:
+        description: 'Apply the automatic publication policy after verification and QC'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write # The ledger script writes only refs/heads/sa-in-30-state.
+
+concurrency:
+  group: sa-in-30-daily
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    # 24 Nov: the 12:30 UTC schedule fired at 02:08 SAST the next day and started (and parked) that day's edition
+    # in the middle of the night. A schedule run only counts on its own SAST day (12:00-23:59); manual starts
+    # from cron-job.org always run.
+    runs-on: ubuntu-latest
+    outputs:
+      ok: ${{ steps.window.outputs.ok }}
+    steps:
+      - id: window
+        run: |
+          hour=$(TZ=Africa/Johannesburg date +%H)
+          if [[ "${{ github.event_name }}" != "schedule" || 10#$hour -ge 12 ]]; then echo ok=true >> "$GITHUB_OUTPUT"
+          else echo "Late schedule run at ${hour}h SAST: skipping; the 14:30 cron-job.org start runs today's edition"; echo ok=false >> "$GITHUB_OUTPUT"; fi
+  bulletin:
+    needs: gate
+    if: needs.gate.outputs.ok == 'true' && (github.event_name == 'workflow_dispatch' || vars.SA_IN_30_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ENGINE_DATA_DIR: ${{ github.workspace }}/data
+      ENGINE_RENDER_CONCURRENCY: '4'  # public repos get 4-core runners
+      ENGINE_DIRECTOR_TIMEOUT_S: '4200'  # 70 min: software GL render on a 2-core runner
+      NPM_CONFIG_CACHE: ${{ github.workspace }}/.npm-cache
+      RUN_MODE: ${{ inputs.mode || 'live' }}
+      DO_PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
+      SA_IN_30_PUBLISH_WHEN: ${{ vars.SA_IN_30_PUBLISH_WHEN }}
+      ENGINE_ALLOW_REVOICE: ${{ vars.ENGINE_ALLOW_REVOICE }}
+      GITHUB_TOKEN: ${{ github.token }}
+      DEEPSEEK_API_KEY: ${{ secrets.SA_IN_30_DEEPSEEK_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # optional writer: SA_IN_30_EDITORIAL_PRESET=gemini
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.SA_IN_30_ANTHROPIC_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}  # Declan voice (account voice.engine: elevenlabs)
+      BUFFER_API_KEY: ${{ secrets.SA_IN_30_BUFFER_API_KEY }}  # SA in 30 has its own Buffer account
+      BUFFER_ORGANIZATION_ID: ${{ secrets.BUFFER_ORGANIZATION_ID }}
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      # This repo is public: the engine code is private and is checked out with a read-only deploy key.
+      # Logs and artifacts of a public repo are public, so nothing private is printed or uploaded.
+      - uses: actions/checkout@v4
+        with:
+          repository: DamonGitCoder/ContentEngine
+          ref: main
+          ssh-key: ${{ secrets.CE_DEPLOY_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Restore npm cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/.npm-cache
+          key: sa-in-30-npm-${{ runner.os }}-${{ hashFiles('render/package-lock.json') }}
+      - name: Install platform dependencies
+        run: |
+          if [[ "$RUNNER_OS" == "Linux" ]]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation espeak-ng
+          else
+            # Mac runner: tools are installed once with Homebrew (ffmpeg, espeak-ng, font-dejavu, font-liberation).
+            for tool in ffmpeg espeak-ng; do command -v "$tool" >/dev/null || brew install "$tool"; done
+          fi
+          python -m pip install -e '.[dev]' kokoro-onnx faster-whisper
+          npm ci --prefix render
+          node render/node_modules/@remotion/cli/remotion-cli.js browser ensure
+      - name: Restore Kokoro release files
+        uses: actions/cache@v4
+        with:
+          path: data/models
+          key: sa-in-30-kokoro-model-files-v1.0-7d5df8ec-bca610b8
+      - name: Restore Whisper alignment model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: sa-in-30-whisper-small-en-v1
+      - name: Restore account state and completed stages
+        id: state
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/engine.db
+            data/accounts/sa_in_30
+            render/director/jobs
+          key: sa-in-30-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sa-in-30-state-v2-
+      - name: Register only SA IN 30
+        run: engine account add sa_in_30 --json
+      - name: Fetch authoritative ledger branch
+        id: ledger
+        run: python -m engine.accounts.sa_in_30.ci fetch
+      - name: Fast account and publisher regression tests
+        run: python -m pytest tests/unit/test_sa_in_30.py tests/unit/publish -q
+      - name: Set up verified local voice and alignment
+        id: voice
+        if: env.RUN_MODE == 'live' && steps.ledger.outputs.skip_generation != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m engine.accounts.sa_in_30.ci voice | tee bulletin-voice.json
+      - name: Live generation readiness
+        id: readiness
+        if: env.RUN_MODE == 'live' && steps.ledger.outputs.skip_generation != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine sa-in-30 readiness --json | tee bulletin-readiness.json
+      - name: Generate, fact-check, render and QC
+        id: generate
+        if: steps.ledger.outputs.skip_generation != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ "$RUN_MODE" == "live" ]]; then args+=(--live); fi
+          # A rate limit parks the edition as WAITING_LLM for a short while; resume it instead of giving up.
+          for attempt in 1 2 3 4 5 6; do
+            engine sa-in-30 daily ${args[@]+"${args[@]}"} --retry --json > bulletin-result.json || true
+            cat bulletin-result.json
+            status=$(python -c "import json;print(json.load(open('bulletin-result.json')).get('status',''))" 2>/dev/null || echo "")
+            [[ "$status" == "WAITING_LLM" ]] || break
+            echo "Rate limited (attempt $attempt); waiting 60 s before resuming"
+            sleep 60
+          done
+          python -c "import json,sys;sys.exit(0 if json.load(open('bulletin-result.json')).get('ok') else 1)"
+      - name: Apply automatic publication policy
+        id: publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ "$DO_PUBLISH" != "true" || "$RUN_MODE" == "mock" ]]; then args+=(--dry-run); fi
+          engine sa-in-30 publish --result bulletin-result.json ${args[@]+"${args[@]}"} --json | tee bulletin-publish.json
+      - name: Persist authoritative delivery state
+        if: always() && steps.ledger.outcome == 'success' && env.RUN_MODE == 'live'
+        run: python -m engine.accounts.sa_in_30.ci update
+      - name: Save state even after a failed stage
+        if: always() && steps.state.outcome == 'success'
+        continue-on-error: true  # a cache-service hiccup must not mark a posted edition as failed
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/engine.db
+            data/accounts/sa_in_30
+            render/director/jobs
+          key: sa-in-30-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Keep videos, covers, reports and failure logs
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: sa-in-30-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 14
+          path: |
+            bulletin-*.json
+            data/accounts/sa_in_30/videos/
+      - name: Job summary and optional run notification
+        if: always()
+        env:
+          JOB_RESULT: ${{ job.status }}
+          FAILED_STAGE: ${{ steps.ledger.outcome == 'failure' && 'ledger fetch/reconciliation' || steps.voice.outcome == 'failure' && 'voice setup' || steps.readiness.outcome == 'failure' && 'readiness' || steps.generate.outcome == 'failure' && 'generation' || steps.publish.outcome == 'failure' && 'publication' || 'runner setup/state/artefacts' }}
+        run: python -m engine.accounts.sa_in_30.ci summary
