@@ -1511,6 +1511,39 @@
         "instagram": "Seven killed in head-on R56 crash \ud83c\uddff\ud83c\udde6\n\nAlso today: Two dead after KZN storms \u00b7 NSFAS may not fund new students\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, eNCA, The Citizen (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
       },
       "attempt_id": "e2767a61-71c8-4875-ab52-8ce6ecc9f093"
+    },
+    "2026-12-21": {
+      "video_id": 2,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "cb241027d6827da731fd93e54688ea697e0cae02c17c8657dea400558a77be6b",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2026-12-21-brackenfell-driver-arrested-after-racist-abuse-allegations-and-car-window-smashing/",
+        "https://iol.co.za/news/south-africa/2026-12-21-nfo-warns-south-africans-about-festive-season-scams-targeting-bank-accounts-and-credit-cards/",
+        "https://www.enca.com/news-top-stories/limpopo-bus-crash-kills-14-people-injures-seven-r36"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Brackenfell driver arrested after alleged racist tirade and car-window smash",
+          "subject": "Brackenfell racist road-rage arrest"
+        },
+        {
+          "headline": "Limpopo bus crash kills 14, injures seven after truck jackknifes on R36",
+          "subject": "R36 Limpopo bus crash"
+        },
+        {
+          "headline": "Financial Ombud warns about festive-season scams targeting bank accounts and credit cards",
+          "subject": "Festive financial scams warning"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {},
+      "captions": {
+        "youtube": "Brackenfell driver arrested over alleged racist tirade \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Limpopo bus crash kills 14\n\u2022 Ombud warns about festive bank scams\nAccording to IOL: Brackenfell driver arrested over alleged racist tirade\nAccording to eNCA: Limpopo bus crash kills 14\nAccording to IOL: Ombud warns about festive bank scams\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-21) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-21-brackenfell-driver-arrested-after-racist-abuse-allegations-and-car-window-smashing/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-21-nfo-warns-south-africans-about-festive-season-scams-targeting-bank-accounts-and-credit-cards/\neNCA \u2014 https://www.enca.com/news-top-stories/limpopo-bus-crash-kills-14-people-injures-seven-r36\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
+        "tiktok": "Brackenfell driver arrested over alleged racist tirade \ud83c\uddff\ud83c\udde6\n\nAlso today: Limpopo bus crash kills 14 \u00b7 Ombud warns about festive bank scams\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news",
+        "instagram": "Brackenfell driver arrested over alleged racist tirade \ud83c\uddff\ud83c\udde6\n\nAlso today: Limpopo bus crash kills 14 \u00b7 Ombud warns about festive bank scams\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
+      },
+      "attempt_id": "9447859e-cf93-423b-b4ae-30319da48caf"
     }
   }
 }
