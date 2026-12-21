@@ -1,8 +1,7 @@
 name: SA IN 30 daily bulletin (public render runner)
 
 on:
-  schedule:
-    - cron: '30 12 * * *' # 14:30 SAST: render ~45 min plus GitHub's schedule delays (20 Nov it never fired at 15:30); post booked for 18:00 SAST by publish_when (editorial schedule.publish_utc)
+  # No GitHub schedule: the Cloudflare scheduler (aios-scheduler) starts this at 12:30 UTC and retries; two triggers caused duplicate runs.
   workflow_dispatch:
     inputs:
       mode:
