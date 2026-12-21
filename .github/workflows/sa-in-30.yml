@@ -170,6 +170,15 @@ jobs:
       - name: Persist authoritative delivery state
         if: always() && steps.ledger.outcome == 'success' && env.RUN_MODE == 'live'
         run: python -m engine.accounts.sa_in_30.ci update
+      - name: Prune old drafts so the saved state stays small
+        if: always() && steps.state.outcome == 'success'
+        continue-on-error: true
+        shell: bash
+        run: |
+          # 21 Dec owner: keep only finals. Render job bundles older than 2 days go; videos older than 14 days keep json only.
+          find render/director/jobs -mindepth 1 -maxdepth 1 -type d -mtime +2 -exec rm -rf {} + 2>/dev/null || true
+          find data/accounts/sa_in_30/videos -mindepth 2 -type f -mtime +14 ! -name '*.json' -delete 2>/dev/null || true
+          du -sh data/accounts/sa_in_30 render/director/jobs 2>/dev/null || true
       - name: Save state even after a failed stage
         if: always() && steps.state.outcome == 'success'
         continue-on-error: true  # a cache-service hiccup must not mark a posted edition as failed
@@ -180,16 +189,29 @@ jobs:
             data/accounts/sa_in_30
             render/director/jobs
           key: sa-in-30-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Keep videos, covers, reports and failure logs
+      - name: Collect today's final files only
+        if: always()
+        continue-on-error: true
+        shell: bash
+        run: |
+          # 21 Dec owner: store the final video and its script, never drafts or render parts.
+          mkdir -p keep
+          vid=$(python -c "import json;print(json.load(open('bulletin-result.json')).get('video') or '')" 2>/dev/null || true)
+          d="data/accounts/sa_in_30/videos/$vid"
+          if [[ -n "$vid" && -d "$d" ]]; then
+            for f in video.mp4 cover.png bulletin.json selection.json script.json timings.json publish-plan.json; do
+              [[ -f "$d/$f" ]] && cp "$d/$f" keep/ || true
+            done
+          fi
+          cp bulletin-*.json keep/ 2>/dev/null || true
+      - name: Keep the final video, script and run reports (7-day rotating window)
         if: always()
         continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: sa-in-30-${{ github.run_id }}-${{ github.run_attempt }}
-          retention-days: 14
-          path: |
-            bulletin-*.json
-            data/accounts/sa_in_30/videos/
+          retention-days: 7
+          path: keep/
       - name: Job summary and optional run notification
         if: always()
         env:
