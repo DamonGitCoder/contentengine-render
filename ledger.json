@@ -1560,6 +1560,34 @@
         "instagram": "Brackenfell driver arrested over alleged racist tirade \ud83c\uddff\ud83c\udde6\n\nAlso today: Limpopo bus crash kills 14 \u00b7 Ombud warns about festive bank scams\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, eNCA (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
       },
       "attempt_id": "9447859e-cf93-423b-b4ae-30319da48caf"
+    },
+    "2026-12-22": {
+      "video_id": 3,
+      "status": "FAILED",
+      "approval_actor": null,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "story_urls": [
+        "https://iol.co.za/news/crime-and-courts/2026-12-22-police-shut-down-1011-illegal-shebeens-in-seven-days-as-17501-suspects-arrested/",
+        "https://iol.co.za/news/south-africa/2026-12-22-brenell-recalls-death-by-chocolate-and-bar-one-desserts-over-e-coli/",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUlrN2E4M253U1FVX2VZZ3UwT3g1bmF0RWs0bzN3MU0xdnQ2WmtHT1U0U2RhU25mTXg3UVpCT3h6S3lVelBQVFk5WHRFcVV6RzRKaFpjbEVYMzZTYzZnMG1QMUVSaGFpRmR0TWtGaENLekJwX0xtY2llbS1PcmE3dzhWSE1Ra3NKSHNmYWVULXhxUFJVWVF6X3cwWDN6QQ?oc=5",
+        "https://www.enca.com/news-top-stories/ncc-recalls-death-chocolate-bar-1-frozen-desserts-over-ecoli-contamination"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "NCC recalls Death By Chocolate and Bar-1 frozen desserts over E. coli",
+          "subject": "Brenell Quality Desserts E. coli recall"
+        },
+        {
+          "headline": "Police shut down 1,011 illegal shebeens and arrest 17,501 suspects in seven days",
+          "subject": "Festive season illegal shebeen shutdowns"
+        },
+        {
+          "headline": "Nine lottery winners risk losing nearly R2.9m in prizes",
+          "subject": "Unclaimed lottery prizes deadline"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {}
     }
   }
 }
