@@ -1563,7 +1563,7 @@
     },
     "2026-12-22": {
       "video_id": 3,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "249fcc370bff2f27c2dacf4ff12767fa232f437dc0d5b95fb38b5dcac2905922",
       "story_urls": [
@@ -1587,7 +1587,23 @@
         }
       ],
       "mood_mix": "mixed",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b2ac80662a275bb1b0f49dd",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b2ac80524912a5a0934788c",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b2ac80424912a5a09347847",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "reason": "",
       "captions": {
         "youtube": "Death By Chocolate and Bar-1 recalled \ud83c\uddff\ud83c\udde6\n\nAlso today:\n\u2022 Police shut 1,011 shebeens in seven days\n\u2022 Nine winners risk losing R2.9m in prizes\nAccording to IOL, eNCA: Death By Chocolate and Bar-1 recalled\nAccording to IOL: Police shut 1,011 shebeens in seven days\nAccording to Sowetan: Nine winners risk losing R2.9m in prizes\n\nSA in 30: South Africa's news in 30 seconds, every day. Follow for tomorrow's edition. (2026-12-22) News summary. Check linked sources for updates.\n\nSources:\nIOL \u2014 https://iol.co.za/news/crime-and-courts/2026-12-22-police-shut-down-1011-illegal-shebeens-in-seven-days-as-17501-suspects-arrested/\nIOL \u2014 https://iol.co.za/news/south-africa/2026-12-22-brenell-recalls-death-by-chocolate-and-bar-one-desserts-over-e-coli/\nSowetan \u2014 https://news.google.com/rss/articles/CBMingFBVV95cUxOeUlrN2E4M253U1FVX2VZZ3UwT3g1bmF0RWs0bzN3MU0xdnQ2WmtHT1U0U2RhU25mTXg3UVpCT3h6S3lVelBQVFk5WHRFcVV6RzRKaFpjbEVYMzZTYzZnMG1QMUVSaGFpRmR0TWtGaENLekJwX0xtY2llbS1PcmE3dzhWSE1Ra3NKSHNmYWVULXhxUFJVWVF6X3cwWDN6QQ?oc=5\neNCA \u2014 https://www.enca.com/news-top-stories/ncc-recalls-death-chocolate-bar-1-frozen-desserts-over-ecoli-contamination\nNASA Blue Marble and NASA city lights: public domain.\nEarth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #Shorts",
