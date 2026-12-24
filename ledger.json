@@ -1661,6 +1661,40 @@
         "instagram": "Owlet baby monitors recalled \ud83c\uddff\ud83c\udde6\n\nAlso today: Nine bodies found in Randfontein shooting \u00b7 SASSA offices close, grants continue\n\nFollow for tomorrow's 30 seconds.\n\nSources: IOL, eNCA, EWN (full links on our YouTube).\nNASA Blue Marble (public domain). Earth cloud texture: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi #SAin30 #news"
       },
       "attempt_id": "2fbb3257-c4e7-49f0-8adc-efa76b277692"
+    },
+    "2026-12-24": {
+      "video_id": 5,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "0aef3f2d6d015d3fc8329763dd50c78ed5f26766dc23fe3597814ab7337479ea",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2026-12-24-sahrc-investigates-nota-baloyi-over-tweet-saying-killing-white-people-is-only-solution/",
+        "https://www.citizen.co.za/lifestyle/technology/biggest-supermoon-2026-dazzle-sa-skies-tonight/",
+        "https://www.citizen.co.za/news/christmas-eve-chaos-or-tambo-passengers-miss-flights-acsa-apologises/",
+        "https://www.enca.com/news-top-stories/holidaymakers-report-delays-and-long-queues-or-tambo"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "OR Tambo passengers miss flights as Christmas Eve delays and queues grow",
+          "subject": "OR Tambo flight delays"
+        },
+        {
+          "headline": "SAHRC investigates Nota Baloyi over tweet allegedly calling for killing of white people",
+          "subject": "SAHRC Nota Baloyi hate speech investigation"
+        },
+        {
+          "headline": "Biggest supermoon of 2026 to dazzle SA skies on Christmas Eve",
+          "subject": "Supermoon Christmas Eve"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {},
+      "captions": {
+        "youtube": "Holidaymakers are missing flights at OR Tambo as immigration queues grow on Christmas Eve. The airport has apologised and is talking to the Border Management Authority. Have you ever missed a flight?\n\nAlso in this one: Podcaster Nota Baloyi investigated over tweet; Biggest supermoon of 2026 on Christmas Eve.\n\nSources:\nIOL: https://iol.co.za/news/south-africa/2026-12-24-sahrc-investigates-nota-baloyi-over-tweet-saying-killing-white-people-is-only-solution/\nThe Citizen: https://www.citizen.co.za/news/christmas-eve-chaos-or-tambo-passengers-miss-flights-acsa-apologises/\neNCA: https://www.enca.com/news-top-stories/holidaymakers-report-delays-and-long-queues-or-tambo\nThe Citizen: https://www.citizen.co.za/lifestyle/technology/biggest-supermoon-2026-dazzle-sa-skies-tonight/\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
+        "tiktok": "Holidaymakers are missing flights at OR Tambo as immigration queues grow on Christmas Eve. The airport has apologised and is talking to the Border Management Authority. Have you ever missed a flight?\n\nSources: IOL, The Citizen, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "Holidaymakers are missing flights at OR Tambo as immigration queues grow on Christmas Eve. The airport has apologised and is talking to the Border Management Authority. Have you ever missed a flight?\n\nSources: IOL, The Citizen, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "0723817c-dc04-4ebf-8469-8cd44cfe580f"
     }
   }
 }
