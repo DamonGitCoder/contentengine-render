@@ -1664,7 +1664,7 @@
     },
     "2026-12-24": {
       "video_id": 5,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "0aef3f2d6d015d3fc8329763dd50c78ed5f26766dc23fe3597814ab7337479ea",
       "story_urls": [
@@ -1688,7 +1688,23 @@
         }
       ],
       "mood_mix": "mixed",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b2d1849f4651c6202fbe14a",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b2d184819ced2050ab72dc5",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b2d184dcf4001168b7b2a57",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "youtube": "Holidaymakers are missing flights at OR Tambo as immigration queues grow on Christmas Eve. The airport has apologised and is talking to the Border Management Authority. Have you ever missed a flight?\n\nAlso in this one: Podcaster Nota Baloyi investigated over tweet; Biggest supermoon of 2026 on Christmas Eve.\n\nSources:\nIOL: https://iol.co.za/news/south-africa/2026-12-24-sahrc-investigates-nota-baloyi-over-tweet-saying-killing-white-people-is-only-solution/\nThe Citizen: https://www.citizen.co.za/news/christmas-eve-chaos-or-tambo-passengers-miss-flights-acsa-apologises/\neNCA: https://www.enca.com/news-top-stories/holidaymakers-report-delays-and-long-queues-or-tambo\nThe Citizen: https://www.citizen.co.za/lifestyle/technology/biggest-supermoon-2026-dazzle-sa-skies-tonight/\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
         "tiktok": "Holidaymakers are missing flights at OR Tambo as immigration queues grow on Christmas Eve. The airport has apologised and is talking to the Border Management Authority. Have you ever missed a flight?\n\nSources: IOL, The Citizen, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
