@@ -1711,6 +1711,40 @@
         "instagram": "Holidaymakers are missing flights at OR Tambo as immigration queues grow on Christmas Eve. The airport has apologised and is talking to the Border Management Authority. Have you ever missed a flight?\n\nSources: IOL, The Citizen, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "0723817c-dc04-4ebf-8469-8cd44cfe580f"
+    },
+    "2026-12-25": {
+      "video_id": 6,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "5db0d588bce610e7f3195dcff07a645c648dde982c840d75710712e4dd0112e0",
+      "story_urls": [
+        "https://iol.co.za/news/politics/2026-12-25-sassa-grant-reviews-what-beneficiaries-must-do-to-avoid-payment-suspensions/",
+        "https://iol.co.za/news/south-africa/2026-12-25-can-sassa-demand-your-grant-money-back-what-every-beneficiary-needs-to-know/",
+        "https://iol.co.za/news/south-africa/2026-12-25-nsfas-tightens-rules-for-first-years-as-funding-decisions-for-returning-students-are-delayed/",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkVrWDZWQVo5RmZ2MHJ2bXNqN25XRnhJV2d3TEozS2hiUGtlMGlOdlUxcFVYUGowQ3Q3bDQyQTNqQ3dHR2F2Y1VjUGoxTkxHWVU0Sk5GQ1p5dVVmbnJVR2ZtbjB1c3BVWWNsMFdreFVyX2N6a0xKcDBKUncteG5nZXNURDNGcHlRRWVFMjZfTlcwUDhUSVRSMWJUVGRsTTBZQlE?oc=5"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "SASSA grant review: update your details or risk payment suspension",
+          "subject": "SASSA grant verification and payment suspensions"
+        },
+        {
+          "headline": "Bad news for petrol prices in South Africa in January",
+          "subject": "January petrol price outlook"
+        },
+        {
+          "headline": "NSFAS tightens first-year bursary rule as returning-student decisions are delayed",
+          "subject": "NSFAS 2027 bursary rules"
+        }
+      ],
+      "mood_mix": "light",
+      "platforms": {},
+      "captions": {
+        "youtube": "SASSA is checking grant details. If you get a review notice, update your information and send the right documents so your payment isn't suspended. Have you had to update your grant details?\n\nAlso in this one: Bad news for January petrol prices; First-year NSFAS rule: pass 40% of modules.\n\nSources:\nIOL: https://iol.co.za/news/politics/2026-12-25-sassa-grant-reviews-what-beneficiaries-must-do-to-avoid-payment-suspensions/\nIOL: https://iol.co.za/news/south-africa/2026-12-25-can-sassa-demand-your-grant-money-back-what-every-beneficiary-needs-to-know/\nIOL: https://iol.co.za/news/south-africa/2026-12-25-nsfas-tightens-rules-for-first-years-as-funding-decisions-for-returning-students-are-delayed/\nBusinessTech\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
+        "tiktok": "SASSA is checking grant details. If you get a review notice, update your information and send the right documents so your payment isn't suspended. Have you had to update your grant details?\n\nSources: IOL, BusinessTech\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "SASSA is checking grant details. If you get a review notice, update your information and send the right documents so your payment isn't suspended. Have you had to update your grant details?\n\nSources: IOL, BusinessTech\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "97047a99-3a08-4a93-826c-02f5d0581c95"
     }
   }
 }
