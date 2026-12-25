@@ -1714,7 +1714,7 @@
     },
     "2026-12-25": {
       "video_id": 6,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "5db0d588bce610e7f3195dcff07a645c648dde982c840d75710712e4dd0112e0",
       "story_urls": [
@@ -1738,7 +1738,23 @@
         }
       ],
       "mood_mix": "light",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b2e6b931190b2fe84979846",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b2e6b9273b72b98a4ae1980",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b2e6b961190b2fe8497989c",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "youtube": "SASSA is checking grant details. If you get a review notice, update your information and send the right documents so your payment isn't suspended. Have you had to update your grant details?\n\nAlso in this one: Bad news for January petrol prices; First-year NSFAS rule: pass 40% of modules.\n\nSources:\nIOL: https://iol.co.za/news/politics/2026-12-25-sassa-grant-reviews-what-beneficiaries-must-do-to-avoid-payment-suspensions/\nIOL: https://iol.co.za/news/south-africa/2026-12-25-can-sassa-demand-your-grant-money-back-what-every-beneficiary-needs-to-know/\nIOL: https://iol.co.za/news/south-africa/2026-12-25-nsfas-tightens-rules-for-first-years-as-funding-decisions-for-returning-students-are-delayed/\nBusinessTech\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
         "tiktok": "SASSA is checking grant details. If you get a review notice, update your information and send the right documents so your payment isn't suspended. Have you had to update your grant details?\n\nSources: IOL, BusinessTech\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
