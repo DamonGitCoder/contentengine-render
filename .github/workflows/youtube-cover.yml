@@ -1,0 +1,73 @@
+name: SA IN 30 YouTube cover
+# Buffer cannot send YouTube covers, so this sets today's cover once the 18:00 SAST Short is live. Later runs are retries.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '22 16 * * *'
+    - cron: '22 17 * * *'
+    - cron: '22 19 * * *'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: sa-in-30-youtube-cover
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BUFFER_API_KEY: ${{ secrets.SA_IN_30_BUFFER_API_KEY }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.SA_IN_30_YOUTUBE_REFRESH_TOKEN }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - id: day
+        run: |
+          echo "day=$(TZ=Africa/Johannesburg date +%F)" >> "$GITHUB_OUTPUT"
+          if [[ -n "$YOUTUBE_REFRESH_TOKEN" ]]; then echo "ready=true" >> "$GITHUB_OUTPUT"; else echo "No YouTube sign-in yet; nothing to do"; fi
+      - uses: actions/cache/restore@v4
+        id: done
+        if: steps.day.outputs.ready == 'true'
+        with:
+          path: cover-done
+          key: youtube-cover-${{ steps.day.outputs.day }}
+          lookup-only: true
+      - name: Find today's cover
+        id: cover
+        if: steps.day.outputs.ready == 'true' && steps.done.outputs.cache-hit != 'true'
+        run: |
+          for run in $(gh run list -R "$GITHUB_REPOSITORY" -w sa-in-30.yml -L 10 --json databaseId,createdAt -q ".[] | select(.createdAt | startswith(\"${{ steps.day.outputs.day }}\")) | .databaseId"); do
+            rm -rf found; gh run download "$run" -R "$GITHUB_REPOSITORY" -D found 2>/dev/null || continue
+            file=$(find found -name cover.png | head -1)
+            if [[ -n "$file" ]]; then cp "$file" cover.png; echo "ok=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          done
+          echo "No cover found for today"; exit 1
+      - uses: actions/checkout@v4
+        if: steps.cover.outputs.ok == 'true'
+        with:
+          repository: DamonGitCoder/ContentEngine
+          ref: main
+          ssh-key: ${{ secrets.CE_DEPLOY_KEY }}
+          persist-credentials: false
+          path: engine-src
+      - uses: actions/setup-python@v5
+        if: steps.cover.outputs.ok == 'true'
+        with:
+          python-version: '3.11'
+      - name: Set the cover
+        if: steps.cover.outputs.ok == 'true'
+        run: |
+          pip install -q -e ./engine-src
+          python -m engine.accounts.sa_in_30.youtube_cover "$PWD/cover.png"
+          date > cover-done
+      - uses: actions/cache/save@v4
+        if: steps.cover.outputs.ok == 'true'
+        with:
+          path: cover-done
+          key: youtube-cover-${{ steps.day.outputs.day }}
+      - name: Say so if it failed
+        if: failure()
+        run: |
+          if [[ -n "$NTFY_TOPIC" ]]; then curl -s -d "SA in 30: today's YouTube cover was not set yet. It retries until 21:22." "https://ntfy.sh/$NTFY_TOPIC" >/dev/null; fi
