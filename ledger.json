@@ -1764,7 +1764,7 @@
     },
     "2026-12-26": {
       "video_id": 7,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "c4221b479e1c5a1fe0201ef137787c5c7075a94ea6b2fdc0613fc703af22c64c",
       "story_urls": [
@@ -1790,7 +1790,23 @@
         }
       ],
       "mood_mix": "mixed",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b2fbe0920526577bbcb692e",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b2fbe089150bd720ab11eaf",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b2fbe07b240e18b87f2a277",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "youtube": "Pepkor says a cyber intrusion may have exposed +more members' ID numbers and contact details. Watch out for strange messages or calls. Have you got a store card like this?\n\nAlso in this one: Fitness influencer stabbed to death in Johannesburg; Proteas win toss and bat first.\n\nSources:\nIOL: https://iol.co.za/news/south-africa/2026-12-26-social-development-minister-condemns-murder-of-sbahle-mpisane/\nIOL: https://iol.co.za/news/crime-and-courts/2026-12-26-man-described-as-sbahle-mpisanes-boyfriend-questioned-by-police/\nIOL: https://iol.co.za/technology/2026-12-26-new-security-breach-hits-south-african-stores-compromising-pepkor-more-users/\nSky Sports\nCricinfo\nSuperSport\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
         "tiktok": "Pepkor says a cyber intrusion may have exposed +more members' ID numbers and contact details. Watch out for strange messages or calls. Have you got a store card like this?\n\nSources: IOL, Sky Sports, Cricinfo, SuperSport\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
