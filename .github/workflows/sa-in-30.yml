@@ -105,8 +105,8 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-morning-state-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: sa-in-30-morning-state-v1-
+          key: sa-in-30-morning-test2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sa-in-30-morning-test2-
       - name: Register only SA IN 30
         run: engine account add sa_in_30 --json
       - name: Fetch authoritative ledger branch
@@ -177,7 +177,7 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-morning-state-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          key: sa-in-30-morning-test2-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Collect today's final files only
         if: always()
         continue-on-error: true
