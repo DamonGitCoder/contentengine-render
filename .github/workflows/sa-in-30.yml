@@ -1,7 +1,9 @@
-name: SA IN 30 daily bulletin (public render runner)
+name: SA IN 30 06:00 story (public render runner)
 
 on:
-  # No GitHub schedule: the Cloudflare scheduler (aios-scheduler) starts this at 12:30 UTC and retries; two triggers caused duplicate runs.
+  # One story, posted 06:00 SAST on TikTok and Instagram. Separate from sa-in-30.yml on purpose: own ledger branch, own saved
+  # state and own concurrency group, so a bad morning can never touch the 18:00 bulletin.
+  # The Cloudflare scheduler (aios-scheduler) starts it at 03:00 SAST and retries.
   workflow_dispatch:
     inputs:
       mode:
@@ -15,39 +17,25 @@ on:
         default: true
 
 permissions:
-  contents: write # The ledger script writes only refs/heads/sa-in-30-state.
+  contents: write # The ledger script writes only refs/heads/sa-in-30-morning-state.
 
 concurrency:
-  group: sa-in-30-daily
+  group: sa-in-30-morning
   cancel-in-progress: false
 
 jobs:
-  gate:
-    # 24 Nov: the 12:30 UTC schedule fired at 02:08 SAST the next day and started (and parked) that day's edition
-    # in the middle of the night. A schedule run only counts on its own SAST day (12:00-23:59); manual starts
-    # from cron-job.org always run.
-    runs-on: ubuntu-latest
-    outputs:
-      ok: ${{ steps.window.outputs.ok }}
-    steps:
-      - id: window
-        run: |
-          hour=$(TZ=Africa/Johannesburg date +%H)
-          if [[ "${{ github.event_name }}" != "schedule" || 10#$hour -ge 12 ]]; then echo ok=true >> "$GITHUB_OUTPUT"
-          else echo "Late schedule run at ${hour}h SAST: skipping; the 14:30 cron-job.org start runs today's edition"; echo ok=false >> "$GITHUB_OUTPUT"; fi
   bulletin:
-    needs: gate
-    if: needs.gate.outputs.ok == 'true' && (github.event_name == 'workflow_dispatch' || vars.SA_IN_30_ENABLED == 'true')
+    if: vars.SA_IN_30_MORNING_ENABLED != 'false'  # set this repo variable to false to pause the 06:00 video
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 90
     env:
+      SA_IN_30_EDITION: morning
       ENGINE_DATA_DIR: ${{ github.workspace }}/data
       ENGINE_RENDER_CONCURRENCY: '4'  # public repos get 4-core runners
       ENGINE_DIRECTOR_TIMEOUT_S: '4200'  # 70 min: software GL render on a 2-core runner
       NPM_CONFIG_CACHE: ${{ github.workspace }}/.npm-cache
       RUN_MODE: ${{ inputs.mode || 'live' }}
-      DO_PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
-      SA_IN_30_PUBLISH_WHEN: ${{ vars.SA_IN_30_PUBLISH_WHEN }}
+      DO_PUBLISH: ${{ inputs.publish }}
       ENGINE_ALLOW_REVOICE: ${{ vars.ENGINE_ALLOW_REVOICE }}
       GITHUB_TOKEN: ${{ github.token }}
       DEEPSEEK_API_KEY: ${{ secrets.SA_IN_30_DEEPSEEK_API_KEY }}
@@ -72,7 +60,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DamonGitCoder/ContentEngine
-          ref: main
+          ref: sa30-morning
           ssh-key: ${{ secrets.CE_DEPLOY_KEY }}
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -117,14 +105,16 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: sa-in-30-state-v2-
+          key: sa-in-30-morning-state-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sa-in-30-morning-state-v1-
       - name: Register only SA IN 30
         run: engine account add sa_in_30 --json
       - name: Fetch authoritative ledger branch
         id: ledger
         run: python -m engine.accounts.sa_in_30.ci fetch
       - name: Fast account and publisher regression tests
+        env:
+          SA_IN_30_EDITION: ""  # the tests switch editions themselves
         run: python -m pytest tests/unit/test_sa_in_30.py tests/unit/publish -q
       - name: Set up verified local voice and alignment
         id: voice
@@ -167,7 +157,7 @@ jobs:
           if [[ "$DO_PUBLISH" != "true" || "$RUN_MODE" == "mock" ]]; then args+=(--dry-run); fi
           engine sa-in-30 publish --result bulletin-result.json ${args[@]+"${args[@]}"} --json | tee bulletin-publish.json
       - name: Persist authoritative delivery state
-        if: always() && steps.ledger.outcome == 'success' && env.RUN_MODE == 'live'
+        if: always() && steps.ledger.outcome == 'success' && env.RUN_MODE == 'live' && env.DO_PUBLISH == 'true'  # a test run leaves no record
         run: python -m engine.accounts.sa_in_30.ci update
       - name: Prune old drafts so the saved state stays small
         if: always() && steps.state.outcome == 'success'
@@ -187,7 +177,7 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          key: sa-in-30-morning-state-v1-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Collect today's final files only
         if: always()
         continue-on-error: true
@@ -208,7 +198,7 @@ jobs:
         continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
-          name: sa-in-30-${{ github.run_id }}-${{ github.run_attempt }}
+          name: sa-in-30-morning-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 7
           path: keep/
       - name: Job summary and optional run notification
