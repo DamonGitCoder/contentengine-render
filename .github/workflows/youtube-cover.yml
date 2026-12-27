@@ -20,7 +20,6 @@ jobs:
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.SA_IN_30_YOUTUBE_REFRESH_TOKEN }}
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - id: day
@@ -70,4 +69,4 @@ jobs:
       - name: Say so if it failed
         if: failure()
         run: |
-          if [[ -n "$NTFY_TOPIC" ]]; then curl -s -d "SA in 30: today's YouTube cover was not set yet. It retries until 21:22." "https://ntfy.sh/$NTFY_TOPIC" >/dev/null; fi
+          echo "Cover not set yet; it retries until 21:22."
