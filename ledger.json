@@ -1816,7 +1816,7 @@
     },
     "2026-12-27": {
       "video_id": 8,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "283e7616bfc6646340be7015f1058cff0e6b35b78b3d5df7b8a52276eebb7fbe",
       "story_urls": [
@@ -1839,7 +1839,23 @@
         }
       ],
       "mood_mix": "mixed",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b3116917b4f623d927168b7",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b311690bdeb193644b8a2a2",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b311694e1a66c0620c5c1a4",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "youtube": "Julius Malema told the Madlanga Commission he is friends with Ze Nxumalo but denied his party was linked to a Tshwane security tender. Send this to a friend who follows politics.\n\nAlso in this one: Cape Town fires leave thousands homeless; Man must pay R477,000 in levies.\n\nSources:\nIOL: https://iol.co.za/news/politics/2026-12-27-i-am-not-a-criminal-malema-responds-to-madlanga-commission-allegations/\neNCA: https://www.enca.com/news-top-stories-videos/cape-town-fire-survivors-face-homelessness-and-hunger\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
         "tiktok": "Julius Malema told the Madlanga Commission he is friends with Ze Nxumalo but denied his party was linked to a Tshwane security tender. Send this to a friend who follows politics.\n\nSources: IOL, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
