@@ -18,6 +18,7 @@ on:
 
   push:
     branches: [morning-test]   # rehearsals only: free voice, nothing is posted, no ledger is written
+    paths: [rehearsal.txt]     # change this file to start one
 
 permissions:
   contents: write # The ledger script writes only refs/heads/sa-in-30-morning-state.
@@ -193,7 +194,7 @@ jobs:
           vid=$(python -c "import json;print(json.load(open('bulletin-result.json')).get('video') or '')" 2>/dev/null || true)
           d="data/accounts/sa_in_30/videos/$vid"
           if [[ -n "$vid" && -d "$d" ]]; then
-            for f in video.mp4 cover.png bulletin.json selection.json script.json timings.json publish-plan.json; do
+            for f in video.mp4 cover.png bulletin.json selection.json script.json timings.json publish-plan.json review-sheet.jpg; do
               [[ -f "$d/$f" ]] && cp "$d/$f" keep/ || true
             done
           fi
