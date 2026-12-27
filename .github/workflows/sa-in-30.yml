@@ -27,7 +27,7 @@ jobs:
   bulletin:
     if: vars.SA_IN_30_MORNING_ENABLED != 'false'  # set this repo variable to false to pause the 06:00 video
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 130
     env:
       SA_IN_30_EDITION: morning
       ENGINE_DATA_DIR: ${{ github.workspace }}/data
@@ -105,8 +105,8 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-morning-test5-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: sa-in-30-morning-test5-
+          key: sa-in-30-morning-test6-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sa-in-30-morning-test6-
       - name: Register only SA IN 30
         run: engine account add sa_in_30 --json
       - name: Fetch authoritative ledger branch
@@ -177,7 +177,7 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-morning-test5-${{ github.run_id }}-${{ github.run_attempt }}
+          key: sa-in-30-morning-test6-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Collect today's final files only
         if: always()
         continue-on-error: true
