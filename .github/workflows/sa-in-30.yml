@@ -105,8 +105,8 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-morning-test2-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: sa-in-30-morning-test2-
+          key: sa-in-30-morning-test4-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sa-in-30-morning-test4-
       - name: Register only SA IN 30
         run: engine account add sa_in_30 --json
       - name: Fetch authoritative ledger branch
@@ -177,7 +177,7 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-morning-test2-${{ github.run_id }}-${{ github.run_attempt }}
+          key: sa-in-30-morning-test4-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Collect today's final files only
         if: always()
         continue-on-error: true
@@ -188,7 +188,7 @@ jobs:
           vid=$(python -c "import json;print(json.load(open('bulletin-result.json')).get('video') or '')" 2>/dev/null || true)
           d="data/accounts/sa_in_30/videos/$vid"
           if [[ -n "$vid" && -d "$d" ]]; then
-            for f in video.mp4 cover.png bulletin.json selection.json script.json timings.json publish-plan.json; do
+            for f in video.mp4 cover.png bulletin.json selection.json script.json timings.json publish-plan.json storyboard.json qc.json; do
               [[ -f "$d/$f" ]] && cp "$d/$f" keep/ || true
             done
           fi
