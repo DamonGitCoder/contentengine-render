@@ -1,0 +1,20 @@
+name: render speed benchmark (temporary)
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: {range: ['0-15', '105-120', '262-277', '390-405', '560-575', '730-745']}
+    env: {ENGINE_RENDER_CONCURRENCY: '4'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: DamonGitCoder/ContentEngine, ref: bench-world, ssh-key: '${{ secrets.CE_DEPLOY_KEY }}', persist-credentials: false}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: |
+          npm ci --prefix render --silent
+          node render/node_modules/@remotion/cli/remotion-cli.js browser ensure
+      - run: nproc; cd render && node director/single.mjs ../bench/fire3 ../bench/out --range ${{ matrix.range }} | tail -4
