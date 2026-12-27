@@ -1,1 +1,1 @@
-6: whole articles, harder story tests, 27 Dec
+7: viral examples, long requests by stdin, 27 Dec
