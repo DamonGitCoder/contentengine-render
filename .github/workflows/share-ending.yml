@@ -1,0 +1,60 @@
+name: re-render one finished bulletin (temporary)
+on:
+  push:
+    branches: [share-ending]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: DamonGitCoder/ContentEngine
+          ref: sa30-share-ending
+          ssh-key: ${{ secrets.CE_DEPLOY_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          (sudo apt-get update -qq && sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation) > /dev/null 2>&1 &
+          python -m pip install -q -e . &
+          (npm ci --prefix render > /dev/null 2>&1 && node render/node_modules/@remotion/cli/remotion-cli.js browser ensure > /dev/null) &
+          wait
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/engine.db
+            data/accounts/sa_in_30
+            render/director/jobs
+          key: sa-in-30-state-v2-52109686265-1
+          fail-on-cache-miss: true
+      - shell: bash
+        run: |
+          ls render/director/jobs data/accounts/sa_in_30/videos; mkdir -p out
+          job=$(grep -l 'follows politics' render/director/jobs/*/storyboard.json | head -1 | xargs dirname); echo "$job"; test -f "$job/storyboard.json"
+          node render/director/sa-v9-preview.mjs "$job" out | tail -5
+          cp "data/accounts/sa_in_30/videos/$(basename "$job")/cover.png" out/cover.png; cp out/v9-preview.mp4 out/video.mp4
+      - env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          python - <<'P'
+          import os, boto3
+          from pathlib import Path
+          from engine.publish.cover import build_cover_video, whole_second
+          D = Path('out'); e = os.environ
+          s = boto3.client('s3', endpoint_url=f"https://{e['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com", aws_access_key_id=e['R2_ACCESS_KEY_ID'], aws_secret_access_key=e['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          a = build_cover_video(D/'video.mp4', D/'cover.png', hold_frames=6); b = whole_second(build_cover_video(D/'video.mp4', D/'cover.png', hold_frames=36), 36)
+          print('offsets', a.offset_ms, b.offset_ms, a.duration_s, b.duration_s)
+          for p in (D/'video.mp4', Path(a.path), Path(b.path)):
+              s.upload_file(str(p), e['R2_BUCKET'], 'sa_in_30/8-share/' + p.name, ExtraArgs={'ContentType': 'video/mp4'}); print('uploaded', p.name, p.stat().st_size)
+          P
