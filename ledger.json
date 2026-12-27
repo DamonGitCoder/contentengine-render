@@ -1813,6 +1813,39 @@
         "instagram": "Pepkor says a cyber intrusion may have exposed +more members' ID numbers and contact details. Watch out for strange messages or calls. Have you got a store card like this?\n\nSources: IOL, Sky Sports, Cricinfo, SuperSport\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "cd65dea6-7cf7-46b2-b85a-f7f7d17ef71e"
+    },
+    "2026-12-27": {
+      "video_id": 8,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "283e7616bfc6646340be7015f1058cff0e6b35b78b3d5df7b8a52276eebb7fbe",
+      "story_urls": [
+        "https://iol.co.za/news/politics/2026-12-27-i-am-not-a-criminal-malema-responds-to-madlanga-commission-allegations/",
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMXdYRjkxN016VFFMLTUxQWl1MHUzdW9JQXp5U3g1T18yZGFRSk5vdzVLVXl4QmY5a2R6RUZQM2xqZVhwa195by1NeDg2TXhzYld0ZlBDeXRPNUE1LVJSYzI2SGhOVmRPeVgwcnNhT2xZWGpEWkxOVEhWakRxNUprNDdWV0NhYjUzYy1fOWtrZ0pNeF94eWlFTHlsYjI3eHBtNkdJaVY4MGZITmdBSWNBRVhTYWFZbjA1MTZnc203LXRiRVk0SzRPSmFNOTdlRTJYdllxS1cxUDYxLVdsRW9yME9HVUtvbm5JTVlXRThrVGY5UGthdnVubQ?oc=5",
+        "https://www.enca.com/news-top-stories-videos/cape-town-fire-survivors-face-homelessness-and-hunger"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Malema rejects Madlanga Commission claims: 'I am not a criminal'",
+          "subject": "Julius Malema"
+        },
+        {
+          "headline": "Cape Town fires displace over 3,000; hunger grips survivors",
+          "subject": "Cape Town Langa and Dunoon fires"
+        },
+        {
+          "headline": "Man who left home 3 years for ancestral calling ordered to pay R477,000",
+          "subject": "Gauteng man R477,000 levies order"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {},
+      "captions": {
+        "youtube": "Julius Malema told the Madlanga Commission he is friends with Ze Nxumalo but denied his party was linked to a Tshwane security tender. Send this to a friend who follows politics.\n\nAlso in this one: Cape Town fires leave thousands homeless; Man must pay R477,000 in levies.\n\nSources:\nIOL: https://iol.co.za/news/politics/2026-12-27-i-am-not-a-criminal-malema-responds-to-madlanga-commission-allegations/\neNCA: https://www.enca.com/news-top-stories-videos/cape-town-fire-survivors-face-homelessness-and-hunger\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
+        "tiktok": "Julius Malema told the Madlanga Commission he is friends with Ze Nxumalo but denied his party was linked to a Tshwane security tender. Send this to a friend who follows politics.\n\nSources: IOL, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "Julius Malema told the Madlanga Commission he is friends with Ze Nxumalo but denied his party was linked to a Tshwane security tender. Send this to a friend who follows politics.\n\nSources: IOL, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "c57f58ba-14f0-4b8e-b139-4ce3828493cc"
     }
   }
 }
