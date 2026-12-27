@@ -119,6 +119,7 @@ jobs:
       - name: Fast account and publisher regression tests
         env:
           SA_IN_30_EDITION: ""  # the tests switch editions themselves
+          SA_IN_30_EDITORIAL_PRESET: ""  # and they expect the default writer
         run: python -m pytest tests/unit/test_sa_in_30.py tests/unit/publish -q
       - name: Set up verified local voice and alignment
         id: voice
