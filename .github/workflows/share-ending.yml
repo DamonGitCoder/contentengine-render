@@ -40,7 +40,7 @@ jobs:
           ls render/director/jobs data/accounts/sa_in_30/videos; mkdir -p out
           job=$(grep -l 'follows politics' render/director/jobs/*/storyboard.json | head -1 | xargs dirname); echo "$job"; test -f "$job/storyboard.json"
           node render/director/sa-v9-preview.mjs "$job" out | tail -5
-          cp "data/accounts/sa_in_30/videos/$(basename "$job")/cover.png" out/cover.png; cp out/v9-preview.mp4 out/video.mp4
+          cp "data/accounts/sa_in_30/videos/$(basename "$job")/cover.png" out/cover.png; cp "out/$(python -c 'import json,glob;print(json.load(open(glob.glob("out/render-manifest*.json")[0]))["video"])')" out/video.mp4; ls -la out/video.mp4 out/cover.png
       - env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
