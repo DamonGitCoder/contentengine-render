@@ -110,7 +110,7 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-morning-state-v3-52123452224-1
+          key: sa-in-30-morning-state-v3-52132665849-1
           fail-on-cache-miss: true
       - name: Register only SA IN 30
         run: engine account add sa_in_30 --json
@@ -119,82 +119,9 @@ jobs:
         run: python -m engine.accounts.sa_in_30.ci fetch
       - name: Take the held design and share it for a local render
         run: |
-          d=$(ls -d data/accounts/sa_in_30/videos/*/ | tail -1); v=$(basename "$d"); cp "$d/Own-rejected.tsx" "$d/Own.tsx"
-          tar czf held.tgz "$d" "render/director/jobs/$v"
+          d=$(ls -d data/accounts/sa_in_30/videos/*/ | tail -1); v=$(basename "$d");           tar czf held.tgz "$d" "render/director/jobs/$v" data/engine.db
           python - <<'P'
           import os, boto3, hashlib
           e = os.environ
-          boto3.client('s3', endpoint_url=f"https://{e['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com", aws_access_key_id=e['R2_ACCESS_KEY_ID'], aws_secret_access_key=e['R2_SECRET_ACCESS_KEY'], region_name='auto').upload_file('held.tgz', e['R2_BUCKET'], 'sa_in_30/tests/' + hashlib.sha256(('held' + e['R2_SECRET_ACCESS_KEY']).encode()).hexdigest()[:32] + '.tgz')
+          boto3.client('s3', endpoint_url=f"https://{e['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com", aws_access_key_id=e['R2_ACCESS_KEY_ID'], aws_secret_access_key=e['R2_SECRET_ACCESS_KEY'], region_name='auto').upload_file('held.tgz', e['R2_BUCKET'], 'sa_in_30/tests/' + hashlib.sha256(('held4' + e['R2_SECRET_ACCESS_KEY']).encode()).hexdigest()[:32] + '.tgz')
           P
-      - name: Set up verified local voice and alignment
-        id: voice
-        if: env.RUN_MODE == 'live' && steps.ledger.outputs.skip_generation != 'true'
-        shell: bash
-        run: |
-          set -euo pipefail
-          python -m engine.accounts.sa_in_30.ci voice | tee bulletin-voice.json
-      - name: Live generation readiness
-        id: readiness
-        if: env.RUN_MODE == 'live' && steps.ledger.outputs.skip_generation != 'true'
-        shell: bash
-        run: |
-          set -euo pipefail
-          engine sa-in-30 readiness --json | tee bulletin-readiness.json
-      - name: Generate, fact-check, render and QC
-        id: generate
-        if: steps.ledger.outputs.skip_generation != 'true'
-        shell: bash
-        run: |
-          set -euo pipefail
-          args=()
-          if [[ "$RUN_MODE" == "live" ]]; then args+=(--live); fi
-          # A rate limit parks the edition as WAITING_LLM for a short while; resume it instead of giving up.
-          for attempt in 1 2 3 4 5 6; do
-            engine sa-in-30 daily ${args[@]+"${args[@]}"} --retry --json > bulletin-result.json || true
-            cat bulletin-result.json
-            status=$(python -c "import json;print(json.load(open('bulletin-result.json')).get('status',''))" 2>/dev/null || echo "")
-            [[ "$status" == "WAITING_LLM" ]] || break
-            echo "Rate limited (attempt $attempt); waiting 60 s before resuming"
-            sleep 60
-          done
-          python -c "import json,sys;sys.exit(0 if json.load(open('bulletin-result.json')).get('ok') else 1)"
-      - name: Apply automatic publication policy
-        id: publish
-        shell: bash
-        run: |
-          set -euo pipefail
-          args=()
-          if [[ "$DO_PUBLISH" != "true" || "$RUN_MODE" == "mock" ]]; then args+=(--dry-run); fi
-          engine sa-in-30 publish --result bulletin-result.json ${args[@]+"${args[@]}"} --json | tee bulletin-publish.json
-      - name: Persist authoritative delivery state
-        if: always() && steps.ledger.outcome == 'success' && env.RUN_MODE == 'live' && env.DO_PUBLISH == 'true'  # a test run leaves no record
-        run: python -m engine.accounts.sa_in_30.ci update
-      - name: Collect today's final files only
-        if: always()
-        continue-on-error: true
-        shell: bash
-        run: |
-          # 21 Dec owner: store the final video and its script, never drafts or render parts.
-          mkdir -p keep
-          vid=$(python -c "import json;print(json.load(open('bulletin-result.json')).get('video') or '')" 2>/dev/null || true)
-          d="data/accounts/sa_in_30/videos/$vid"
-          if [[ -n "$vid" && -d "$d" ]]; then
-            for f in video.mp4 cover.png bulletin.json selection.json script.json timings.json publish-plan.json review-sheet.jpg; do
-              [[ -f "$d/$f" ]] && cp "$d/$f" keep/ || true
-            done
-          fi
-          cp bulletin-*.json keep/ 2>/dev/null || true
-      - name: Keep the final video, script and run reports (7-day rotating window)
-        if: always()
-        continue-on-error: true
-        uses: actions/upload-artifact@v4
-        with:
-          name: sa-in-30-morning-${{ github.run_id }}-${{ github.run_attempt }}
-          retention-days: 7
-          path: keep/
-      - name: Job summary and optional run notification
-        if: always()
-        env:
-          JOB_RESULT: ${{ job.status }}
-          FAILED_STAGE: ${{ steps.ledger.outcome == 'failure' && 'ledger fetch/reconciliation' || steps.voice.outcome == 'failure' && 'voice setup' || steps.readiness.outcome == 'failure' && 'readiness' || steps.generate.outcome == 'failure' && 'generation' || steps.publish.outcome == 'failure' && 'publication' || 'runner setup/state/artefacts' }}
-        run: python -m engine.accounts.sa_in_30.ci summary
