@@ -110,7 +110,7 @@ jobs:
             data/engine.db
             data/accounts/sa_in_30
             render/director/jobs
-          key: sa-in-30-morning-state-v3-52132665849-1
+          key: sa-in-30-morning-state-v3-52168649964-1
           fail-on-cache-miss: true
       - name: Register only SA IN 30
         run: engine account add sa_in_30 --json
@@ -123,5 +123,5 @@ jobs:
           python - <<'P'
           import os, boto3, hashlib
           e = os.environ
-          boto3.client('s3', endpoint_url=f"https://{e['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com", aws_access_key_id=e['R2_ACCESS_KEY_ID'], aws_secret_access_key=e['R2_SECRET_ACCESS_KEY'], region_name='auto').upload_file('held.tgz', e['R2_BUCKET'], 'sa_in_30/tests/' + hashlib.sha256(('held4' + e['R2_SECRET_ACCESS_KEY']).encode()).hexdigest()[:32] + '.tgz')
+          boto3.client('s3', endpoint_url=f"https://{e['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com", aws_access_key_id=e['R2_ACCESS_KEY_ID'], aws_secret_access_key=e['R2_SECRET_ACCESS_KEY'], region_name='auto').upload_file('held.tgz', e['R2_BUCKET'], 'sa_in_30/tests/' + hashlib.sha256(('held7' + e['R2_SECRET_ACCESS_KEY']).encode()).hexdigest()[:32] + '.tgz')
           P
