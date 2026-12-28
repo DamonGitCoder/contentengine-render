@@ -1,0 +1,40 @@
+name: SA IN 30 copy to other platforms
+
+# After an edition is booked, repeats the Instagram post on the second Buffer account (Facebook, Threads, X).
+# Separate from the daily runs, so it can never hold up a video. Idle until SA_IN_30_BUFFER_API_KEY_2 is saved.
+on:
+  workflow_run:
+    workflows:
+      - SA IN 30 06:00 story (public render runner)
+      - SA IN 30 daily bulletin (public render runner)
+      - SA IN 30 posted check
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sa-in-30-copy
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SA_IN_30_BUFFER_API_KEY: ${{ secrets.SA_IN_30_BUFFER_API_KEY }}
+      SA_IN_30_BUFFER_API_KEY_2: ${{ secrets.SA_IN_30_BUFFER_API_KEY_2 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: DamonGitCoder/ContentEngine
+          ref: main
+          ssh-key: ${{ secrets.CE_DEPLOY_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -q -e .
+      - run: python -m engine.accounts.sa_in_30.copier
