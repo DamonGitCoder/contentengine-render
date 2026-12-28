@@ -49,6 +49,8 @@ jobs:
       DO_PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
       SA_IN_30_PUBLISH_WHEN: ${{ vars.SA_IN_30_PUBLISH_WHEN }}
       ENGINE_ALLOW_REVOICE: ${{ vars.ENGINE_ALLOW_REVOICE }}
+      SA_IN_30_EDITORIAL_PRESET: claude_plan  # 28 Dec: the owner's Claude plan writes; DeepSeek takes over when it runs out
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_PERSONAL }}
       GITHUB_TOKEN: ${{ github.token }}
       DEEPSEEK_API_KEY: ${{ secrets.SA_IN_30_DEEPSEEK_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # optional writer: SA_IN_30_EDITORIAL_PRESET=gemini
@@ -95,6 +97,7 @@ jobs:
             for tool in ffmpeg espeak-ng; do command -v "$tool" >/dev/null || brew install "$tool"; done
           fi
           python -m pip install -e '.[dev]' kokoro-onnx faster-whisper
+          npm install -g @anthropic-ai/claude-code
           npm ci --prefix render
           node render/node_modules/@remotion/cli/remotion-cli.js browser ensure
       - name: Restore Kokoro release files
@@ -123,6 +126,8 @@ jobs:
         id: ledger
         run: python -m engine.accounts.sa_in_30.ci fetch
       - name: Fast account and publisher regression tests
+        env:
+          SA_IN_30_EDITORIAL_PRESET: ""  # the tests expect the default writer
         run: python -m pytest tests/unit/test_sa_in_30.py tests/unit/publish -q
       - name: Set up verified local voice and alignment
         id: voice
