@@ -1865,7 +1865,7 @@
     },
     "2026-12-28": {
       "video_id": 9,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "89e68f7e9605be91e61368583257825a3090d3a83e8918f7c2534047f1a1b057",
       "story_urls": [
@@ -1879,7 +1879,23 @@
         }
       ],
       "mood_mix": "light",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b32649bceb6a7ba67e6e99e",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b32649a56e10610df628f6f",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": "6b32649e56e10610df62908c",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "youtube": "US says it struck a military facility and naval shipyard in Havana, and South Africa called it a crime of aggression.\n\nSources:\neNCA: https://www.enca.com/news-top-stories/crime-aggression-sa-slams-us-attack-cuba-calls-un-action\neNCA: https://www.enca.com/news-top-stories/us-launches-precision-strike-against-cuba\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
         "tiktok": "US says it struck a military facility and naval shipyard in Havana, and South Africa called it a crime of aggression.\n\nSources: eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
