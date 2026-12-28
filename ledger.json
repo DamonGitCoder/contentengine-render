@@ -49,7 +49,7 @@
     },
     "2026-12-29": {
       "video_id": 1,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "1787f5eb0ab4c0031d653e7dcc7ba6d894b6abd46caa7d875faf8608b8ae1d1f",
       "story_urls": [
@@ -62,7 +62,18 @@
         }
       ],
       "mood_mix": "light",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b32f071b998d6803b08c62d",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b32f067b998d6803b08c5da",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "tiktok": "Check your slip before you pay: a 10% service charge can't be added to your bill automatically. Restaurants may accept tips, but the choice has to be yours. Send this to someone who always pays the bill.\n\nSources: NCC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
         "instagram": "Check your slip before you pay: a 10% service charge can't be added to your bill automatically. Restaurants may accept tips, but the choice has to be yours. Send this to someone who always pays the bill.\n\nSources: NCC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
