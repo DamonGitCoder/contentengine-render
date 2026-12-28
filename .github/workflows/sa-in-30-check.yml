@@ -1,0 +1,37 @@
+name: SA IN 30 posted check
+
+# Asks Buffer whether today's edition really went out. A red run makes the scheduler send Damon a WhatsApp alert.
+on:
+  workflow_dispatch:
+    inputs:
+      edition:
+        type: choice
+        options: [evening, morning]
+        default: evening
+run-name: SA IN 30 check ${{ inputs.edition }}
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SA_IN_30_EDITION: ${{ inputs.edition }}
+      GITHUB_TOKEN: ${{ github.token }}
+      SA_IN_30_BUFFER_API_KEY: ${{ secrets.SA_IN_30_BUFFER_API_KEY }}
+      ENGINE_DATA_DIR: ${{ github.workspace }}/data
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: DamonGitCoder/ContentEngine
+          ref: main
+          ssh-key: ${{ secrets.CE_DEPLOY_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -q -e .
+      - run: engine sa-in-30 delivered --json
