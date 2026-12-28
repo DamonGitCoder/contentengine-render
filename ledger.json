@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "editions": {
+    "2026-12-27": {
+      "status": "posted",
+      "approval_actor": "owner",
+      "story_urls": [],
+      "headline_clusters": [
+        {
+          "headline": "Passengers caught with contraband in airport bags at Seychelles airport",
+          "subject": "Seychelles airport bags contraband South African passengers"
+        }
+      ],
+      "platforms": {
+        "tiktok": {
+          "buffer_post_id": "6b2fde136a8dfd2bf745e58d",
+          "url": null,
+          "status": "sent"
+        },
+        "instagram": {
+          "buffer_post_id": "6b2fde152b0a871074511768",
+          "url": null,
+          "status": "sent"
+        }
+      }
+    },
+    "2026-12-28": {
+      "status": "posted",
+      "approval_actor": "owner",
+      "story_urls": [],
+      "headline_clusters": [
+        {
+          "headline": "Cape Town fires in Dunoon and Langa leave families with nowhere to go",
+          "subject": "Dunoon and Langa fires, Cape Town families displaced"
+        }
+      ],
+      "platforms": {
+        "tiktok": {
+          "buffer_post_id": "6b3124e0e1a66c0620cb5ea4",
+          "url": "https://tiktok.com/@sain30news/video/7724199965970468116",
+          "status": "sent"
+        },
+        "instagram": {
+          "buffer_post_id": "6b3124e3099bea9d030e6fe1",
+          "url": null,
+          "status": "sent"
+        }
+      }
+    }
+  }
+}
