@@ -46,6 +46,28 @@
           "status": "sent"
         }
       }
+    },
+    "2026-12-29": {
+      "video_id": 1,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "1787f5eb0ab4c0031d653e7dcc7ba6d894b6abd46caa7d875faf8608b8ae1d1f",
+      "story_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlJhRS16bkpTbXdvZjNSM2JWUGtYTDVPNVRINzVsZWJ6WklLeDJheEwxSS01UWZEYXlSN0traXJXRUplS2pyMmEtZGFiMG8xVXZ6RXc5UTFIRkhMaDl1eHVwTTZfT0JuYmF2X05fLXk3dVFONHZCOWxDS0d6OGZDQQ?oc=5"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Restaurants can't force a 10% service charge on your bill, says consumer watchdog",
+          "subject": "Mandatory restaurant service charges unlawful"
+        }
+      ],
+      "mood_mix": "light",
+      "platforms": {},
+      "captions": {
+        "tiktok": "Check your slip before you pay: a 10% service charge can't be added to your bill automatically. Restaurants may accept tips, but the choice has to be yours. Send this to someone who always pays the bill.\n\nSources: NCC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "Check your slip before you pay: a 10% service charge can't be added to your bill automatically. Restaurants may accept tips, but the choice has to be yours. Send this to someone who always pays the bill.\n\nSources: NCC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "f0760850-58cc-4a07-b49f-7e7ff34f8094"
     }
   }
 }
