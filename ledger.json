@@ -1902,6 +1902,40 @@
         "instagram": "US says it struck a military facility and naval shipyard in Havana, and South Africa called it a crime of aggression.\n\nSources: eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "a97d2cee-6753-4c8d-ac38-0131ad7f46ee"
+    },
+    "2026-12-29": {
+      "video_id": 10,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "b91b0f74289a32ec2eb44bcb4f35fd029ad237d62ea4195b88d6540ab51053ef",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2026-12-29-sanral-paid-motorists-just-r94000-despite-r235m-in-pothole-claims/",
+        "https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/sarah-langa-pregnant-sacha-feinberg-mngomezulu-first-baby/",
+        "https://www.citizen.co.za/news/eff-demands-answers-on-false-high-blood-pressure-medicine/",
+        "https://www.enca.com/lifestyle-news-top-stories/pregnant-sacha-feinberg-mngomezulu-and-sarah-langa-reveal-baby-bump"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Check your pills: high blood pressure medicine recalled",
+          "subject": "Arya Enalapril medicine recall"
+        },
+        {
+          "headline": "Springbok star Sacha Feinberg-Mngomezulu and Sarah Langa expecting first baby",
+          "subject": "Sacha Feinberg-Mngomezulu and Sarah Langa pregnancy"
+        },
+        {
+          "headline": "Drivers claimed R23.5m for pothole damage. SANRAL paid R94,000",
+          "subject": "SANRAL pothole damage claims"
+        }
+      ],
+      "mood_mix": "light",
+      "platforms": {},
+      "captions": {
+        "youtube": "The name to look for on the box is Arya Enalapril, in 5mg and 10mg. The recall came after problems were found with the packaging, strengths and expiry dates. Send this to someone who takes blood pressure pills.\n\nAlso in this one: Springbok Sacha Feinberg-Mngomezulu expecting first baby; Pothole claims: R23.5m asked, R94,000 paid.\n\nSources:\nThe Citizen: https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/sarah-langa-pregnant-sacha-feinberg-mngomezulu-first-baby/\nThe Citizen: https://www.citizen.co.za/news/eff-demands-answers-on-false-high-blood-pressure-medicine/\neNCA: https://www.enca.com/lifestyle-news-top-stories/pregnant-sacha-feinberg-mngomezulu-and-sarah-langa-reveal-baby-bump\nIOL: https://iol.co.za/news/south-africa/2026-12-29-sanral-paid-motorists-just-r94000-despite-r235m-in-pothole-claims/\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
+        "tiktok": "The name to look for on the box is Arya Enalapril, in 5mg and 10mg. The recall came after problems were found with the packaging, strengths and expiry dates. Send this to someone who takes blood pressure pills.\n\nSources: The Citizen, eNCA, IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "The name to look for on the box is Arya Enalapril, in 5mg and 10mg. The recall came after problems were found with the packaging, strengths and expiry dates. Send this to someone who takes blood pressure pills.\n\nSources: The Citizen, eNCA, IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "76cdb393-2c89-41b0-8220-b3355ebddba9"
     }
   }
 }
