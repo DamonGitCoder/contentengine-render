@@ -1905,7 +1905,7 @@
     },
     "2026-12-29": {
       "video_id": 10,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "b91b0f74289a32ec2eb44bcb4f35fd029ad237d62ea4195b88d6540ab51053ef",
       "story_urls": [
@@ -1929,7 +1929,23 @@
         }
       ],
       "mood_mix": "light",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b33b010929979eff73dea78",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b33b00f816c717eb71a459f",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": null,
+          "url": null,
+          "status": "error"
+        }
+      },
       "captions": {
         "youtube": "The name to look for on the box is Arya Enalapril, in 5mg and 10mg. The recall came after problems were found with the packaging, strengths and expiry dates. Send this to someone who takes blood pressure pills.\n\nAlso in this one: Springbok Sacha Feinberg-Mngomezulu expecting first baby; Pothole claims: R23.5m asked, R94,000 paid.\n\nSources:\nThe Citizen: https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/sarah-langa-pregnant-sacha-feinberg-mngomezulu-first-baby/\nThe Citizen: https://www.citizen.co.za/news/eff-demands-answers-on-false-high-blood-pressure-medicine/\neNCA: https://www.enca.com/lifestyle-news-top-stories/pregnant-sacha-feinberg-mngomezulu-and-sarah-langa-reveal-baby-bump\nIOL: https://iol.co.za/news/south-africa/2026-12-29-sanral-paid-motorists-just-r94000-despite-r235m-in-pothole-claims/\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
         "tiktok": "The name to look for on the box is Arya Enalapril, in 5mg and 10mg. The recall came after problems were found with the packaging, strengths and expiry dates. Send this to someone who takes blood pressure pills.\n\nSources: The Citizen, eNCA, IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
