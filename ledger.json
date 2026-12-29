@@ -79,6 +79,28 @@
         "instagram": "Check your slip before you pay: a 10% service charge can't be added to your bill automatically. Restaurants may accept tips, but the choice has to be yours. Send this to someone who always pays the bill.\n\nSources: NCC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "f0760850-58cc-4a07-b49f-7e7ff34f8094"
+    },
+    "2026-12-30": {
+      "video_id": 2,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "ef24b94e826e9dc1ae0c0b8f24edfe90cde429dba2ff5bc9522a125c34b642e1",
+      "story_urls": [
+        "https://www.citizen.co.za/news/woman-to-appear-in-court-over-christmas-day-infant-kidnapping/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Baby taken on Christmas Day after mom was offered R20 for a cold drink is found",
+          "subject": "Schoemansdal Christmas Day baby kidnapping"
+        }
+      ],
+      "mood_mix": "all_heavy",
+      "platforms": {},
+      "captions": {
+        "tiktok": "Police say information from a Schoemansdal community member helped them find the two-month-old girl. Her mom had allegedly been offered R20 to go and buy a cold drink. Send this to a mom with small children.\n\nSources: The Citizen\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi\n\nNews summary; details can change.",
+        "instagram": "Police say information from a Schoemansdal community member helped them find the two-month-old girl. Her mom had allegedly been offered R20 to go and buy a cold drink. Send this to a mom with small children.\n\nSources: The Citizen\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi\n\nNews summary; details can change."
+      },
+      "attempt_id": "4e808d4d-f505-4726-b030-062cbe69c283"
     }
   }
 }
