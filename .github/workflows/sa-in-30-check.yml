@@ -21,6 +21,7 @@ jobs:
       SA_IN_30_EDITION: ${{ inputs.edition }}
       GITHUB_TOKEN: ${{ github.token }}
       SA_IN_30_BUFFER_API_KEY: ${{ secrets.SA_IN_30_BUFFER_API_KEY }}
+      SA_IN_30_BUFFER_API_KEY_2: ${{ secrets.SA_IN_30_BUFFER_API_KEY_2 }}
       ENGINE_DATA_DIR: ${{ github.workspace }}/data
     steps:
       - uses: actions/checkout@v4
@@ -35,3 +36,6 @@ jobs:
           cache: pip
       - run: python -m pip install -q -e .
       - run: engine sa-in-30 delivered --json
+      - name: Facebook, Threads and X got their copy
+        if: ${{ !cancelled() }}
+        run: python -m engine.accounts.sa_in_30.copier --check

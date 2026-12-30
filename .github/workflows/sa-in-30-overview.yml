@@ -1,0 +1,36 @@
+name: SA IN 30 stats overview
+
+# Twice a day: puts every post's numbers from both Buffer accounts on one web page. Never touches a video.
+on:
+  schedule:
+    - cron: '20 5,19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  overview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SA_IN_30_BUFFER_API_KEY: ${{ secrets.SA_IN_30_BUFFER_API_KEY }}
+      SA_IN_30_BUFFER_API_KEY_2: ${{ secrets.SA_IN_30_BUFFER_API_KEY_2 }}
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: DamonGitCoder/ContentEngine
+          ref: main
+          ssh-key: ${{ secrets.CE_DEPLOY_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -q -e .
+      - run: python -m engine.accounts.sa_in_30.overview
