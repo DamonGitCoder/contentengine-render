@@ -15,6 +15,10 @@ on:
         description: Only list what would be posted
         type: boolean
         default: false
+      repeats:
+        description: Book the older videos listed in repeats.json
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -42,4 +46,4 @@ jobs:
           python-version: '3.11'
           cache: pip
       - run: python -m pip install -q -e .
-      - run: python -m engine.accounts.sa_in_30.copier ${{ inputs.dry_run && '--dry-run' || '' }}
+      - run: python -m engine.accounts.sa_in_30.copier ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.repeats && '--repeats' || '' }}
