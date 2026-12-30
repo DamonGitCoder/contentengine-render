@@ -112,6 +112,29 @@
         "instagram": "Police say information from a Schoemansdal community member helped them find the two-month-old girl. Her mom had allegedly been offered R20 to go and buy a cold drink. Send this to a mom with small children.\n\nSources: The Citizen\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi\n\nNews summary; details can change."
       },
       "attempt_id": "4e808d4d-f505-4726-b030-062cbe69c283"
+    },
+    "2026-12-31": {
+      "video_id": 3,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "daad915e1d66a05a41b9984ed976e1ccc67f1b6dd6bf99982daaab5967d55531",
+      "story_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenl4cHRRU0xtcTJ2bDBFM243dHlvb2hGS3h4aS1pNGJUdWNzZzZzbmo3V3YyUjNrXzNDR1E2bG9GcWJpR1huUzNJTGc0SVd0eGk0bFRtN1lyd3ZvejVacWoyZnV2MVBFMC04ck5PaEdvYmM4N1hPN3Z2S1ktQ0VZQ1FoRV9FMFZqbzc1V1Y5NmF4ZGc1cnRzdTRzWGpvY0Y1b0QwODFn?oc=5",
+        "https://www.enca.com/news-top-stories/two-traffic-officers-arrested-over-alleged-r10k-bribe-and-assault"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Traffic officers accused of using a driver's own banking app to take a bribe",
+          "subject": "Polokwane traffic officers bribery arrest"
+        }
+      ],
+      "mood_mix": "all_heavy",
+      "platforms": {},
+      "captions": {
+        "tiktok": "It allegedly happened near the Mall of the North in Polokwane. The driver says he tried to record the officers, and later picked both out at an identification parade. Do you trust traffic cops?\n\nSources: eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "It allegedly happened near the Mall of the North in Polokwane. The driver says he tried to record the officers, and later picked both out at an identification parade. Do you trust traffic cops?\n\nSources: eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "79b16ba9-1c98-4ec7-ae58-3569503ef362"
     }
   }
 }
