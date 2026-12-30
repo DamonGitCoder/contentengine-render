@@ -1952,6 +1952,42 @@
         "instagram": "The name to look for on the box is Arya Enalapril, in 5mg and 10mg. The recall came after problems were found with the packaging, strengths and expiry dates. Send this to someone who takes blood pressure pills.\n\nSources: The Citizen, eNCA, IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "76cdb393-2c89-41b0-8220-b3355ebddba9"
+    },
+    "2026-12-30": {
+      "video_id": 11,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "caa85bf48a2e2244800c82947f35d9ecf7da08db1257fea9f4dac90f07e0e2d6",
+      "story_urls": [
+        "https://iol.co.za/news/education/2026-12-30-money-must-be-found-government-scrambles-to-secure-r128bn-for-nsfas/",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaVo4MGpVZGp5QzVuRmpGSTFvaGVWdEpvYWFvRG40ZWZWZzBCRUdnTUFmQnJlM0psMzh1VTdadlAyNjZRdnh6X2xFbUdWQjFJODduNE9mejc5bmM0Q1ZkMXVwaGV5NTE2cXlPelBWQnRoejZNT094TVk5d0JlTU1WLU05LS1vZTMxajlxcEYzcGtUTGZybExfM1F2VHNJeUxJamdYOEMzLTdxZS1BWW1JbUtFMDNOMm5oTTluOWtFWklKekJHRURRZi01QQ?oc=5",
+        "https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/sbahle-mpisanes-final-wishes-will-be-honoured-by-family-after-public-funeral/",
+        "https://www.enca.com/news-top-stories-videos/cele-says-police-closing-sbahle-mpisanes-killers",
+        "https://www.enca.com/news-top-stories/money-must-be-found-ramaphosa-ministers-scramble-resolve-nsfas-crisis",
+        "https://www.enca.com/news-top-stories/watch-friends-family-gather-sbahle-mpisane-funeral"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "'Money must be found': R12.8bn needed for student funding in 2027",
+          "subject": "NSFAS 2027 student funding shortfall"
+        },
+        {
+          "headline": "Farewell to fitness star Sbahle Mpisane as police hunt her killers",
+          "subject": "Sbahle Mpisane"
+        },
+        {
+          "headline": "R380,000 home sold to neighbour over a R13,914 levy debt",
+          "subject": "Shelly Beach home sold over levy debt"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {},
+      "captions": {
+        "youtube": "NSFAS needs an estimated R12.8 billion extra for the 2027 academic year. The higher education minister says no qualifying student should lose their place because of the funding uncertainty. Send this to a student who needs NSFAS.\n\nAlso in this one: Loved ones say goodbye to fitness instructor; Woman's home sold over R13,914 levy debt.\n\nSources:\nThe Citizen: https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/sbahle-mpisanes-final-wishes-will-be-honoured-by-family-after-public-funeral/\neNCA: https://www.enca.com/news-top-stories-videos/cele-says-police-closing-sbahle-mpisanes-killers\neNCA: https://www.enca.com/news-top-stories/watch-friends-family-gather-sbahle-mpisane-funeral\nIOL: https://iol.co.za/news/education/2026-12-30-money-must-be-found-government-scrambles-to-secure-r128bn-for-nsfas/\neNCA: https://www.enca.com/news-top-stories/money-must-be-found-ramaphosa-ministers-scramble-resolve-nsfas-crisis\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
+        "tiktok": "NSFAS needs an estimated R12.8 billion extra for the 2027 academic year. The higher education minister says no qualifying student should lose their place because of the funding uncertainty. Send this to a student who needs NSFAS.\n\nSources: The Citizen, eNCA, IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "NSFAS needs an estimated R12.8 billion extra for the 2027 academic year. The higher education minister says no qualifying student should lose their place because of the funding uncertainty. Send this to a student who needs NSFAS.\n\nSources: The Citizen, eNCA, IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "9a24d0a9-cbab-4615-93e4-e4a777efc046"
     }
   }
 }
