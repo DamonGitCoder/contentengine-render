@@ -115,7 +115,7 @@
     },
     "2026-12-31": {
       "video_id": 3,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "daad915e1d66a05a41b9984ed976e1ccc67f1b6dd6bf99982daaab5967d55531",
       "story_urls": [
@@ -129,7 +129,18 @@
         }
       ],
       "mood_mix": "all_heavy",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b3594701ce30ac4b72ce692",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b35946f1ce30ac4b72ce656",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "tiktok": "It allegedly happened near the Mall of the North in Polokwane. The driver says he tried to record the officers, and later picked both out at an identification parade. Do you trust traffic cops?\n\nSources: eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
         "instagram": "It allegedly happened near the Mall of the North in Polokwane. The driver says he tried to record the officers, and later picked both out at an identification parade. Do you trust traffic cops?\n\nSources: eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
