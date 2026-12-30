@@ -31,6 +31,7 @@ jobs:
     env:
       SA_IN_30_EDITION: morning
       SA_IN_30_EDITORIAL_PRESET: claude_plan  # the owner's Claude plan writes; DeepSeek takes over when it runs out
+      SA_IN_30_YOUTUBE: zernio  # Buffer's free plan refuses YouTube since 29 Dec; the copy workflow posts it
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_PERSONAL }}
       ENGINE_DATA_DIR: ${{ github.workspace }}/data
       ENGINE_RENDER_CONCURRENCY: '4'  # public repos get 4-core runners
@@ -117,6 +118,7 @@ jobs:
         env:
           SA_IN_30_EDITION: ""  # the tests switch editions themselves
           SA_IN_30_EDITORIAL_PRESET: ""  # and they expect the default writer
+          SA_IN_30_YOUTUBE: ""
         run: python -m pytest tests/unit/test_sa_in_30.py tests/unit/publish -q
       - name: Set up verified local voice and alignment
         id: voice

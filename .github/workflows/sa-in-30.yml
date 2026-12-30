@@ -50,6 +50,7 @@ jobs:
       SA_IN_30_PUBLISH_WHEN: ${{ vars.SA_IN_30_PUBLISH_WHEN }}
       ENGINE_ALLOW_REVOICE: ${{ vars.ENGINE_ALLOW_REVOICE }}
       SA_IN_30_EDITORIAL_PRESET: claude_plan  # 28 Dec: the owner's Claude plan writes; DeepSeek takes over when it runs out
+      SA_IN_30_YOUTUBE: zernio  # Buffer's free plan refuses YouTube since 29 Dec; the copy workflow posts it
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_PERSONAL }}
       GITHUB_TOKEN: ${{ github.token }}
       DEEPSEEK_API_KEY: ${{ secrets.SA_IN_30_DEEPSEEK_API_KEY }}
@@ -128,6 +129,7 @@ jobs:
       - name: Fast account and publisher regression tests
         env:
           SA_IN_30_EDITORIAL_PRESET: ""  # the tests expect the default writer
+          SA_IN_30_YOUTUBE: ""
         run: python -m pytest tests/unit/test_sa_in_30.py tests/unit/publish -q
       - name: Set up verified local voice and alignment
         id: voice

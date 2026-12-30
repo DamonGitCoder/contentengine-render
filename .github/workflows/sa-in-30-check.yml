@@ -19,6 +19,7 @@ jobs:
     timeout-minutes: 15
     env:
       SA_IN_30_EDITION: ${{ inputs.edition }}
+      SA_IN_30_YOUTUBE: zernio
       GITHUB_TOKEN: ${{ github.token }}
       SA_IN_30_BUFFER_API_KEY: ${{ secrets.SA_IN_30_BUFFER_API_KEY }}
       SA_IN_30_BUFFER_API_KEY_2: ${{ secrets.SA_IN_30_BUFFER_API_KEY_2 }}
