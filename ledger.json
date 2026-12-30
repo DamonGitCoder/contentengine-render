@@ -1955,7 +1955,7 @@
     },
     "2026-12-30": {
       "video_id": 11,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "caa85bf48a2e2244800c82947f35d9ecf7da08db1257fea9f4dac90f07e0e2d6",
       "story_urls": [
@@ -1981,7 +1981,23 @@
         }
       ],
       "mood_mix": "mixed",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b3500502d966fc1e39bfb96",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b35004f897ea290667fbb89",
+          "url": null,
+          "status": "scheduled"
+        },
+        "youtube": {
+          "buffer_post_id": null,
+          "url": null,
+          "status": "error"
+        }
+      },
       "captions": {
         "youtube": "NSFAS needs an estimated R12.8 billion extra for the 2027 academic year. The higher education minister says no qualifying student should lose their place because of the funding uncertainty. Send this to a student who needs NSFAS.\n\nAlso in this one: Loved ones say goodbye to fitness instructor; Woman's home sold over R13,914 levy debt.\n\nSources:\nThe Citizen: https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/sbahle-mpisanes-final-wishes-will-be-honoured-by-family-after-public-funeral/\neNCA: https://www.enca.com/news-top-stories-videos/cele-says-police-closing-sbahle-mpisanes-killers\neNCA: https://www.enca.com/news-top-stories/watch-friends-family-gather-sbahle-mpisane-funeral\nIOL: https://iol.co.za/news/education/2026-12-30-money-must-be-found-government-scrambles-to-secure-r128bn-for-nsfas/\neNCA: https://www.enca.com/news-top-stories/money-must-be-found-ramaphosa-ministers-scramble-resolve-nsfas-crisis\n\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\nNews summary; details can change.\n\n#SouthAfrica #SANews #SAin30 #Shorts",
         "tiktok": "NSFAS needs an estimated R12.8 billion extra for the 2027 academic year. The higher education minister says no qualifying student should lose their place because of the funding uncertainty. Send this to a student who needs NSFAS.\n\nSources: The Citizen, eNCA, IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
