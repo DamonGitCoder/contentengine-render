@@ -149,7 +149,7 @@
     },
     "2027-01-01": {
       "video_id": 4,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "e699b26cdc470c2ca34ab5ca1ca06e3610f05469c3429a8af0e40919b5f677df",
       "story_urls": [
@@ -164,7 +164,18 @@
         }
       ],
       "mood_mix": "all_heavy",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b36ea101ce30ac4b7be16a6",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b36ea105871fb99d522b57b",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "tiktok": "The blast was in Tau Street, Dobsonville, on Wednesday night. Six people from a neighbouring property were hurt, and police still don't know what caused it. Share this, so these families aren't forgotten.\n\nSources: IOL, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
         "instagram": "The blast was in Tau Street, Dobsonville, on Wednesday night. Six people from a neighbouring property were hurt, and police still don't know what caused it. Share this, so these families aren't forgotten.\n\nSources: IOL, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
