@@ -1,6 +1,6 @@
 name: SA IN 30 render speed test
 
-# By hand only. Times a few frames of the fine-block style on this runner. Posts nothing, keeps nothing.
+# By hand only. Times a whole fine-block video split over six runners. Posts nothing, keeps nothing.
 on:
   workflow_dispatch:
 
@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        range: ['60-83', '520-543', '640-663', '850-873', '1060-1083']
+        range: ['0-226', '227-453', '454-680', '681-907', '908-1134', '1135-1361']
     env:
       ENGINE_RENDER_CONCURRENCY: '4'
     steps:
