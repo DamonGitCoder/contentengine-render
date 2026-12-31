@@ -2007,7 +2007,7 @@
     },
     "2026-12-31": {
       "video_id": 12,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "c136e5362686dbc4ce8d6949dc710330e65eff79b24dac2688549f7a837d049d",
       "story_urls": [
@@ -2032,7 +2032,18 @@
         }
       ],
       "mood_mix": "light",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b3651935871fb99d5dbdc5b",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b365192897ea2906610d92e",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "tiktok": "The deal is called AGOA. It let local exporters sell certain goods in America at low or zero import duty, and for South Africa it ends on 1 January. Who's to blame, Trump or our government?\n\nSources: IOL, eNCA, SABC News\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
         "instagram": "The deal is called AGOA. It let local exporters sell certain goods in America at low or zero import duty, and for South Africa it ends on 1 January. Who's to blame, Trump or our government?\n\nSources: IOL, eNCA, SABC News\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
