@@ -146,6 +146,30 @@
         "instagram": "It allegedly happened near the Mall of the North in Polokwane. The driver says he tried to record the officers, and later picked both out at an identification parade. Do you trust traffic cops?\n\nSources: eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "79b16ba9-1c98-4ec7-ae58-3569503ef362"
+    },
+    "2027-01-01": {
+      "video_id": 4,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "e699b26cdc470c2ca34ab5ca1ca06e3610f05469c3429a8af0e40919b5f677df",
+      "story_urls": [
+        "https://iol.co.za/news/crime-and-courts/2026-12-31-man-arrested-after-deadly-dobsonville-explosion-leaves-two-dead-six-injured/",
+        "https://iol.co.za/news/south-africa/2026-12-31-deadly-dobsonville-explosion-damages-george-khosa-secondary-school-ahead-of-2027-reopening/",
+        "https://www.enca.com/news/dobsonville-explosion-damages-secondary-school"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Soweto house explosion kills two, damages 27 homes, and police find rifles at the scene",
+          "subject": "Dobsonville Soweto house explosion"
+        }
+      ],
+      "mood_mix": "all_heavy",
+      "platforms": {},
+      "captions": {
+        "tiktok": "The blast was in Tau Street, Dobsonville, on Wednesday night. Six people from a neighbouring property were hurt, and police still don't know what caused it. Share this, so these families aren't forgotten.\n\nSources: IOL, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "The blast was in Tau Street, Dobsonville, on Wednesday night. Six people from a neighbouring property were hurt, and police still don't know what caused it. Share this, so these families aren't forgotten.\n\nSources: IOL, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "c94c1d67-98bf-4825-b827-924f642e678b"
     }
   }
 }
