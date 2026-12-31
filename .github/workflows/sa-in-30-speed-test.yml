@@ -1,0 +1,32 @@
+name: SA IN 30 render speed test
+
+# By hand only. Times a few frames of the fine-block style on this runner. Posts nothing, keeps nothing.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        range: ['60-83', '520-543', '640-663', '850-873', '1060-1083']
+    env:
+      ENGINE_RENDER_CONCURRENCY: '4'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: DamonGitCoder/ContentEngine
+          ref: sa30-specials
+          ssh-key: ${{ secrets.CE_DEPLOY_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix render --silent
+      - run: node render/node_modules/@remotion/cli/remotion-cli.js browser ensure
+      - run: cd render && node director/single.mjs director/speed-test /tmp/speed --range ${{ matrix.range }}
