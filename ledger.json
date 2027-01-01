@@ -37,8 +37,9 @@
    "hook": 1,
    "question": "There are three biscuits in a tin. One has chocolate on both sides. One has no chocolate at all. It's plain on both sides. And the last one has chocolate on one side, and it's plain on the other. You close your eyes, take one at random, and drop it on the table. So it's just as likely to land either way up. You open your eyes, and you're looking at chocolate. You can't see what's underneath. What's the chance that the other side is chocolate as well?",
    "status": "making",
+   "stopped": false,
    "topic": "probability",
-   "touched": "2027-01-01T21:58"
+   "touched": "2027-01-01T22:06"
   },
   "choc": {
    "at": "2027-01-01T21:57",
@@ -119,5 +120,5 @@
    "touched": "2027-01-01T21:58"
   }
  },
- "writer": "ba599331a9f5"
+ "writer": "3d969107b504"
 }
