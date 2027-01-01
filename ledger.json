@@ -209,7 +209,7 @@
    "hook": 2,
    "question": "There are three buttons on a drinks machine. One always gives you cola. One always gives you water. And one's a mystery button, so it gives you cola or water at random. Every button has its own label. Cola, water, or mystery. But somebody's mixed them up, and now all three labels are wrong. You can press any button, and see which drink comes out. But every press costs you money. What's the fewest presses you need to be certain what all three buttons do?",
    "ready_at": "2027-01-01T22:12",
-   "status": "ready",
+   "status": "used",
    "stopped": false,
    "texts": {
     "instagram": "Three buttons, and every label is wrong. What's the fewest presses to know them all? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #logic",
