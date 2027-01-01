@@ -50,7 +50,7 @@
    "hook": 1,
    "question": "There are three biscuits in a tin. One has chocolate on both sides. One has no chocolate at all. It's plain on both sides. And the last one has chocolate on one side, and it's plain on the other. You close your eyes, take one at random, and drop it on the table. So it's just as likely to land either way up. You open your eyes, and you're looking at chocolate. You can't see what's underneath. What's the chance that the other side is chocolate as well?",
    "ready_at": "2027-01-01T22:08",
-   "status": "ready",
+   "status": "used",
    "stopped": false,
    "texts": {
     "instagram": "Three biscuits, and the one on the table shows chocolate. What's the chance the other side is chocolate as well? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #probability",
