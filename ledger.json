@@ -24,8 +24,10 @@
   "2027-01-04T02:00|youtube": {
    "at": "2027-01-01T21:59",
    "due": "2027-01-04T02:00",
+   "error": null,
+   "id": "6b3805b6f931c4b8d08f262a",
    "slug": "choc",
-   "status": "intent",
+   "status": "booked",
    "tries": 1
   }
  },
