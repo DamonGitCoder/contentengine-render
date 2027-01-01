@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       now: {description: Ignore the hours and the full reserve, type: boolean, default: false}
+      selftest: {description: Only test drawing and rendering with this finished video, type: string, default: ''}
 permissions: {contents: write} # only refs/heads/almost-quant-state
 concurrency: {group: almost-quant-make, cancel-in-progress: false}
 jobs:
@@ -41,4 +42,7 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
           AQ_UPLOAD: 'true'
-        run: python -m aq make ${{ inputs.now && '--now' || '' }}
+          SELFTEST: ${{ inputs.selftest }}
+          NOW: ${{ inputs.now && '--now' || '' }}
+        run: |
+          if [[ -n "$SELFTEST" ]]; then python -m aq selftest "$SELFTEST"; else python -m aq make $NOW; fi
