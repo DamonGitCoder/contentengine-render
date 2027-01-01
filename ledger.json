@@ -2049,6 +2049,42 @@
         "instagram": "The deal is called AGOA. It let local exporters sell certain goods in America at low or zero import duty, and for South Africa it ends on 1 January. Who's to blame, Trump or our government?\n\nSources: IOL, eNCA, SABC News\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "acfae34d-ca84-4271-929d-3641e0d44f31"
+    },
+    "2027-01-01": {
+      "video_id": 13,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "90a84db1c0b3d36cca770e2821b2489a7710b3b4b30dae7fc149555ae66e4b27",
+      "story_urls": [
+        "https://iol.co.za/news/south-africa/2027-01-01-ramaphosa-sends-condolences-to-king-misuzulu-following-death-of-queen-ntokozo-mayisela/",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nbjRBamExS1N1U2g0ZWZ5OWI5d1V3WGRMT0tqZkV5VHJTdk11N2d3X1JBeUZUcGJtZU5fMm4yMW1KUVRzSE0yMzVJWlFjbW9vWGM1WU5teHdpekZRSlNsM1RueG5xUjBtakwwc04yRUNfbHZLVUVWd0VOOFZQZw?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSXJzUUcya3pxWnhKeFdHUW9vSGw1WjVPdTFSM25OeFVPczNKZDJIbk1aVFdaN2FnWS12TTFMSUp1b3VkeW91dlVZMmJUbGRZYUxXOE5JUDZIRVRNMXVWZy13cElGeTl0QzFuU3VaV3V4bld1Q0tRQ3BnYW0tckNxb0JiM1l2TUNOQnI4anBjOThlWHdaSDR5LW9kX2U3aHRPcVM0VS1WdW1fM3JmNzlhd2FuVXBTelU4dVpPbjJMcEM1LThYV3c?oc=5",
+        "https://www.citizen.co.za/news/zulu-royal-family-hit-by-two-deaths-at-the-same-time/",
+        "https://www.enca.com/news-top-stories-videos/king-misuzulus-first-wife-ntokozo-mayisela-dies",
+        "https://www.enca.com/news-top-stories-videos/she-was-full-ubuntu-tributes-pour-queen-kamayisela",
+        "https://www.enca.com/news/ramaphosa-saddened-passing-queen-kamayisela"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "South Africa's plastic bag changes take effect today",
+          "subject": "South Africa plastic bag changes"
+        },
+        {
+          "headline": "King Misuzulu's first wife, Queen Ntokozo kaMayisela, dies days after his brother",
+          "subject": "Death of Queen Ntokozo kaMayisela"
+        },
+        {
+          "headline": "Hackers are taking over WhatsApp profiles and draining South Africans' bank accounts",
+          "subject": "WhatsApp account takeovers draining bank accounts"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {},
+      "captions": {
+        "tiktok": "Changes to South Africa's plastic bags take effect on 1 January 2027, so keep it in mind on your first shopping trip of the year. Send this to whoever does your grocery shopping.\n\nSources: The Citizen, eNCA, MyBroadband, IOL, Cape Town ETC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "Changes to South Africa's plastic bags take effect on 1 January 2027, so keep it in mind on your first shopping trip of the year. Send this to whoever does your grocery shopping.\n\nSources: The Citizen, eNCA, MyBroadband, IOL, Cape Town ETC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "30ff8278-d631-4d25-8ef7-857e9c0a3d91"
     }
   }
 }
