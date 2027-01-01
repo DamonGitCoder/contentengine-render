@@ -57,6 +57,14 @@
    "status": "making",
    "topic": "probability"
   },
+  "pizza": {
+   "at": "2027-01-01T21:58",
+   "hook": 0,
+   "question": "You've got one pizza, and you can make four cuts. Every cut goes straight down, in a straight line, from one edge to the other. The pieces don't have to be the same size. And you can't move or stack any pieces between cuts. What's the most pieces you can get?",
+   "status": "making",
+   "topic": "maths",
+   "touched": "2027-01-01T21:58"
+  },
   "tiles": {
    "at": "2027-01-01T21:58",
    "hook": 1,
