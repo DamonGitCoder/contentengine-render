@@ -2052,7 +2052,7 @@
     },
     "2027-01-01": {
       "video_id": 13,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "90a84db1c0b3d36cca770e2821b2489a7710b3b4b30dae7fc149555ae66e4b27",
       "story_urls": [
@@ -2079,7 +2079,18 @@
         }
       ],
       "mood_mix": "mixed",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b37a2e2392b2fb2d3afed67",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b37a2e1392b2fb2d3afed63",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "tiktok": "Changes to South Africa's plastic bags take effect on 1 January 2027, so keep it in mind on your first shopping trip of the year. Send this to whoever does your grocery shopping.\n\nSources: The Citizen, eNCA, MyBroadband, IOL, Cape Town ETC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
         "instagram": "Changes to South Africa's plastic bags take effect on 1 January 2027, so keep it in mind on your first shopping trip of the year. Send this to whoever does your grocery shopping.\n\nSources: The Citizen, eNCA, MyBroadband, IOL, Cape Town ETC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
