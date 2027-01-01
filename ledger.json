@@ -51,8 +51,10 @@
   "2027-01-04T15:00|youtube": {
    "at": "2027-01-01T22:15",
    "due": "2027-01-04T15:00",
+   "error": null,
+   "id": "6b38097bb360161214240301",
    "slug": "biscuit",
-   "status": "intent",
+   "status": "booked",
    "tries": 1
   }
  },
