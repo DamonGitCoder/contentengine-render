@@ -131,12 +131,29 @@
   },
   "vend": {
    "at": "2027-01-01T21:58",
+   "cover_ms": {
+    "instagram": 91000,
+    "tiktok": 90433
+   },
    "hook": 2,
    "question": "There are three buttons on a drinks machine. One always gives you cola. One always gives you water. And one's a mystery button, so it gives you cola or water at random. Every button has its own label. Cola, water, or mystery. But somebody's mixed them up, and now all three labels are wrong. You can press any button, and see which drink comes out. But every press costs you money. What's the fewest presses you need to be certain what all three buttons do?",
-   "status": "making",
+   "ready_at": "2027-01-01T22:12",
+   "status": "ready",
    "stopped": false,
+   "texts": {
+    "instagram": "Three buttons, and every label is wrong. What's the fewest presses to know them all? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #logic",
+    "tiktok": "Every label is wrong. How many presses?\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #logic",
+    "title": "Three wrong labels. How many presses?",
+    "youtube": "Cola, water and mystery, and all three labels are wrong. What's the fewest presses you need to be certain what every button does?\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
    "topic": "logic",
-   "touched": "2027-01-01T22:09"
+   "touched": "2027-01-01T22:09",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/vend/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/vend/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/vend/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/vend/video.mp4"
+   }
   }
  },
  "writer": "ed55a4d2cb7b"
