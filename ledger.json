@@ -11,6 +11,13 @@
    "slug": "choc",
    "status": "booked",
    "tries": 1
+  },
+  "2027-01-04T02:00|tiktok": {
+   "at": "2027-01-01T21:59",
+   "due": "2027-01-04T02:00",
+   "slug": "choc",
+   "status": "intent",
+   "tries": 1
   }
  },
  "videos": {
