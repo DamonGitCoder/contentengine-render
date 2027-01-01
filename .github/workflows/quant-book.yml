@@ -1,0 +1,33 @@
+name: Almost Quant book
+# Almost Quant. Separate from SA in 30: own queue, own code branch, own record (branch almost-quant-state).
+# It must never use actions/cache: SA in 30's saved state lives in this repo's cache, which is already full.
+# Books the next four days and checks every post really went live. A red run makes Atlas send Damon a WhatsApp.
+on:
+  schedule:
+    - cron: '40 3,7,10,16,19 * * *'
+  workflow_dispatch:
+    inputs:
+      check: {description: What a red run means, type: choice, options: [posts, reserve], default: posts}
+permissions: {contents: write} # only refs/heads/almost-quant-state
+concurrency: {group: almost-quant-book, cancel-in-progress: false}
+jobs:
+  book:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: DamonGitCoder/ContentEngine, ref: almost-quant, ssh-key: "${{ secrets.CE_DEPLOY_KEY }}", persist-credentials: false, path: code}
+      - uses: actions/checkout@v4
+        with: {ref: almost-quant-state, path: code/state}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: pip install -q httpx==0.28.1 pydantic==2.14.3
+      - working-directory: code
+        env:
+          AQ_STATE_BRANCH: almost-quant-state
+          AQ_POST: ${{ vars.AQ_POST }}
+          AQ_PAUSED: ${{ vars.AQ_PAUSED }}
+          AQ_QUIET: 'true'
+          BUFFER_API_KEY: ${{ secrets.AQ_BUFFER_API_KEY }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python -m aq book ${{ inputs.check || 'posts' }}
