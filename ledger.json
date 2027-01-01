@@ -78,8 +78,10 @@
   "2027-01-05T15:00|instagram": {
    "at": "2027-01-01T22:16",
    "due": "2027-01-05T15:00",
+   "error": null,
+   "id": "6b38098a85d68a419c65090b",
    "slug": "vend",
-   "status": "intent",
+   "status": "booked",
    "tries": 1
   }
  },
