@@ -83,6 +83,13 @@
    "slug": "vend",
    "status": "booked",
    "tries": 1
+  },
+  "2027-01-05T15:00|tiktok": {
+   "at": "2027-01-01T22:16",
+   "due": "2027-01-05T15:00",
+   "slug": "vend",
+   "status": "intent",
+   "tries": 1
   }
  },
  "videos": {
