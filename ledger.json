@@ -4,6 +4,28 @@
  "paused": false,
  "posts": {},
  "videos": {
+  "choc": {
+   "at": "2027-01-01T21:57",
+   "cover_ms": {
+    "instagram": 90000,
+    "tiktok": 89900
+   },
+   "question": "You've got a bar of chocolate. It's four squares by six, so that's twenty-four squares. You want to break it up into twenty-four single squares. For every snap, you pick up one piece, and break it all the way along one of its lines. You can only snap one piece at a time. So you can't stack them up and break two at once. What's the fewest snaps you need?",
+   "ready_at": "2027-01-01T21:57",
+   "status": "ready",
+   "texts": {
+    "instagram": "A bar of chocolate, four squares by six. You want 24 single squares. What's the fewest snaps? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #logic",
+    "tiktok": "How many snaps to break it all up?\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #logic",
+    "title": "How many snaps to break up the chocolate?",
+    "youtube": "A four by six bar of chocolate, broken into 24 single squares, one piece at a time. What's the fewest snaps you need?\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/choc/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/choc/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/choc/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/choc/video.mp4"
+   }
+  },
   "pancakes": {
    "at": "2027-01-01T21:17",
    "hook": 2,
@@ -12,5 +34,5 @@
    "topic": "probability"
   }
  },
- "writer": "4abc5731fe21"
+ "writer": "e9f083d813e2"
 }
