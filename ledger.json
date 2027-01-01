@@ -1,8 +1,16 @@
 {
  "alerts": {},
- "counter": 1,
+ "counter": 2,
  "paused": false,
  "posts": {},
- "videos": {},
- "writer": "c66529efbacd"
+ "videos": {
+  "pancakes": {
+   "at": "2027-01-01T21:17",
+   "hook": 2,
+   "question": "You make three pancakes. One is burnt on both sides. One is golden on both sides. And one is burnt on one side and golden on the other. Without looking, you pick one at random and drop it on a plate, so either side is equally likely to land on top. You look down, and the top is burnt. You can't see underneath. What's the chance the other side is burnt too?",
+   "status": "making",
+   "topic": "probability"
+  }
+ },
+ "writer": "4abc5731fe21"
 }
