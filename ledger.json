@@ -93,8 +93,9 @@
    "hook": 0,
    "question": "You've bought ten boxes of phones, with twenty phones in every box. But one of the boxes is full of fakes. The other nine are all real. You can't tell by looking at them, or by holding them. A real phone weighs two hundred grams. A fake one weighs a hundred and ninety. You can open the boxes, and take out as many phones as you like. You've got a digital scale that shows the exact weight. But the battery's nearly dead, so you only get one reading. How do you find the box of fakes?",
    "status": "making",
+   "stopped": false,
    "topic": "maths",
-   "touched": "2027-01-01T21:58"
+   "touched": "2027-01-01T22:09"
   },
   "gloves": {
    "at": "2027-01-01T21:58",
@@ -137,5 +138,5 @@
    "touched": "2027-01-01T21:58"
   }
  },
- "writer": "3d969107b504"
+ "writer": "764151159ba4"
 }
