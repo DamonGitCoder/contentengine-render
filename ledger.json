@@ -227,8 +227,9 @@
    "hook": 2,
    "question": "Three friends stand in a line, one behind the other, all facing the same way. There are three red hats and two blue ones, and they all know that. In the dark, you put a hat on each of them, and hide the other two. Now the lights come on. The back one can see two hats. The middle one can see one. And the front one can't see any. Nobody can turn around. They all tell the truth, and they can hear each other. You ask the back one what colour their hat is. They don't know. You ask the middle one. They don't know either. Then the front one says, I know mine. What colour is the front hat?",
    "status": "making",
+   "stopped": false,
    "topic": "logic",
-   "touched": "2027-01-01T21:59"
+   "touched": "2027-01-02T03:19"
   },
   "pizza": {
    "at": "2027-01-01T21:58",
@@ -309,5 +310,5 @@
    }
   }
  },
- "writer": "783c1b73447a"
+ "writer": "108dadf02d66"
 }
