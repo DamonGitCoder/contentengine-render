@@ -182,8 +182,9 @@
    "hook": 1,
    "question": "There's a power cut, and you're packing for a ski trip in the dark. In the drawer, there are five pairs of black gloves, and five pairs of white ones. So that's twenty gloves, all mixed up. You can't see the colour, or feel whether it's a left or a right. You need one proper pair. So a left and a right, in the same colour. What's the fewest gloves you have to take, to be certain you've got a pair?",
    "status": "making",
+   "stopped": false,
    "topic": "logic",
-   "touched": "2027-01-01T21:58"
+   "touched": "2027-01-02T02:54"
   },
   "hats": {
    "at": "2027-01-01T21:59",
@@ -237,5 +238,5 @@
    }
   }
  },
- "writer": "c319a2437289"
+ "writer": "853663477fac"
 }
