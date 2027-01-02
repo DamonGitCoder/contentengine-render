@@ -204,12 +204,29 @@
   },
   "tiles": {
    "at": "2027-01-01T21:58",
+   "cover_ms": {
+    "instagram": 84000,
+    "tiktok": 83766
+   },
    "hook": 1,
    "question": "You're tiling a bathroom floor. It's eight squares wide, and eight squares long. But there's a pipe in the top left corner, and another one in the bottom right. So you can't tile those two squares. That leaves sixty-two squares to cover. Every tile covers exactly two squares, side by side. You can turn a tile either way, but you can't cut it, and they can't overlap. You've got thirty-one tiles. Can you cover the whole floor?",
-   "status": "making",
+   "ready_at": "2027-01-02T03:06",
+   "status": "ready",
    "stopped": false,
+   "texts": {
+    "instagram": "Sixty-two squares and 31 tiles that cover two each. Can you cover the whole floor? Comment yes or no.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #logic",
+    "tiktok": "31 tiles, 62 squares. Does it fit?\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #logic",
+    "title": "Can you tile this bathroom floor?",
+    "youtube": "An eight by eight floor with two opposite corners missing, and 31 tiles that cover two squares each. Can you cover it all?\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
    "topic": "logic",
-   "touched": "2027-01-02T02:54"
+   "touched": "2027-01-02T02:54",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/tiles/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/tiles/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/tiles/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/tiles/video.mp4"
+   }
   },
   "vend": {
    "at": "2027-01-01T21:58",
@@ -238,5 +255,5 @@
    }
   }
  },
- "writer": "fcc6dbb60d0f"
+ "writer": "c319a2437289"
 }
