@@ -184,7 +184,7 @@
     },
     "2027-01-02": {
       "video_id": 5,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "56cc51ccf7079f5b435f21d1c8ebea75a597155f3b7758049b51af91e66ca0a8",
       "story_urls": [
@@ -199,7 +199,18 @@
         }
       ],
       "mood_mix": "all_heavy",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b38497b5491fab35070d1f0",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b38497b7dc5efb27387d0ff",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "tiktok": "The details about the alleged father are still preliminary. KwaZulu-Natal's health department says it will work with Social Development and law enforcement to get a case opened and investigated. Share this, so she isn't forgotten.\n\nSources: eNCA, Daily Sun\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi\n\nNews summary; details can change.",
         "instagram": "The details about the alleged father are still preliminary. KwaZulu-Natal's health department says it will work with Social Development and law enforcement to get a case opened and investigated. Share this, so she isn't forgotten.\n\nSources: eNCA, Daily Sun\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi\n\nNews summary; details can change."
