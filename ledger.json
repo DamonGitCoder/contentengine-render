@@ -1,6 +1,6 @@
 {
  "alerts": {},
- "counter": 2,
+ "counter": 3,
  "paused": false,
  "posts": {
   "2027-01-04T02:00|instagram": {
@@ -215,6 +215,13 @@
     "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/choc/video.mp4"
    }
   },
+  "clock": {
+   "at": "2027-01-02T04:15",
+   "hook": 0,
+   "question": "It's noon, and the two hands on your kitchen clock are pointing exactly the same way. It's a normal twelve hour clock. It has an hour hand and a minute hand, and both of them move smoothly all the time. You watch it until midnight. Don't count the meeting at noon, but do count the one at midnight. How many times does the minute hand meet the hour hand?",
+   "status": "making",
+   "topic": "clocks and laps"
+  },
   "coins": {
    "at": "2027-01-01T21:59",
    "cover_ms": {
@@ -398,5 +405,5 @@
    }
   }
  },
- "writer": "0ee57f30b420"
+ "writer": "5bc6fac37fdd"
 }
