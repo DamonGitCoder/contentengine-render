@@ -2096,6 +2096,34 @@
         "instagram": "Changes to South Africa's plastic bags take effect on 1 January 2027, so keep it in mind on your first shopping trip of the year. Send this to whoever does your grocery shopping.\n\nSources: The Citizen, eNCA, MyBroadband, IOL, Cape Town ETC\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "30ff8278-d631-4d25-8ef7-857e9c0a3d91"
+    },
+    "2027-01-02": {
+      "video_id": 15,
+      "status": "NEEDS_REVIEW",
+      "approval_actor": null,
+      "content_hash": "926a0760a8f735f2fcab1b5ad8c773b98145bf20bf982f65e5b35f82e555f131",
+      "story_urls": [
+        "https://iol.co.za/news/2027-01-02-cement-sawdust-and-black-powder-cape-town-families-handed-fake-ashes-as-122-bodies-found/",
+        "https://iol.co.za/news/south-africa/2027-01-02-watch-jurassic-heist-twist-stolen-baby-dinosaur-recovered/",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRm1hUVdfT3F1S0RrSjhtSUh1OVJyX3FJYnFtMVhET3dsaUJORzRKVGtlRUhaMFgxdnRIMjhNSjBtUVI5Zjd5aTRFeUh2YThMZVJoRlA5dlJaWmE1VmFUNG9JQXdjYzhzMjJ0ZmM5WURTNmhxVEhUTFVQWTN0MWpOMDFZQVlKQ19IMzBQRk94aVdKUzQyYlJkaFhTZFJIX2pfSmVQNnNxUzBuX0ZmVjBRRVRzczVoemRkRjhTVF9xZEk?oc=5",
+        "https://www.citizen.co.za/news/south-africa/education/back-to-school-costs-no-its-not-just-you-school-uniforms-are-getting-more-expensive/"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Cape Town family kept Mom's ashes for months, then found out the box held cement",
+          "subject": "Cape Town fake ashes and 122 bodies scandal"
+        },
+        {
+          "headline": "PEP school skirt jumps from R29.99 to R69.99: what uniforms cost at four big shops",
+          "subject": "School uniform prices at major retailers"
+        },
+        {
+          "headline": "Stolen three-metre baby dinosaur found in KZN by a man clearing snares",
+          "subject": "Dino Park SA stolen Triceratops recovered"
+        }
+      ],
+      "mood_mix": "mixed",
+      "platforms": {}
     }
   }
 }
