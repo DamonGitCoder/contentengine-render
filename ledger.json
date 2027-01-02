@@ -419,10 +419,39 @@
   },
   "sprint": {
    "at": "2027-01-02T16:03",
+   "cost": {
+    "calls": 19,
+    "five_hour": [
+     0.08,
+     0.25
+    ],
+    "seven_day": [
+     0.19,
+     0.21
+    ],
+    "usd": 5.94
+   },
+   "cover_ms": {
+    "instagram": 100000,
+    "tiktok": 99066
+   },
    "hook": 0,
    "question": "You and a friend race over a hundred metres. You win, and when you cross the line, your friend is exactly ten metres behind. So you race again. This time, to make it fair, you start ten metres behind the start line. Your friend starts on the line, and you both set off at the same moment. You each run at exactly the same steady speed as you did the first time. Who wins the second race: you, your friend, or is it a dead heat?",
-   "status": "making",
-   "topic": "speed and ratios"
+   "ready_at": "2027-01-02T16:23",
+   "status": "ready",
+   "texts": {
+    "instagram": "You won the first race by ten metres. Now you start ten metres further back. Who wins this time: you, your friend, or a dead heat? Pick one before the pause ends.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #sprint",
+    "tiktok": "You won by 10 metres, so now you start 10 metres back. Who wins: you, your friend, or a dead heat?\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #sprint",
+    "title": "You win by 10 metres, then start 10 metres back. Who wins?",
+    "youtube": "You beat a friend by ten metres over a hundred. For the rematch you start ten metres behind the line, and you both run at the same speeds as before. Who wins: you, your friend, or is it a dead heat?\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
+   "topic": "speed and ratios",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/sprint/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/sprint/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/sprint/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/sprint/video.mp4"
+   }
   },
   "tiles": {
    "at": "2027-01-01T21:58",
