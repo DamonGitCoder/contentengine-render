@@ -114,8 +114,10 @@
   "2027-01-06T15:00|instagram": {
    "at": "2027-01-02T03:20",
    "due": "2027-01-06T15:00",
+   "error": null,
+   "id": "6b3850ee5871fb99d5ba6430",
    "slug": "gloves",
-   "status": "intent",
+   "status": "booked",
    "tries": 1
   }
  },
