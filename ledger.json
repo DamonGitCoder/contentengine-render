@@ -217,10 +217,39 @@
   },
   "clock": {
    "at": "2027-01-02T04:15",
+   "cost": {
+    "calls": 15,
+    "five_hour": [
+     0.5,
+     0.61
+    ],
+    "seven_day": [
+     0.61,
+     0.62
+    ],
+    "usd": 4.77
+   },
+   "cover_ms": {
+    "instagram": 98000,
+    "tiktok": 97833
+   },
    "hook": 0,
    "question": "It's noon, and the two hands on your kitchen clock are pointing exactly the same way. It's a normal twelve hour clock. It has an hour hand and a minute hand, and both of them move smoothly all the time. You watch it until midnight. Don't count the meeting at noon, but do count the one at midnight. How many times does the minute hand meet the hour hand?",
-   "status": "making",
-   "topic": "clocks and laps"
+   "ready_at": "2027-01-02T04:31",
+   "status": "ready",
+   "texts": {
+    "instagram": "You watch a clock from noon to midnight. Skip the meeting at noon, count the one at midnight. Do the hands meet 11, 12 or 13 times? Pick one before you watch the answer.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #clock",
+    "tiktok": "Noon to midnight: do the clock's hands meet 11, 12 or 13 times? Don't count noon, do count midnight.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #clock",
+    "title": "How many times do a clock's hands meet by midnight?",
+    "youtube": "It's noon and both hands of a clock point straight up. You watch until midnight. Leave out the meeting at noon and count the one at midnight. Do the hands meet 11, 12 or 13 times? Put your answer in the comments.\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
+   "topic": "clocks and laps",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/clock/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/clock/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/clock/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/clock/video.mp4"
+   }
   },
   "coins": {
    "at": "2027-01-01T21:59",
