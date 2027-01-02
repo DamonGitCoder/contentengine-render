@@ -1,6 +1,6 @@
 {
  "alerts": {},
- "counter": 3,
+ "counter": 4,
  "paused": false,
  "posts": {
   "2027-01-04T02:00|instagram": {
@@ -432,7 +432,14 @@
     "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/vend/video_cover_end6.mp4",
     "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/vend/video.mp4"
    }
+  },
+  "walkway": {
+   "at": "2027-01-02T04:44",
+   "hook": 1,
+   "question": "You're late for your flight. To reach the gate, you walk sixty metres of normal floor, then sixty metres of moving walkway. You always walk at one metre a second, and you keep walking on the walkway too. The walkway itself also moves at one metre a second. Your shoelace is undone. You have to stop once to tie it, and that takes twenty seconds wherever you do it. You can't run. Should you tie it on the normal floor, on the walkway, or does it make no difference to when you reach the gate?",
+   "status": "making",
+   "topic": "speed and time"
   }
  },
- "writer": "5bc6fac37fdd"
+ "writer": "2d4b39b2767b"
 }
