@@ -197,12 +197,29 @@
   },
   "gloves": {
    "at": "2027-01-01T21:58",
+   "cover_ms": {
+    "instagram": 78000,
+    "tiktok": 77064
+   },
    "hook": 1,
    "question": "There's a power cut, and you're packing for a ski trip in the dark. In the drawer, there are five pairs of black gloves, and five pairs of white ones. So that's twenty gloves, all mixed up. You can't see the colour, or feel whether it's a left or a right. You need one proper pair. So a left and a right, in the same colour. What's the fewest gloves you have to take, to be certain you've got a pair?",
-   "status": "making",
+   "ready_at": "2027-01-02T03:08",
+   "status": "ready",
    "stopped": false,
+   "texts": {
+    "instagram": "Twenty gloves in the dark, two colours, lefts and rights. What's the fewest you must take to be certain of a pair? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #logic",
+    "tiktok": "How many gloves until you're sure?\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #logic",
+    "title": "How many gloves to be sure of a pair?",
+    "youtube": "Five black pairs and five white pairs, all mixed up in the dark. What's the fewest gloves you have to take to be certain you've got a proper pair?\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
    "topic": "logic",
-   "touched": "2027-01-02T02:54"
+   "touched": "2027-01-02T02:54",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/gloves/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/gloves/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/gloves/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/gloves/video.mp4"
+   }
   },
   "hats": {
    "at": "2027-01-01T21:59",
@@ -274,5 +291,5 @@
    }
   }
  },
- "writer": "62e3c6ed46c6"
+ "writer": "853663477fac"
 }
