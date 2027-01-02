@@ -181,6 +181,30 @@
         "instagram": "The blast was in Tau Street, Dobsonville, on Wednesday night. Six people from a neighbouring property were hurt, and police still don't know what caused it. Share this, so these families aren't forgotten.\n\nSources: IOL, eNCA\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
       },
       "attempt_id": "c94c1d67-98bf-4825-b827-924f642e678b"
+    },
+    "2027-01-02": {
+      "video_id": 5,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
+      "content_hash": "56cc51ccf7079f5b435f21d1c8ebea75a597155f3b7758049b51af91e66ca0a8",
+      "story_urls": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHdXZ2tjb1BBdlR6dVlfMDVqd0NmbmtkVDF2bTBRckp4Z2JYbnNnZm9MZk1HY1p3RVRlRlFhUGxmdGdrNFUxQktOY05xckJtQjVVRTVNYk55QzF1VndNRTN1Q0ppcVc0U2VyYU5DVWZ2VW1KMEtmdGdJbF9CRkwwWGlGQ3F2ZEE?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkNDMDdJR01QbU5RbjBLUGFjTUtXeFU5NG8wRTVBQ0JHaXVTcjlDd0RlM0x3MjZ4WXZLSFBDbzIyZVMzYzRQREc5LTRNU0hNdFVhVmh2aEtTTWc4T3g0c3Vzb3NKVTM2Q01sYk1pWUptekh6VmVBcVV2WnFRYjIyN01zOHJnYXFVdDZzZWZn?oc=5",
+        "https://www.enca.com/news-top-stories/young-14-concerns-raised-over-teenage-pregnancy"
+      ],
+      "headline_clusters": [
+        {
+          "headline": "Girl of 14 gives birth on New Year's Day in KZN, and the alleged father is 25",
+          "subject": "14-year-old New Year's Day mother in KwaZulu-Natal"
+        }
+      ],
+      "mood_mix": "all_heavy",
+      "platforms": {},
+      "captions": {
+        "tiktok": "The details about the alleged father are still preliminary. KwaZulu-Natal's health department says it will work with Social Development and law enforcement to get a case opened and investigated. Share this, so she isn't forgotten.\n\nSources: eNCA, Daily Sun\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi\n\nNews summary; details can change.",
+        "instagram": "The details about the alleged father are still preliminary. KwaZulu-Natal's health department says it will work with Social Development and law enforcement to get a case opened and investigated. Share this, so she isn't forgotten.\n\nSources: eNCA, Daily Sun\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi\n\nNews summary; details can change."
+      },
+      "attempt_id": "85233ef8-100f-4e13-958e-1e9c2943d2cc"
     }
   }
 }
