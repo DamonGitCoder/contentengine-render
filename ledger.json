@@ -232,12 +232,29 @@
   },
   "pizza": {
    "at": "2027-01-01T21:58",
+   "cover_ms": {
+    "instagram": 79000,
+    "tiktok": 78766
+   },
    "hook": 0,
    "question": "You've got one pizza, and you can make four cuts. Every cut goes straight down, in a straight line, from one edge to the other. The pieces don't have to be the same size. And you can't move or stack any pieces between cuts. What's the most pieces you can get?",
-   "status": "making",
+   "ready_at": "2027-01-02T03:19",
+   "status": "ready",
    "stopped": false,
+   "texts": {
+    "instagram": "One pizza, four straight cuts. What's the most pieces you can get? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #maths",
+    "tiktok": "Four straight cuts. Most pieces?\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #maths",
+    "title": "Four cuts. How many pieces of pizza?",
+    "youtube": "One pizza and four straight cuts, and the pieces can be any size. What's the most pieces you can get?\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
    "topic": "maths",
-   "touched": "2027-01-02T03:06"
+   "touched": "2027-01-02T03:06",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/pizza/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/pizza/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/pizza/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/pizza/video.mp4"
+   }
   },
   "tiles": {
    "at": "2027-01-01T21:58",
@@ -292,5 +309,5 @@
    }
   }
  },
- "writer": "633652f94677"
+ "writer": "783c1b73447a"
 }
