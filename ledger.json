@@ -217,12 +217,29 @@
   },
   "coins": {
    "at": "2027-01-01T21:59",
+   "cover_ms": {
+    "instagram": 92000,
+    "tiktok": 91266
+   },
    "hook": 1,
    "question": "There are two coins flat on a table, and they're exactly the same size. One of them stays still. The other one's touching it, right at the top. Now the top one rolls all the way around the edge of the other one, until it's back where it started. It never slips, and the two coins are always touching. There's an arrow on the rolling coin, pointing straight up. Every time the arrow's gone all the way round, and it's pointing up again, that's one full turn. How many full turns does the coin make?",
-   "status": "making",
+   "ready_at": "2027-01-02T03:22",
+   "status": "ready",
    "stopped": false,
+   "texts": {
+    "instagram": "Two identical coins. One rolls all the way around the other. How many full turns does it make? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #geometry",
+    "tiktok": "One coin rolls round another. How many turns?\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #geometry",
+    "title": "How many times does the coin turn?",
+    "youtube": "Two coins of the same size. One rolls all the way around the other without slipping. How many full turns does it make?\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
    "topic": "maths",
-   "touched": "2027-01-02T03:08"
+   "touched": "2027-01-02T03:08",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/coins/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/coins/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/coins/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/coins/video.mp4"
+   }
   },
   "fakes": {
    "at": "2027-01-01T21:58",
@@ -364,5 +381,5 @@
    }
   }
  },
- "writer": "79521ce05884"
+ "writer": "633652f94677"
 }
