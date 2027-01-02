@@ -3,7 +3,7 @@ name: Almost Quant learn
 # It must never use actions/cache: SA in 30's saved state lives in this repo's cache, which is already full.
 on:
   schedule:
-    - cron: '50 7 * * 0'
+    - cron: '50 7 * * 0,3' # Sunday and Wednesday
   workflow_dispatch:
 permissions: {contents: write} # only refs/heads/almost-quant-state
 concurrency: {group: almost-quant-make, cancel-in-progress: false}
@@ -33,5 +33,6 @@ jobs:
           R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
           AQ_UPLOAD: 'true'
           BUFFER_API_KEY: ${{ secrets.AQ_BUFFER_API_KEY }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_PERSONAL }}
         run: python -m aq learn
