@@ -276,7 +276,7 @@
    "hook": 0,
    "question": "You've got one pizza, and you can make four cuts. Every cut goes straight down, in a straight line, from one edge to the other. The pieces don't have to be the same size. And you can't move or stack any pieces between cuts. What's the most pieces you can get?",
    "ready_at": "2027-01-02T03:19",
-   "status": "ready",
+   "status": "used",
    "stopped": false,
    "texts": {
     "instagram": "One pizza, four straight cuts. What's the most pieces you can get? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #maths",
