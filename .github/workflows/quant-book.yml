@@ -1,4 +1,5 @@
 name: Almost Quant book
+run-name: Almost Quant ${{ inputs.check || 'booking' }} # Atlas looks for "posts" and "reserve" by this title
 # Almost Quant. Separate from SA in 30: own queue, own code branch, own record (branch almost-quant-state).
 # It must never use actions/cache: SA in 30's saved state lives in this repo's cache, which is already full.
 # Books the next four days and checks every post really went live. A red run makes Atlas send Damon a WhatsApp.
@@ -7,7 +8,7 @@ on:
     - cron: '40 3,7,10,16,19 * * *'
   workflow_dispatch:
     inputs:
-      check: {description: What a red run means, type: choice, options: [posts, reserve], default: posts}
+      check: {description: What a red run means, type: choice, options: [booking, posts, reserve], default: booking}
 permissions: {contents: write} # only refs/heads/almost-quant-state
 concurrency: {group: almost-quant-book, cancel-in-progress: false}
 jobs:
@@ -30,4 +31,4 @@ jobs:
           AQ_QUIET: 'true'
           BUFFER_API_KEY: ${{ secrets.AQ_BUFFER_API_KEY }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
-        run: python -m aq book ${{ inputs.check || 'posts' }}
+        run: python -m aq book ${{ inputs.check || 'booking' }}
