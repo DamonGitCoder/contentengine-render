@@ -295,12 +295,29 @@
   },
   "hats": {
    "at": "2027-01-01T21:59",
+   "cover_ms": {
+    "instagram": 83000,
+    "tiktok": 82833
+   },
    "hook": 2,
    "question": "Three friends stand in a line, one behind the other, all facing the same way. There are three red hats and two blue ones, and they all know that. In the dark, you put a hat on each of them, and hide the other two. Now the lights come on. The back one can see two hats. The middle one can see one. And the front one can't see any. Nobody can turn around. They all tell the truth, and they can hear each other. You ask the back one what colour their hat is. They don't know. You ask the middle one. They don't know either. Then the front one says, I know mine. What colour is the front hat?",
-   "status": "making",
+   "ready_at": "2027-01-02T03:34",
+   "status": "ready",
    "stopped": false,
+   "texts": {
+    "instagram": "Three friends in a line, and the one who can't see any hats is the one who knows. What colour is it? Comment your answer.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #logic",
+    "tiktok": "They can't see a thing, but they know.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #logic",
+    "title": "What colour is the front hat?",
+    "youtube": "Three red hats, two blue ones, three friends in a line. Two say they don't know, and the one at the front does. What colour is the front hat?\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
    "topic": "logic",
-   "touched": "2027-01-02T03:19"
+   "touched": "2027-01-02T03:19",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/hats/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/hats/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/hats/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/hats/video.mp4"
+   }
   },
   "pizza": {
    "at": "2027-01-01T21:58",
@@ -381,5 +398,5 @@
    }
   }
  },
- "writer": "633652f94677"
+ "writer": "108dadf02d66"
 }
