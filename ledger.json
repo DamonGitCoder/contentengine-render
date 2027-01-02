@@ -1,6 +1,6 @@
 {
  "alerts": {},
- "counter": 5,
+ "counter": 6,
  "paused": false,
  "posts": {
   "2027-01-04T02:00|instagram": {
@@ -417,6 +417,13 @@
     "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/pizza/video.mp4"
    }
   },
+  "sprint": {
+   "at": "2027-01-02T16:03",
+   "hook": 0,
+   "question": "You and a friend race over a hundred metres. You win, and when you cross the line, your friend is exactly ten metres behind. So you race again. This time, to make it fair, you start ten metres behind the start line. Your friend starts on the line, and you both set off at the same moment. You each run at exactly the same steady speed as you did the first time. Who wins the second race: you, your friend, or is it a dead heat?",
+   "status": "making",
+   "topic": "speed and ratios"
+  },
   "tiles": {
    "at": "2027-01-01T21:58",
    "cover_ms": {
@@ -506,5 +513,5 @@
    }
   }
  },
- "writer": "866ab3c568ac"
+ "writer": "bcc0291277f9"
 }
