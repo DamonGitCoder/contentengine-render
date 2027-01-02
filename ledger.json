@@ -1,6 +1,6 @@
 {
  "alerts": {},
- "counter": 4,
+ "counter": 5,
  "paused": false,
  "posts": {
   "2027-01-04T02:00|instagram": {
@@ -355,6 +355,13 @@
     "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/hats/video.mp4"
    }
   },
+  "mirror": {
+   "at": "2027-01-02T07:33",
+   "hook": 2,
+   "question": "There's a mirror hanging flat on your bedroom wall. You stand up straight in front of it, and you can see yourself from your head down to your knees, but no lower. You want to see your shoes. The floor is flat, and nothing is in the way. You can't move or tilt the mirror, and you can't bend down. So you walk backwards until you're twice as far away. Do you now see more of your legs, less of them, or exactly the same?",
+   "status": "making",
+   "topic": "geometry"
+  },
   "pizza": {
    "at": "2027-01-01T21:58",
    "cover_ms": {
@@ -470,5 +477,5 @@
    }
   }
  },
- "writer": "2d4b39b2767b"
+ "writer": "866ab3c568ac"
 }
