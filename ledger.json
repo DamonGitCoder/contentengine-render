@@ -221,7 +221,7 @@
    "hook": 1,
    "question": "You're tiling a bathroom floor. It's eight squares wide, and eight squares long. But there's a pipe in the top left corner, and another one in the bottom right. So you can't tile those two squares. That leaves sixty-two squares to cover. Every tile covers exactly two squares, side by side. You can turn a tile either way, but you can't cut it, and they can't overlap. You've got thirty-one tiles. Can you cover the whole floor?",
    "ready_at": "2027-01-02T03:06",
-   "status": "ready",
+   "status": "used",
    "stopped": false,
    "texts": {
     "instagram": "Sixty-two squares and 31 tiles that cover two each. Can you cover the whole floor? Comment yes or no.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #logic",
