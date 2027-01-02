@@ -2099,8 +2099,8 @@
     },
     "2027-01-02": {
       "video_id": 15,
-      "status": "NEEDS_REVIEW",
-      "approval_actor": null,
+      "status": "publishing",
+      "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "926a0760a8f735f2fcab1b5ad8c773b98145bf20bf982f65e5b35f82e555f131",
       "story_urls": [
         "https://iol.co.za/news/2027-01-02-cement-sawdust-and-black-powder-cape-town-families-handed-fake-ashes-as-122-bodies-found/",
@@ -2123,7 +2123,12 @@
         }
       ],
       "mood_mix": "mixed",
-      "platforms": {}
+      "platforms": {},
+      "captions": {
+        "tiktok": "Tersia Murray wanted her three children to scatter her ashes in Wilderness. DNA results for the bodies not yet identified are expected within 21 days.\n\nSources: IOL, The Citizen\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
+        "instagram": "Tersia Murray wanted her three children to scatter her ashes in Wilderness. DNA results for the bodies not yet identified are expected within 21 days.\n\nSources: IOL, The Citizen\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
+      },
+      "attempt_id": "90ed1f44-9e43-4d13-a2b9-409ae74b156a"
     }
   }
 }
