@@ -132,8 +132,10 @@
   "2027-01-06T15:00|youtube": {
    "at": "2027-01-02T03:20",
    "due": "2027-01-06T15:00",
+   "error": null,
+   "id": "6b3850f8dbd2b36fe2ff739b",
    "slug": "gloves",
-   "status": "intent",
+   "status": "booked",
    "tries": 1
   }
  },
