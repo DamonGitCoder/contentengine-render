@@ -357,10 +357,39 @@
   },
   "mirror": {
    "at": "2027-01-02T07:33",
+   "cost": {
+    "calls": 16,
+    "five_hour": [
+     0.0,
+     0.14
+    ],
+    "seven_day": [
+     0.18,
+     0.19
+    ],
+    "usd": 4.72
+   },
+   "cover_ms": {
+    "instagram": 96000,
+    "tiktok": 96033
+   },
    "hook": 2,
    "question": "There's a mirror hanging flat on your bedroom wall. You stand up straight in front of it, and you can see yourself from your head down to your knees, but no lower. You want to see your shoes. The floor is flat, and nothing is in the way. You can't move or tilt the mirror, and you can't bend down. So you walk backwards until you're twice as far away. Do you now see more of your legs, less of them, or exactly the same?",
-   "status": "making",
-   "topic": "geometry"
+   "ready_at": "2027-01-02T07:49",
+   "status": "ready",
+   "texts": {
+    "instagram": "Your mirror cuts you off at the knees, so you walk back until you're twice as far away. Do you see more of your legs, less, or exactly the same? Pick one before the answer.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #mirror",
+    "tiktok": "The mirror cuts you off at the knees. You walk back to twice as far. More legs, less, or exactly the same?\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #mirror",
+    "title": "Step back from a mirror. Do you see more of your legs?",
+    "youtube": "A flat mirror shows you from your head down to your knees. You walk backwards until you're twice as far away. Do you see more of your legs, less, or exactly the same? Comment your answer before the reveal.\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
+   "topic": "geometry",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/mirror/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/mirror/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/mirror/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/mirror/video.mp4"
+   }
   },
   "pizza": {
    "at": "2027-01-01T21:58",
