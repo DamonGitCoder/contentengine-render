@@ -435,10 +435,39 @@
   },
   "walkway": {
    "at": "2027-01-02T04:44",
+   "cost": {
+    "calls": 16,
+    "five_hour": [
+     0.23,
+     0.37
+    ],
+    "seven_day": [
+     0.15,
+     0.16
+    ],
+    "usd": 4.64
+   },
+   "cover_ms": {
+    "instagram": 101000,
+    "tiktok": 100933
+   },
    "hook": 1,
    "question": "You're late for your flight. To reach the gate, you walk sixty metres of normal floor, then sixty metres of moving walkway. You always walk at one metre a second, and you keep walking on the walkway too. The walkway itself also moves at one metre a second. Your shoelace is undone. You have to stop once to tie it, and that takes twenty seconds wherever you do it. You can't run. Should you tie it on the normal floor, on the walkway, or does it make no difference to when you reach the gate?",
-   "status": "making",
-   "topic": "speed and time"
+   "ready_at": "2027-01-02T05:03",
+   "status": "ready",
+   "texts": {
+    "instagram": "You're late for your flight and your shoelace is undone. Tie it on the floor, on the walkway, or does it make no difference? Comment your answer before the timer ends.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #walkway",
+    "tiktok": "Late for your flight, lace undone. Tie it on the floor, on the walkway, or no difference? Pick one.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #quant #brainteaser #walkway",
+    "title": "Late for your flight: where do you tie your shoelace?",
+    "youtube": "Sixty metres of floor, sixty metres of moving walkway, and one undone shoelace. Should you stop on the floor, on the walkway, or does it make no difference? Lock in your answer before the reveal.\nSubscribe for more quant and data puzzles.\n\nMusic: Tensions Run High by Soundridemusic https://www.youtube.com/watch?v=Ly9H63SLJJo\n\n#puzzle #maths #shorts"
+   },
+   "topic": "speed and time",
+   "urls": {
+    "cover": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/walkway/cover.png",
+    "instagram": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/walkway/video_cover_end36.mp4",
+    "tiktok": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/walkway/video_cover_end6.mp4",
+    "video": "https://pub-d2bdbd69df0e44b5b8a3e70d34dca246.r2.dev/almost-quant/walkway/video.mp4"
+   }
   }
  },
  "writer": "2d4b39b2767b"
