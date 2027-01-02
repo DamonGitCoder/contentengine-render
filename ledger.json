@@ -166,8 +166,9 @@
    "hook": 1,
    "question": "There are two coins flat on a table, and they're exactly the same size. One of them stays still. The other one's touching it, right at the top. Now the top one rolls all the way around the edge of the other one, until it's back where it started. It never slips, and the two coins are always touching. There's an arrow on the rolling coin, pointing straight up. Every time the arrow's gone all the way round, and it's pointing up again, that's one full turn. How many full turns does the coin make?",
    "status": "making",
+   "stopped": false,
    "topic": "maths",
-   "touched": "2027-01-01T21:59"
+   "touched": "2027-01-02T03:08"
   },
   "fakes": {
    "at": "2027-01-01T21:58",
@@ -291,5 +292,5 @@
    }
   }
  },
- "writer": "853663477fac"
+ "writer": "633652f94677"
 }
