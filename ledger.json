@@ -191,7 +191,7 @@
     },
     "2027-01-02": {
       "video_id": 6,
-      "status": "publishing",
+      "status": "posted",
       "approval_actor": "auto-policy:sa_in_30",
       "content_hash": "2390a4a2a50205b2af9fe7322e6b58fb21417dea7e3c67b3a87e53027e069f1b",
       "story_urls": [
@@ -204,7 +204,18 @@
         }
       ],
       "mood_mix": "all_heavy",
-      "platforms": {},
+      "platforms": {
+        "instagram": {
+          "buffer_post_id": "6b387e7a85d68a419c95e44e",
+          "url": null,
+          "status": "scheduled"
+        },
+        "tiktok": {
+          "buffer_post_id": "6b387e6f5871fb99d5cb6c8a",
+          "url": null,
+          "status": "scheduled"
+        }
+      },
       "captions": {
         "tiktok": "One of the men is a 37-year-old South African, the other a 35-year-old from Bangladesh. Metro police tracked them to a house in Mohlakeng after a tip-off from Orange Farm.\n\nSources: IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi",
         "instagram": "One of the men is a 37-year-old South African, the other a 35-year-old from Bangladesh. Metro police tracked them to a house in Mohlakeng after a tip-off from Orange Farm.\n\nSources: IOL\nMap imagery: NASA. Clouds: Solar System Scope (CC BY 4.0)\n\n#SouthAfrica #SANews #Mzansi"
