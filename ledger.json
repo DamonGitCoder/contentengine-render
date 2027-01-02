@@ -214,7 +214,7 @@
    "hook": 1,
    "question": "There's a power cut, and you're packing for a ski trip in the dark. In the drawer, there are five pairs of black gloves, and five pairs of white ones. So that's twenty gloves, all mixed up. You can't see the colour, or feel whether it's a left or a right. You need one proper pair. So a left and a right, in the same colour. What's the fewest gloves you have to take, to be certain you've got a pair?",
    "ready_at": "2027-01-02T03:08",
-   "status": "ready",
+   "status": "used",
    "stopped": false,
    "texts": {
     "instagram": "Twenty gloves in the dark, two colours, lefts and rights. What's the fewest you must take to be certain of a pair? Comment your number.\n\nMusic: Tensions Run High by Soundridemusic\n#puzzle #maths #datascience #quant #logic",
